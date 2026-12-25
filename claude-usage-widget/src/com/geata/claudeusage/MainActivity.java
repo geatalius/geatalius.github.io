@@ -8,7 +8,9 @@ import android.content.ClipboardManager;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.DialogInterface;
+import android.content.pm.PackageManager;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.text.InputType;
 import android.view.View;
@@ -22,12 +24,19 @@ import android.webkit.WebSettings;
 import android.webkit.WebStorage;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.AdapterView;
+import android.widget.ArrayAdapter;
+import android.widget.CompoundButton;
 import android.widget.EditText;
+import android.widget.Spinner;
+import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
 import java.util.Map;
 
 public class MainActivity extends Activity {
+    private static final String NOTIFY = "android.permission.POST_NOTIFICATIONS";
+
     private WebView web;
 
     @Override protected void onCreate(Bundle state) {
@@ -37,13 +46,24 @@ public class MainActivity extends Activity {
         on(R.id.logout, new Runnable() { @Override public void run() { logout(); } });
         on(R.id.paste, new Runnable() { @Override public void run() { pasteLink(); } });
         on(R.id.key, new Runnable() { @Override public void run() { askSessionKey(); } });
+        setUpSettings();
+        on(R.id.alarm_test, new Runnable() {
+            @Override public void run() {
+                if (canNotify()) ResetAlarm.show(MainActivity.this, "five_hour", "테스트 알림입니다.");
+                else askNotify();
+            }
+        });
         on(R.id.add, new Runnable() { @Override public void run() { addWidget(); } });
     }
 
     @Override protected void onResume() {
         super.onResume();
         render();
-        if (web == null && loggedIn()) refresh();
+        if (web == null && loggedIn()) {
+            refresh();
+            // 알림이 기본으로 켜져 있으므로 권한을 한 번만 먼저 묻는다
+            if (Settings.anyAlarm(this) && !canNotify() && !Settings.prefs(this).getBoolean("asked", false)) askNotify();
+        }
     }
 
     @Override protected void onDestroy() {
@@ -55,6 +75,54 @@ public class MainActivity extends Activity {
         if (web == null) super.onBackPressed();
         else if (web.canGoBack()) web.goBack();
         else closeLogin();
+    }
+
+    private void setUpSettings() {
+        Spinner spinner = (Spinner) findViewById(R.id.interval);
+        ArrayAdapter<String> adapter = new ArrayAdapter<String>(this, android.R.layout.simple_spinner_item, Settings.INTERVAL_LABELS);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        spinner.setAdapter(adapter);
+        for (int i = 0; i < Settings.INTERVALS.length; i++)
+            if (Settings.INTERVALS[i] == Settings.intervalMinutes(this)) spinner.setSelection(i);
+        spinner.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+            @Override public void onItemSelected(AdapterView<?> p, View v, int position, long id) {
+                Settings.setInterval(MainActivity.this, Settings.INTERVALS[position]);
+                RefreshJob.sync(MainActivity.this);
+            }
+
+            @Override public void onNothingSelected(AdapterView<?> p) { }
+        });
+        alarmSwitch(R.id.alarm_five, "five_hour");
+        alarmSwitch(R.id.alarm_week, "seven_day");
+    }
+
+    private void alarmSwitch(int id, final String key) {
+        Switch s = (Switch) findViewById(id);
+        s.setSaveEnabled(false); // 화면 복원이 아니라 저장된 설정을 따른다
+        s.setChecked(Settings.alarm(this, key));
+        s.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override public void onCheckedChanged(CompoundButton b, boolean on) {
+                if (on) ResetAlarm.skipPast(MainActivity.this, key);
+                Settings.setAlarm(MainActivity.this, key, on);
+                ResetAlarm.schedule(MainActivity.this);
+                RefreshJob.sync(MainActivity.this);
+                if (on && !canNotify()) askNotify();
+            }
+        });
+    }
+
+    private boolean canNotify() {
+        return Build.VERSION.SDK_INT < 33 || checkSelfPermission(NOTIFY) == PackageManager.PERMISSION_GRANTED;
+    }
+
+    private void askNotify() {
+        Settings.prefs(this).edit().putBoolean("asked", true).apply();
+        requestPermissions(new String[] {NOTIFY}, 1);
+    }
+
+    @Override public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
+        if (results.length > 0 && results[0] != PackageManager.PERMISSION_GRANTED)
+            toast("알림이 꺼져 있습니다. 폰 설정 → 애플리케이션 → Claude 사용량 → 알림에서 허용해 주세요.");
     }
 
     private void on(int id, final Runnable action) {
@@ -80,7 +148,10 @@ public class MainActivity extends Activity {
     private void refresh() {
         ((TextView) findViewById(R.id.status)).setText("갱신 중…");
         Fetcher.fetch(this, new Runnable() {
-            @Override public void run() { if (!isDestroyed()) render(); }
+            @Override public void run() {
+                RefreshJob.sync(getApplicationContext());
+                if (!isDestroyed()) render();
+            }
         });
     }
 
@@ -226,6 +297,8 @@ public class MainActivity extends Activity {
 
     private void logout() {
         Store.clear(this);
+        ResetAlarm.schedule(this);
+        RefreshJob.sync(this);
         UsageWidget.renderAll(this);
         clearSession(new ValueCallback<Boolean>() {
             @Override public void onReceiveValue(Boolean removed) { if (!isDestroyed()) render(); }

@@ -13,8 +13,10 @@ final class Store {
     }
 
     static void saveUsage(Context c, String json, String detail) {
+        ResetAlarm.notifyDue(c); // 새 값으로 덮기 전에 지난 초기화를 확인
         prefs(c).edit().putString("json", json).putLong("at", System.currentTimeMillis())
                 .putString("error", OK).putString("detail", detail).apply();
+        ResetAlarm.schedule(c);
     }
 
     static void saveError(Context c, String error, String detail) {

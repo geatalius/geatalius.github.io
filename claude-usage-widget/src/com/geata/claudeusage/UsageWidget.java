@@ -25,7 +25,7 @@ public class UsageWidget extends AppWidgetProvider {
                 v.setTextViewText(R.id.status, "갱신 중…");
                 manager(c).updateAppWidget(id, v);
             }
-            RefreshJob.runNow(c);
+            RefreshJob.runNow(c, 0);
         } else {
             super.onReceive(c, i);
         }
@@ -33,8 +33,8 @@ public class UsageWidget extends AppWidgetProvider {
 
     @Override public void onUpdate(Context c, AppWidgetManager m, int[] ids) {
         for (int id : ids) m.updateAppWidget(id, build(c, false, id));
-        RefreshJob.schedulePeriodic(c);
-        RefreshJob.runNow(c);
+        RefreshJob.sync(c);
+        RefreshJob.runNow(c, 0);
     }
 
     /** 사용자가 위젯 크기를 바꾸면 내용도 바로 그 크기에 맞춘다. */
@@ -42,7 +42,7 @@ public class UsageWidget extends AppWidgetProvider {
         m.updateAppWidget(id, build(c, false, id));
     }
 
-    @Override public void onDisabled(Context c) { RefreshJob.cancel(c); }
+    @Override public void onDisabled(Context c) { RefreshJob.sync(c); }
 
     static void renderAll(Context c) {
         for (int id : ids(c)) manager(c).updateAppWidget(id, build(c, false, id));
@@ -50,7 +50,7 @@ public class UsageWidget extends AppWidgetProvider {
 
     private static AppWidgetManager manager(Context c) { return AppWidgetManager.getInstance(c); }
 
-    private static int[] ids(Context c) {
+    static int[] ids(Context c) {
         return manager(c).getAppWidgetIds(new ComponentName(c, UsageWidget.class));
     }
 
@@ -79,7 +79,7 @@ public class UsageWidget extends AppWidgetProvider {
         row(c, v, u == null ? null : u.weekly(), now, R.id.week_pct, R.id.week_reset, R.id.week_good, R.id.week_warn, R.id.week_bad);
         v.setTextViewText(R.id.status, status(c, now));
         boolean fine = Store.error(c).equals(Store.OK) && u != null && !u.windows.isEmpty()
-                && now - Store.fetchedAt(c) < STALE_MS;
+                && now - Store.fetchedAt(c) < Math.max(STALE_MS, Settings.intervalMinutes(c) * 2 * 60000L);
         boolean status = showStatus || !fine;
         v.setViewVisibility(R.id.status, status ? View.VISIBLE : View.GONE);
         float s = scale(width, height, status);

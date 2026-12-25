@@ -29,6 +29,15 @@ final class Usage {
         boolean expired(long now) {
             return resetsAt > 0 && now >= resetsAt;
         }
+
+        /**
+         * 초기화 알림을 보낼 때인지. 쓰지 않은 한도와 하루 넘게 지난 초기화는 알리지 않는다.
+         * 서버가 주는 초기화 시각은 조회마다 조금씩 달라질 수 있어 10분 이내면 이미 알린 것으로 본다.
+         */
+        boolean shouldNotify(long now, long lastNotified) {
+            return expired(now) && used > 0 && now - resetsAt < 24 * 3600000L
+                    && Math.abs(resetsAt - lastNotified) > 10 * 60000L;
+        }
     }
 
     final Map<String, Window> windows = new LinkedHashMap<String, Window>();

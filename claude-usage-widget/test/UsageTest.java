@@ -46,6 +46,15 @@ public class UsageTest {
         eq(40, n.weekly().used);
         eq(0, Usage.parse("{\"five_hour\":null,\"seven_day\":null}").windows.size());
         eq("five_hour=없음, limits, 한도:session", Usage.describe("{\"five_hour\":null,\"limits\":[{\"kind\":\"session\",\"percent\":3}]}"));
+        Usage.Window r = new Usage.Window(80, 1769108400000L);
+        long t = r.resetsAt;
+        eq(false, r.shouldNotify(t - 1, 0));
+        eq(true, r.shouldNotify(t, 0));
+        eq(true, r.shouldNotify(t, t - 5 * 3600000L));
+        eq(false, r.shouldNotify(t + 60000, t + 1500));
+        eq(false, r.shouldNotify(t + 25 * 3600000L, 0));
+        eq(false, new Usage.Window(0, t).shouldNotify(t, 0));
+        eq(false, new Usage.Window(50, 0).shouldNotify(t, 0));
         System.out.println("tests ok");
     }
 }
