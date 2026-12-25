@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3F4F6</color><color name="card">#FFFFFF</color><color name="text">#1B1F27</color>
+    <color name="sub">#5B6472</color><color name="track">#DFE3E9</color>
+    <color name="good">#1F8A5B</color><color name="warn">#C77700</color><color name="bad">#CF3434</color>
+</resources>
