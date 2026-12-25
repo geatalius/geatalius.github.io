@@ -15,13 +15,13 @@ import org.json.JSONObject;
 /** claude.ai 응답 해석. 안드로이드 API에 의존하지 않는다. */
 final class Usage {
     static final class Window {
-        /** 남은 비율(0~100) */
-        final int remaining;
+        /** 사용한 비율(0~100) */
+        final int used;
         /** 초기화 시각(ms). 모르면 0 */
         final long resetsAt;
 
-        Window(int remaining, long resetsAt) {
-            this.remaining = remaining;
+        Window(int used, long resetsAt) {
+            this.used = used;
             this.resetsAt = resetsAt;
         }
 
@@ -63,9 +63,8 @@ final class Usage {
     private void add(String key, JSONObject w, String field) {
         double used = w == null ? Double.NaN : w.optDouble(field, Double.NaN);
         if (Double.isNaN(used)) return;
-        // 조금이라도 썼으면 100%로 보이지 않도록 내림
-        int left = (int) Math.floor(100 - used);
-        windows.put(key, new Window(Math.max(0, Math.min(100, left)),
+        int percent = (int) Math.round(used);
+        windows.put(key, new Window(Math.max(0, Math.min(100, percent)),
                 parseTime(w.isNull("resets_at") ? "" : w.optString("resets_at"))));
     }
 

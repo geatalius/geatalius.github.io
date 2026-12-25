@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Claude 잔여량</string>
+    <string name="app_name">Claude 사용량</string>
     <string name="five_hour">5시간</string>
     <string name="weekly">주간</string>
     <string name="refresh">새로고침</string>

@@ -88,7 +88,7 @@ public class MainActivity extends Activity {
     private void render() {
         ViewGroup card = (ViewGroup) findViewById(R.id.card);
         card.removeAllViews();
-        card.addView(UsageWidget.build(this).apply(this, card));
+        card.addView(UsageWidget.build(this, true).apply(this, card));
         on(R.id.root, new Runnable() { @Override public void run() { } });
         on(R.id.refresh, new Runnable() {
             @Override public void run() { if (loggedIn()) refresh(); else openLogin(); }
@@ -102,7 +102,7 @@ public class MainActivity extends Activity {
             if (!e.getKey().startsWith("seven_day_") || w.expired(now)) continue;
             if (extra.length() > 0) extra.append('\n');
             extra.append("주간 ").append(e.getKey().substring("seven_day_".length()).replace('_', ' '))
-                    .append(": ").append(w.remaining).append("%  ").append(UsageWidget.resetText(this, w, now));
+                    .append(": ").append(w.used).append("%  ").append(UsageWidget.resetText(w, now));
         }
         ((TextView) findViewById(R.id.extra)).setText(extra);
         String detail = Store.detail(this);
