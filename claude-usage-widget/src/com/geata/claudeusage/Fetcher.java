@@ -4,13 +4,12 @@ import android.content.Context;
 import android.os.Handler;
 import android.os.Looper;
 import android.webkit.CookieManager;
+import android.webkit.ValueCallback;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
-import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
-import android.webkit.ValueCallback;
 import java.util.ArrayList;
 import java.util.List;
 import org.json.JSONArray;
@@ -18,15 +17,16 @@ import org.json.JSONException;
 import org.json.JSONObject;
 
 /**
- * 로그인된 WebView 세션으로 claude.ai 사용량 주소를 열어 읽는다. 메인 스레드 전용.
- * 사이트가 브라우저 확인 페이지를 먼저 띄우면 JSON이 나올 때까지 제한 시간 안에서 기다린다.
+ * 로그인된 WebView에서 claude.ai 페이지를 열고, 그 안에서 사용량을 요청해 읽는다. 메인 스레드 전용.
+ * 먼저 가벼운 페이지로 시도하고, 안 되면 실제 사용량 설정 페이지에서 다시 시도한다.
  */
 final class Fetcher {
     static final String HOME = "https://claude.ai";
-    private static final String ORGS = HOME + "/api/organizations";
-    private static final long TIMEOUT_MS = 45000;
-    private static final String READ =
-            "(function(){var p=document.querySelector('pre');return p?p.textContent:(document.body?document.body.innerText:'')})()";
+    private static final String LIGHT = HOME + "/robots.txt", FULL = HOME + "/settings/usage";
+    private static final String ORGS = "/api/organizations";
+    private static final long TIMEOUT_MS = 60000, POLL_MS = 300, RETRY_MS = 3000;
+    private static final String REQUEST = "(function(){window.__usage=null;function done(s,b){window.__usage=JSON.stringify({s:s,b:b})}fetch('%s',{credentials:'include',cache:'no-store',headers:{accept:'application/json'}}).then(function(r){return r.text().then(function(t){done(r.status,t)})}).catch(function(e){done(0,String(e))})})()";
+    private static final String POLL = "window.__usage||''";
 
     private static Fetcher running;
 
@@ -34,7 +34,12 @@ final class Fetcher {
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final List<Runnable> callbacks = new ArrayList<Runnable>();
     private WebView web;
-    private String target;
+    private String page;
+    private List<String> orgs;
+    private int org;
+    /** 새 요청이나 페이지 이동 뒤에 늦게 온 이전 응답을 버리기 위한 번호 */
+    private int turn;
+    private String emptyBody;
     private String detail = "";
     private boolean done;
 
@@ -62,82 +67,139 @@ final class Fetcher {
                 return;
             }
             web = new WebView(context);
+            web.layout(0, 0, 1080, 1920); // 화면에 붙지 않은 WebView도 크기가 있어야 페이지가 정상 동작한다
             WebSettings s = web.getSettings();
             s.setJavaScriptEnabled(true);
             s.setDomStorageEnabled(true);
-            s.setCacheMode(WebSettings.LOAD_NO_CACHE);
+            CookieManager.getInstance().setAcceptThirdPartyCookies(web, true);
             web.setWebViewClient(new WebViewClient() {
-                @Override public void onPageFinished(WebView v, String url) { read(url); }
-
-                @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-                    if (!r.isForMainFrame()) return;
-                    detail = step() + " " + e.getDescription();
-                    finish(Store.FAILED);
+                @Override public void onPageFinished(WebView v, String url) {
+                    if (done || url == null || !url.startsWith(HOME + "/")) return;
+                    // 가벼운 페이지가 늦게 끝났다는 알림은 무시
+                    if (page.equals(FULL) && url.equals(LIGHT)) return;
+                    request();
                 }
 
-                @Override public void onReceivedHttpError(WebView v, WebResourceRequest r, WebResourceResponse e) {
-                    if (r.isForMainFrame()) detail = step() + " HTTP " + e.getStatusCode();
+                @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
+                    if (!r.isForMainFrame() || done) return;
+                    detail = "연결 " + e.getDescription();
+                    finish(Store.FAILED);
                 }
             });
             handler.postDelayed(new Runnable() {
-                @Override public void run() { finish(Store.FAILED); }
+                @Override public void run() {
+                    detail = "시간 초과 " + detail;
+                    finish(Store.FAILED);
+                }
             }, TIMEOUT_MS);
-            open(ORGS);
+            open(LIGHT);
         } catch (RuntimeException e) { // WebView 구성 요소가 없거나 업데이트 중
+            detail = "WebView " + e.getClass().getSimpleName();
             finish(Store.FAILED);
         }
     }
 
-    private String step() { return ORGS.equals(target) ? "조직" : "사용량"; }
-
     private void open(String url) {
-        target = url;
+        turn++;
+        page = url;
+        orgs = null;
+        org = 0;
         web.loadUrl(url);
     }
 
-    private void read(String url) {
-        if (done) return;
-        if (url != null && url.startsWith(HOME + "/login")) {
+    private void request() {
+        final int t = ++turn;
+        String path = orgs == null ? ORGS : ORGS + "/" + orgs.get(org) + "/usage";
+        web.evaluateJavascript(REQUEST.replace("%s", path), null);
+        poll(t);
+    }
+
+    private void poll(final int t) {
+        handler.postDelayed(new Runnable() {
+            @Override public void run() {
+                if (done || t != turn) return;
+                web.evaluateJavascript(POLL, new ValueCallback<String>() {
+                    @Override public void onReceiveValue(String v) {
+                        if (done || t != turn) return;
+                        try {
+                            String r = new JSONArray("[" + v + "]").optString(0);
+                            if (r.isEmpty()) {
+                                poll(t);
+                                return;
+                            }
+                            JSONObject o = new JSONObject(r);
+                            handle(o.getInt("s"), o.getString("b"));
+                        } catch (JSONException e) {
+                            failed("앱 내부 오류", false);
+                        }
+                    }
+                });
+            }
+        }, POLL_MS);
+    }
+
+    private void handle(int status, String body) {
+        String step = orgs == null ? "조직" : "사용량";
+        if (status != 200) {
+            String type = "";
+            try {
+                JSONObject error = new JSONObject(body).optJSONObject("error");
+                if (error != null) type = " " + error.optString("type");
+            } catch (JSONException e) {
+                type = " (JSON 아님)";
+            }
+            boolean auth = status == 401 || body.contains("account_session_invalid") || type.contains("authentication_error");
+            failed(step + " HTTP " + status + type, auth);
+            return;
+        }
+        try {
+            if (orgs == null) {
+                orgs = Usage.orgs(body, Usage.cookie(CookieManager.getInstance().getCookie(HOME), "lastActiveOrg"));
+                request();
+                return;
+            }
+            if (Usage.parse(body).windows.isEmpty()) {
+                // 이 조직에는 값이 없음: 다음 조직을 확인하고, 모두 없으면 그대로 알린다
+                if (emptyBody == null) emptyBody = body;
+                if (++org < orgs.size()) request();
+                else save(emptyBody, "사용량 값이 비어 있음(무료 요금제일 수 있음) · " + Usage.describe(emptyBody));
+                return;
+            }
+            save(body, "");
+        } catch (JSONException e) {
+            String keys = "";
+            try {
+                keys = " · " + Usage.describe(body);
+            } catch (JSONException ignored) {
+                // JSON 객체가 아니면 항목 이름을 알 수 없다
+            }
+            failed(step + " 응답 형식이 다름" + keys, false);
+        }
+    }
+
+    private void failed(String why, boolean auth) {
+        detail = why;
+        if (page.equals(LIGHT)) {
+            open(FULL);
+        } else if (auth) {
+            finish(Store.LOGIN);
+        } else {
+            // 브라우저 확인이 진행 중일 수 있으므로 제한 시간까지 다시 시도
+            final int t = turn;
+            handler.postDelayed(new Runnable() {
+                @Override public void run() { if (!done && t == turn) request(); }
+            }, RETRY_MS);
+        }
+    }
+
+    private void save(String body, String note) {
+        // 조회 중에 로그아웃했으면 이전 계정 값을 저장하지 않는다
+        if (!loggedIn()) {
             finish(Store.LOGIN);
             return;
         }
-        final String page = target;
-        if (url == null || !url.startsWith(page)) return;
-        web.evaluateJavascript(READ, new ValueCallback<String>() {
-            @Override public void onReceiveValue(String v) {
-                if (done || !page.equals(target)) return;
-                try {
-                    handle(new JSONArray("[" + v + "]").optString(0).trim());
-                } catch (JSONException e) {
-                    detail = step() + " 응답 형식이 다름";
-                    finish(Store.FAILED);
-                }
-            }
-        });
-    }
-
-    private void handle(String body) throws JSONException {
-        if (!body.startsWith("{") && !body.startsWith("[")) return; // 확인 페이지: 다음 로딩을 기다림
-        if (body.startsWith("{")) {
-            JSONObject error = new JSONObject(body).optJSONObject("error");
-            if (error != null) {
-                String type = error.optString("type");
-                detail += " " + type;
-                boolean auth = type.equals("authentication_error") || body.contains("account_session_invalid")
-                        || (type.equals("permission_error") && target.equals(ORGS));
-                finish(auth ? Store.LOGIN : Store.FAILED);
-                return;
-            }
-        }
-        if (target.equals(ORGS)) {
-            String last = Usage.cookie(CookieManager.getInstance().getCookie(HOME), "lastActiveOrg");
-            open(ORGS + "/" + Usage.pickOrg(body, last) + "/usage");
-        } else {
-            Usage.parse(body); // 형식 확인
-            // 조회 중에 로그아웃했으면 이전 계정 값을 저장하지 않는다
-            if (loggedIn()) Store.saveUsage(context, body);
-            finish(loggedIn() ? Store.OK : Store.LOGIN);
-        }
+        Store.saveUsage(context, body, note);
+        finish(Store.OK);
     }
 
     private void finish(String error) {

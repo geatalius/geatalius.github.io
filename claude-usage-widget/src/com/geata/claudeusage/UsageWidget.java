@@ -60,6 +60,8 @@ public class UsageWidget extends AppWidgetProvider {
         if (error.equals(Store.LOGIN)) return "로그인 필요 · 눌러서 열기";
         long at = Store.fetchedAt(c);
         if (at == 0) return "불러오지 못함";
+        Usage u = Store.usage(c);
+        if (error.equals(Store.OK) && u != null && u.windows.isEmpty()) return "Claude가 사용량 값을 주지 않음";
         return "남은 사용량 · " + time(c, at, now) + (error.equals(Store.OK) ? " 기준" : " 기준(갱신 실패)");
     }
 

@@ -2,8 +2,10 @@ package com.geata.claudeusage;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
+import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import org.json.JSONArray;
@@ -35,25 +37,53 @@ final class Usage {
 
     Window weekly() { return windows.get("seven_day"); }
 
-    /** 알려진 항목이 하나도 없으면 형식이 바뀐 것으로 보고 예외를 던진다. */
+    /** 알려진 항목이 하나도 없으면 형식이 바뀐 것으로 보고 예외를 던진다. 값이 모두 null이면 windows가 비어 있다. */
     static Usage parse(String json) throws JSONException {
         JSONObject o = new JSONObject(json);
-        if (!o.has("five_hour") && !o.has("seven_day")) throw new JSONException("unknown format");
+        JSONArray limits = o.optJSONArray("limits");
+        if (!o.has("five_hour") && !o.has("seven_day") && limits == null) throw new JSONException("unknown format");
         Usage u = new Usage();
         Iterator<?> keys = o.keys();
         while (keys.hasNext()) {
             String key = String.valueOf(keys.next());
-            if (!key.equals("five_hour") && !key.startsWith("seven_day")) continue;
-            JSONObject w = o.optJSONObject(key);
-            if (w == null) continue;
-            double used = w.optDouble("utilization", Double.NaN);
-            if (Double.isNaN(used)) continue;
-            // 조금이라도 썼으면 100%로 보이지 않도록 내림
-            int left = (int) Math.floor(100 - used);
-            u.windows.put(key, new Window(Math.max(0, Math.min(100, left)),
-                    parseTime(w.isNull("resets_at") ? "" : w.optString("resets_at"))));
+            if (key.equals("five_hour") || key.startsWith("seven_day")) u.add(key, o.optJSONObject(key), "utilization");
+        }
+        // 새 형식: 기존 항목에 값이 없을 때만 보충한다. 모델별 한도(scope 있음)는 전체 한도로 오인하지 않도록 뺀다.
+        for (int i = 0; limits != null && i < limits.length(); i++) {
+            JSONObject w = limits.optJSONObject(i);
+            if (w == null || !w.isNull("scope")) continue;
+            String kind = w.optString("kind");
+            String key = kind.equals("session") || kind.equals("five_hour") ? "five_hour"
+                    : kind.equals("weekly") || kind.equals("weekly_all") || kind.equals("seven_day") ? "seven_day" : null;
+            if (key != null && !u.windows.containsKey(key)) u.add(key, w, "percent");
         }
         return u;
+    }
+
+    private void add(String key, JSONObject w, String field) {
+        double used = w == null ? Double.NaN : w.optDouble(field, Double.NaN);
+        if (Double.isNaN(used)) return;
+        // 조금이라도 썼으면 100%로 보이지 않도록 내림
+        int left = (int) Math.floor(100 - used);
+        windows.put(key, new Window(Math.max(0, Math.min(100, left)),
+                parseTime(w.isNull("resets_at") ? "" : w.optString("resets_at"))));
+    }
+
+    /** 문제 확인용 요약. 항목 이름과 한도 종류만 담고 값은 넣지 않는다. */
+    static String describe(String json) throws JSONException {
+        JSONObject o = new JSONObject(json);
+        StringBuilder b = new StringBuilder();
+        Iterator<?> keys = o.keys();
+        while (keys.hasNext()) {
+            String key = String.valueOf(keys.next());
+            b.append(b.length() > 0 ? ", " : "").append(key).append(o.isNull(key) ? "=없음" : "");
+        }
+        JSONArray limits = o.optJSONArray("limits");
+        for (int i = 0; limits != null && i < limits.length(); i++) {
+            JSONObject w = limits.optJSONObject(i);
+            if (w != null) b.append(", 한도:").append(w.optString("kind"));
+        }
+        return b.toString();
     }
 
     static long parseTime(String s) {
@@ -66,22 +96,23 @@ final class Usage {
         }
     }
 
-    /** 최근 사용한 조직을 우선하고, 없으면 채팅이 가능한 첫 조직을 고른다. */
-    static String pickOrg(String json, String lastActive) throws JSONException {
+    /** 조회할 조직 순서: 최근 사용한 조직, 채팅이 가능한 조직, 나머지 */
+    static List<String> orgs(String json, String lastActive) throws JSONException {
         JSONArray a = new JSONArray(json);
-        String first = null;
+        List<String> chat = new ArrayList<String>(), other = new ArrayList<String>();
         for (int i = 0; i < a.length(); i++) {
             JSONObject o = a.getJSONObject(i);
-            JSONArray caps = o.optJSONArray("capabilities");
-            boolean chat = caps == null;
-            for (int j = 0; caps != null && j < caps.length(); j++) chat |= "chat".equals(caps.optString(j));
-            if (!chat) continue;
             String id = o.getString("uuid");
-            if (id.equals(lastActive)) return id;
-            if (first == null) first = id;
+            JSONArray caps = o.optJSONArray("capabilities");
+            boolean canChat = caps == null;
+            for (int j = 0; caps != null && j < caps.length(); j++) canChat |= "chat".equals(caps.optString(j));
+            if (!canChat) other.add(id);
+            else if (id.equals(lastActive)) chat.add(0, id);
+            else chat.add(id);
         }
-        if (first == null) throw new JSONException("no organization");
-        return first;
+        chat.addAll(other);
+        if (chat.isEmpty()) throw new JSONException("no organization");
+        return chat;
     }
 
     /** 입력값에서 세션 키를 꺼낸다. "sessionKey=값" 형태도 받으며, 형식이 다르면 null */

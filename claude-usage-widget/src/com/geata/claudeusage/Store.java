@@ -12,9 +12,9 @@ final class Store {
         return c.getSharedPreferences("usage", Context.MODE_PRIVATE);
     }
 
-    static void saveUsage(Context c, String json) {
+    static void saveUsage(Context c, String json, String detail) {
         prefs(c).edit().putString("json", json).putLong("at", System.currentTimeMillis())
-                .putString("error", OK).remove("detail").apply();
+                .putString("error", OK).putString("detail", detail).apply();
     }
 
     static void saveError(Context c, String error, String detail) {

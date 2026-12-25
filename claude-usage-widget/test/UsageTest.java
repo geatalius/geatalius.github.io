@@ -29,9 +29,9 @@ public class UsageTest {
         fails("{\"other\":1}");
         fails("[]");
         String orgs = "[{\"uuid\":\"api\",\"capabilities\":[\"api\"]},{\"uuid\":\"a\",\"capabilities\":[\"chat\"]},{\"uuid\":\"b\",\"capabilities\":[\"chat\"]}]";
-        eq("a", Usage.pickOrg(orgs, null));
-        eq("b", Usage.pickOrg(orgs, "b"));
-        eq("a", Usage.pickOrg(orgs, "api"));
+        eq("[a, b, api]", Usage.orgs(orgs, null).toString());
+        eq("[b, a, api]", Usage.orgs(orgs, "b").toString());
+        eq("[a, b, api]", Usage.orgs(orgs, "api").toString());
         eq("x=y", Usage.cookie("a=1; sessionKey=x=y", "sessionKey"));
         eq(null, Usage.cookie("sessionKeyLC=1; sessionKey=", "sessionKey"));
         String key = "sk-ant-sid01-abcDEF_123-456789012345";
@@ -39,6 +39,13 @@ public class UsageTest {
         eq(key, Usage.sessionKey("sessionKey=" + key + ";"));
         eq(null, Usage.sessionKey(key + "; Domain=evil"));
         eq(null, Usage.sessionKey(""));
+        Usage n = Usage.parse("{\"five_hour\":null,\"limits\":[{\"kind\":\"session\",\"percent\":25,\"resets_at\":\"2026-01-22T19:00:00Z\",\"scope\":null},"
+                + "{\"kind\":\"weekly\",\"percent\":90,\"scope\":{\"model\":\"x\"}},{\"kind\":\"weekly_all\",\"percent\":40}]}");
+        eq(75, n.fiveHour().remaining);
+        eq(1769108400000L, n.fiveHour().resetsAt);
+        eq(60, n.weekly().remaining);
+        eq(0, Usage.parse("{\"five_hour\":null,\"seven_day\":null}").windows.size());
+        eq("five_hour=없음, limits, 한도:session", Usage.describe("{\"five_hour\":null,\"limits\":[{\"kind\":\"session\",\"percent\":3}]}"));
         System.out.println("tests ok");
     }
 }

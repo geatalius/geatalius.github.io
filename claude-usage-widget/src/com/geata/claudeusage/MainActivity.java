@@ -106,7 +106,7 @@ public class MainActivity extends Activity {
         }
         ((TextView) findViewById(R.id.extra)).setText(extra);
         String detail = Store.detail(this);
-        if (!Store.error(this).equals(Store.OK) && !detail.isEmpty())
+        if (!detail.isEmpty())
             ((TextView) findViewById(R.id.extra)).append((extra.length() > 0 ? "\n" : "") + "오류 정보: " + detail);
         show(R.id.extra, !detail.isEmpty() || extra.length() > 0);
         boolean needLogin = !loggedIn() || Store.error(this).equals(Store.LOGIN);
@@ -158,7 +158,7 @@ public class MainActivity extends Activity {
     private void checkLogin(WebView v) {
         if (v != web || !loggedIn()) return;
         CookieManager.getInstance().flush();
-        Store.saveError(this, Store.OK, "");
+        Store.saveError(this, Store.FAILED, "");
         v.post(new Runnable() {
             @Override public void run() {
                 if (web == null) return;
