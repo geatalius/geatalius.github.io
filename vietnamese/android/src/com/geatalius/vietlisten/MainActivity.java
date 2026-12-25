@@ -323,7 +323,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                 askBulk();
             }
         });
-        sub.addView(bulk, lp(0, dp(48), 1, 4, 0, 0, 0));
+        if (BuildInfo.REMOTE_MB > 0) sub.addView(bulk, lp(0, dp(48), 1, 4, 0, 0, 0)); // 음성을 모두 넣은 앱에는 필요 없음
         page.addView(sub, lp(MP, WC, 0, 0, 10, 0, 0));
         setContentView(root);
     }
