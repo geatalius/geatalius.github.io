@@ -88,7 +88,7 @@ public class MainActivity extends Activity {
     private void render() {
         ViewGroup card = (ViewGroup) findViewById(R.id.card);
         card.removeAllViews();
-        card.addView(UsageWidget.build(this, true).apply(this, card));
+        card.addView(UsageWidget.build(this, true, getResources().getConfiguration().screenWidthDp - 40, 110).apply(this, card));
         on(R.id.root, new Runnable() { @Override public void run() { } });
         on(R.id.refresh, new Runnable() {
             @Override public void run() { if (loggedIn()) refresh(); else openLogin(); }
