@@ -13,10 +13,16 @@ final class Store {
     }
 
     static void saveUsage(Context c, String json) {
-        prefs(c).edit().putString("json", json).putLong("at", System.currentTimeMillis()).putString("error", OK).apply();
+        prefs(c).edit().putString("json", json).putLong("at", System.currentTimeMillis())
+                .putString("error", OK).remove("detail").apply();
     }
 
-    static void saveError(Context c, String error) { prefs(c).edit().putString("error", error).apply(); }
+    static void saveError(Context c, String error, String detail) {
+        prefs(c).edit().putString("error", error).putString("detail", detail).apply();
+    }
+
+    /** 실패 원인. 화면 캡처로 공유할 수 있으므로 계정 정보는 넣지 않는다. */
+    static String detail(Context c) { return prefs(c).getString("detail", ""); }
 
     static void clear(Context c) { prefs(c).edit().clear().apply(); }
 

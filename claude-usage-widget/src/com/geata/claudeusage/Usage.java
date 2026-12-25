@@ -84,6 +84,12 @@ final class Usage {
         return first;
     }
 
+    /** 입력값에서 세션 키를 꺼낸다. "sessionKey=값" 형태도 받으며, 형식이 다르면 null */
+    static String sessionKey(String input) {
+        String s = input.trim().replaceFirst("^sessionKey\\s*[=:]\\s*", "").replaceAll("^\"|\"$|;$", "");
+        return s.matches("sk-ant-[A-Za-z0-9_-]{20,}") ? s : null;
+    }
+
     static String cookie(String cookies, String name) {
         if (cookies == null) return null;
         for (String part : cookies.split(";")) {

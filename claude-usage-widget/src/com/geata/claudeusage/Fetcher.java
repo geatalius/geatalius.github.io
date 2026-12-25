@@ -6,6 +6,7 @@ import android.os.Looper;
 import android.webkit.CookieManager;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
@@ -34,6 +35,7 @@ final class Fetcher {
     private final List<Runnable> callbacks = new ArrayList<Runnable>();
     private WebView web;
     private String target;
+    private String detail = "";
     private boolean done;
 
     private Fetcher(Context context) { this.context = context; }
@@ -68,7 +70,13 @@ final class Fetcher {
                 @Override public void onPageFinished(WebView v, String url) { read(url); }
 
                 @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-                    if (r.isForMainFrame()) finish(Store.FAILED);
+                    if (!r.isForMainFrame()) return;
+                    detail = step() + " " + e.getDescription();
+                    finish(Store.FAILED);
+                }
+
+                @Override public void onReceivedHttpError(WebView v, WebResourceRequest r, WebResourceResponse e) {
+                    if (r.isForMainFrame()) detail = step() + " HTTP " + e.getStatusCode();
                 }
             });
             handler.postDelayed(new Runnable() {
@@ -79,6 +87,8 @@ final class Fetcher {
             finish(Store.FAILED);
         }
     }
+
+    private String step() { return ORGS.equals(target) ? "조직" : "사용량"; }
 
     private void open(String url) {
         target = url;
@@ -99,6 +109,7 @@ final class Fetcher {
                 try {
                     handle(new JSONArray("[" + v + "]").optString(0).trim());
                 } catch (JSONException e) {
+                    detail = step() + " 응답 형식이 다름";
                     finish(Store.FAILED);
                 }
             }
@@ -111,6 +122,7 @@ final class Fetcher {
             JSONObject error = new JSONObject(body).optJSONObject("error");
             if (error != null) {
                 String type = error.optString("type");
+                detail += " " + type;
                 boolean auth = type.equals("authentication_error") || body.contains("account_session_invalid")
                         || (type.equals("permission_error") && target.equals(ORGS));
                 finish(auth ? Store.LOGIN : Store.FAILED);
@@ -132,7 +144,7 @@ final class Fetcher {
         if (done) return;
         done = true;
         handler.removeCallbacksAndMessages(null);
-        if (!error.equals(Store.OK)) Store.saveError(context, error);
+        if (!error.equals(Store.OK)) Store.saveError(context, error, detail);
         running = null;
         // WebViewClient 콜백 안에서 바로 파괴하지 않는다
         final WebView w = web;

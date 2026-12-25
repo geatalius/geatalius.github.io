@@ -1,21 +1,28 @@
 package com.geata.claudeusage;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.appwidget.AppWidgetManager;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.net.Uri;
 import android.os.Bundle;
+import android.text.InputType;
 import android.view.View;
 import android.view.ViewGroup;
 import android.webkit.CookieManager;
 import android.webkit.ValueCallback;
+import android.webkit.WebResourceError;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebStorage;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 import java.util.Map;
@@ -29,6 +36,7 @@ public class MainActivity extends Activity {
         on(R.id.login, new Runnable() { @Override public void run() { openLogin(); } });
         on(R.id.logout, new Runnable() { @Override public void run() { logout(); } });
         on(R.id.paste, new Runnable() { @Override public void run() { pasteLink(); } });
+        on(R.id.key, new Runnable() { @Override public void run() { askSessionKey(); } });
         on(R.id.add, new Runnable() { @Override public void run() { addWidget(); } });
     }
 
@@ -97,7 +105,10 @@ public class MainActivity extends Activity {
                     .append(": ").append(w.remaining).append("%  ").append(UsageWidget.resetText(this, w, now));
         }
         ((TextView) findViewById(R.id.extra)).setText(extra);
-        show(R.id.extra, extra.length() > 0);
+        String detail = Store.detail(this);
+        if (!Store.error(this).equals(Store.OK) && !detail.isEmpty())
+            ((TextView) findViewById(R.id.extra)).append((extra.length() > 0 ? "\n" : "") + "오류 정보: " + detail);
+        show(R.id.extra, !detail.isEmpty() || extra.length() > 0);
         boolean needLogin = !loggedIn() || Store.error(this).equals(Store.LOGIN);
         show(R.id.login, needLogin);
         show(R.id.logout, !needLogin);
@@ -114,7 +125,20 @@ public class MainActivity extends Activity {
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
+        // 로그인 화면의 사람 확인(다른 도메인의 iframe)이 쿠키를 쓸 수 있어야 한다
+        CookieManager.getInstance().setAcceptThirdPartyCookies(web, true);
+        show(R.id.login_error, false);
         web.setWebViewClient(new WebViewClient() {
+            @Override public void onReceivedHttpError(WebView v, WebResourceRequest r, WebResourceResponse e) {
+                Uri u = r.getUrl();
+                if (v == web && "claude.ai".equals(u.getHost()) && String.valueOf(u.getPath()).contains("/api/"))
+                    loginError("HTTP " + e.getStatusCode() + " " + u.getPath());
+            }
+
+            @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
+                if (v == web && r.isForMainFrame()) loginError(String.valueOf(e.getDescription()));
+            }
+
             @Override public void onPageFinished(WebView v, String url) { checkLogin(v); }
 
             @Override public void doUpdateVisitedHistory(WebView v, String url, boolean reload) { checkLogin(v); }
@@ -134,7 +158,7 @@ public class MainActivity extends Activity {
     private void checkLogin(WebView v) {
         if (v != web || !loggedIn()) return;
         CookieManager.getInstance().flush();
-        Store.saveError(this, Store.OK);
+        Store.saveError(this, Store.OK, "");
         v.post(new Runnable() {
             @Override public void run() {
                 if (web == null) return;
@@ -160,6 +184,34 @@ public class MainActivity extends Activity {
         Uri uri = Uri.parse(text);
         if (web != null && "https".equals(uri.getScheme()) && "claude.ai".equals(uri.getHost())) web.loadUrl(text);
         else toast("복사한 내용이 claude.ai 로그인 링크가 아닙니다.");
+    }
+
+    private void loginError(String detail) {
+        ((TextView) findViewById(R.id.login_error)).setText("요청 실패: " + detail);
+        show(R.id.login_error, true);
+    }
+
+    private void askSessionKey() {
+        final EditText input = new EditText(this);
+        input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        input.setHint("sk-ant-…");
+        new AlertDialog.Builder(this).setTitle(R.string.session_key).setMessage(R.string.session_help).setView(input)
+                .setNegativeButton(android.R.string.cancel, null)
+                .setPositiveButton(android.R.string.ok, new DialogInterface.OnClickListener() {
+                    @Override public void onClick(DialogInterface d, int which) {
+                        String key = Usage.sessionKey(input.getText().toString());
+                        if (key == null) toast("세션 키 형식이 아닙니다. sk-ant-로 시작하는 값 전체를 복사해 주세요.");
+                        else useSessionKey(key);
+                    }
+                }).show();
+    }
+
+    private void useSessionKey(String key) {
+        CookieManager.getInstance().setCookie(Fetcher.HOME,
+                "sessionKey=" + key + "; Domain=.claude.ai; Path=/; Max-Age=2419200; Secure; HttpOnly; SameSite=Lax",
+                new ValueCallback<Boolean>() {
+                    @Override public void onReceiveValue(Boolean ok) { if (web != null) checkLogin(web); }
+                });
     }
 
     private void clearSession(final ValueCallback<Boolean> done) {

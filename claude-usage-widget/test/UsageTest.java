@@ -34,6 +34,11 @@ public class UsageTest {
         eq("a", Usage.pickOrg(orgs, "api"));
         eq("x=y", Usage.cookie("a=1; sessionKey=x=y", "sessionKey"));
         eq(null, Usage.cookie("sessionKeyLC=1; sessionKey=", "sessionKey"));
+        String key = "sk-ant-sid01-abcDEF_123-456789012345";
+        eq(key, Usage.sessionKey(" " + key + "\n"));
+        eq(key, Usage.sessionKey("sessionKey=" + key + ";"));
+        eq(null, Usage.sessionKey(key + "; Domain=evil"));
+        eq(null, Usage.sessionKey(""));
         System.out.println("tests ok");
     }
 }
