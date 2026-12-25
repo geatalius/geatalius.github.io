@@ -15,7 +15,7 @@
 XNLI가 비영리 조건이므로 이 모음 전체를 **상업적으로 쓰지 마세요.**
 
 ## 음성
-[Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (OpenRAIL-M)로 만든 **합성 음성**입니다. 사람이 녹음한 것이 아닙니다. 베트남어는 0번, 한국어는 5번 목소리이고 형식은 Ogg Opus입니다.
+[Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (OpenRAIL-M)로 만든 **합성 음성**입니다. 사람이 녹음한 것이 아닙니다. 베트남어는 0번, 한국어는 5번 목소리이고 형식은 Ogg Opus입니다. 초급(03399번까지)과 한국어는 5단계·속도 1.0, 03400번부터의 베트남어는 발음이 뭉개지는 문장을 줄이려고 10단계·속도 1.1로 만들었습니다.
 파일 위치: `audio/vi/001/00123.ogg`, `audio/ko/001/00123.ogg` (폴더는 번호 앞 세 자리).
 
 ## 난이도
