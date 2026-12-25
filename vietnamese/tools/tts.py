@@ -18,7 +18,7 @@ def one(r):
     try:
         if E=='piper': a=tts.generate(t,sid=0,speed=0.95)
         else:
-            g=so.GenerationConfig(); g.sid=SID; g.num_steps=int(os.environ.get('STEPS','5')); g.speed=1.0; g.extra={'lang':LG}
+            g=so.GenerationConfig(); g.sid=SID; g.num_steps=int(os.environ.get('STEPS','5')); g.speed=float(os.environ.get("SPEED","1.0")); g.extra={'lang':LG}
             a=tts.generate(t,g)
         s=np.array(a.samples,dtype='float32')
         if len(s)<a.sample_rate*0.25: return i,0,'short'
