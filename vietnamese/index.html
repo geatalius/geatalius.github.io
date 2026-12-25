@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>베트남어 문장 듣기</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#fff;--surface:#f1f1ef;--ink:#17130f;--muted:#66605a;--line:#dedbd6;--vi:#ffe27a;--vi2:#ffb800;--ko:#cfe6ff;--ko2:#86c1ff;--accent:#c8201e}
+@media(prefers-color-scheme:dark){:root{--bg:#15120f;--surface:#24201c;--ink:#f7f3ec;--muted:#b3aaa0;--line:#3a342e;--vi:#4a3900;--vi2:#8a6a00;--ko:#12395c;--ko2:#1f66a6}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
+main{max-width:860px;margin:auto;padding:12px 16px 48px}
+button,select,input{font:inherit;color:var(--ink);background:var(--surface);border:0;border-radius:14px;min-height:48px;padding:0 14px}
+button{font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.top{display:flex;align-items:center;gap:12px}.top b{font-size:20px;flex:1}
+#level{background:var(--accent);color:#fff;border-radius:10px;padding:3px 12px;font-weight:700}
+#seek{width:100%;accent-color:var(--accent);padding:0;background:none}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.on{background:var(--ink)!important;color:var(--bg)!important}
+.near{color:var(--muted);margin:12px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.5em}
+.box{background:var(--surface);border-radius:18px;padding:14px 18px 18px;margin-top:10px}
+.box small{font-size:15px;font-weight:700;color:var(--muted)}.box p{margin:4px 0 0}
+#vi{font-size:clamp(25px,6vw,42px);font-weight:700;line-height:1.35}#ko{font-size:clamp(20px,4.6vw,30px);line-height:1.45}
+.box.now small{color:var(--ink)}#vb.now{background:var(--vi)}#kb.now{background:var(--ko)}
+#vb mark{background:var(--vi2);color:inherit}#kb mark{background:var(--ko2);color:inherit}
+#play{background:var(--accent);color:#fff;font-size:22px;flex:1.7;min-height:68px}
+#msg{color:var(--accent);font-weight:700;text-align:center;min-height:1.6em;margin:8px 0}
+h2{font-size:22px;margin:36px 0 10px}
+#list{list-style:none;margin:12px 0;padding:0}
+#list li{border-top:1px solid var(--line);padding:12px 6px;display:grid;grid-template-columns:1fr auto auto;gap:2px 8px;align-items:center}
+#list li>div{cursor:pointer}#list li b{display:block;font-size:19px}#list li small{color:var(--muted)}#list li.now{background:var(--vi)}
+#list button{min-height:44px;padding:0 12px;font-size:15px}
+footer{color:var(--muted);font-size:15px;margin-top:32px}a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span id="level">–</span><b id="count">불러오는 중…</b><span id="pct"></span></div>
+  <input id="seek" type="range" min="0" value="0" aria-label="읽는 위치">
+  <div class="row" id="levels"><button>초급</button><button>중급</button><button>고급</button></div>
+  <p class="near" id="before"></p>
+  <div class="box" id="vb"><small>베트남어</small><p id="vi" lang="vi"></p></div>
+  <div class="box" id="kb"><small>한국어</small><p id="ko"></p></div>
+  <p class="near" id="after"></p>
+  <p id="msg" role="status"></p>
+  <div class="row"><button id="prev">이전</button><button id="play">▶ 재생</button><button id="next">다음</button></div>
+  <div class="row" style="margin-top:10px"><select id="speed" aria-label="읽는 속도"><option value="0.7">속도 0.7</option><option value="0.85">속도 0.85</option><option value="1" selected>속도 1.0</option><option value="1.2">속도 1.2</option></select><button id="app">안드로이드 앱 받기</button></div>
+
+  <h2>문장 색인</h2>
+  <input id="find" type="search" placeholder="베트남어·한국어 또는 번호로 검색" style="width:100%">
+  <ul id="list"></ul>
+  <div class="row"><button id="pp">이전 쪽</button><button id="pg" disabled></button><button id="np">다음 쪽</button></div>
+  <footer>
+    <p>표 파일: <a href="data/vietnamese-sentences.xlsx">엑셀</a> · <a href="data/vietnamese-sentences.csv">CSV</a> · <a href="SOURCES.md">자료 출처와 이용 조건</a></p>
+    <p>음성은 음성합성 프로그램(Supertonic 3)으로 만든 소리이며 사람이 녹음한 것이 아닙니다. 노란색·파란색으로 채워지는 읽는 위치는 재생 시간으로 어림한 것입니다.</p>
+  </footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='vietlisten.index';
+let S=[],i=0,lang=0,playing=false,token=0,timer=0,page=0,hits=[];
+const au=new Audio();au.preload='auto';const ahead=new Audio();ahead.preload='auto';
+const url=(s,l)=>`audio/${l?'ko':'vi'}/${s[0].slice(0,3)}/${s[0]}.ogg`;
+const plain=t=>t.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d');
+function show(){
+  const s=S[i];$('level').textContent=s[1];$('count').textContent=`${(i+1).toLocaleString()} / ${S.length.toLocaleString()}`;
+  $('pct').textContent=((i+1)*100/S.length).toFixed(1)+'%';$('seek').value=i;
+  for(const b of $('levels').children)b.classList.toggle('on',b.textContent===s[1]);
+  $('before').textContent=i?S[i-1][2]:'';$('after').textContent=S[i+1]?.[2]??'';
+  $('vi').textContent=s[2];$('ko').textContent=s[3];
+  [$('vb'),$('kb')].forEach((b,l)=>{const on=playing&&l===lang;b.classList.toggle('now',on);b.firstChild.textContent=(on?'▶ ':'')+(l?'한국어':'베트남어')+(on?' 읽는 중':'')});
+  $('play').textContent=playing?'❚❚ 멈춤':'▶ 재생';
+  for(const li of $('list').children)li.classList.toggle('now',+li.dataset.i===i);
+  if('mediaSession'in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s[2],artist:s[3],album:s[1]});navigator.mediaSession.playbackState=playing?'playing':'paused'}
+}
+function read(){
+  clearTimeout(timer);const t=++token,s=S[i];localStorage.setItem(KEY,i);show();
+  au.src=url(s,lang);au.playbackRate=au.defaultPlaybackRate=+$('speed').value;
+  au.onended=()=>{if(t===token)timer=setTimeout(step,lang?900:450)};
+  au.onerror=()=>{if(t===token){stop();$('msg').textContent='음성을 불러오지 못했습니다. 인터넷 연결을 확인하고 재생을 눌러 주세요.'}};
+  au.play().then(()=>$('msg').textContent='').catch(e=>{if(t===token&&e.name==='NotAllowedError'){stop();$('msg').textContent='재생을 누르면 이 위치부터 이어서 읽습니다.'}});
+  ahead.src=lang?(S[i+1]?url(S[i+1],0):''):url(s,1);
+}
+function step(){if(!playing)return;if(!lang)lang=1;else if(i+1<S.length){i++;lang=0}else{stop();$('msg').textContent='마지막 문장까지 모두 들었습니다.';return}read()}
+function start(){if(i===S.length-1&&lang===1)i=0;playing=true;lang=0;$('msg').textContent='';read()}
+function stop(){playing=false;token++;clearTimeout(timer);au.pause();if(S.length)show()}
+function jump(n){i=Math.max(0,Math.min(S.length-1,n));lang=0;localStorage.setItem(KEY,i);if(playing)read();else show()}
+function one(n,l){stop();const t=++token;au.src=url(S[n],l);au.playbackRate=au.defaultPlaybackRate=+$('speed').value;au.onended=null;au.onerror=()=>{if(t===token)$('msg').textContent='음성을 불러오지 못했습니다.'};au.play().catch(()=>{})}
+function paint(){
+  if(playing&&au.duration&&!au.paused){const t=S[i][2+lang],n=Math.round(t.length*au.currentTime/au.duration);let e=n<1?0:t.indexOf(' ',n-1);if(e<0)e=t.length;
+    const m=document.createElement('mark');m.textContent=t.slice(0,e);$(lang?'ko':'vi').replaceChildren(m,t.slice(e))}
+  requestAnimationFrame(paint)}
+function rows(){
+  const N=50,max=Math.max(0,Math.ceil(hits.length/N)-1);page=Math.max(0,Math.min(max,page));
+  $('list').replaceChildren(...hits.slice(page*N,page*N+N).map(n=>{const li=document.createElement('li'),d=document.createElement('div'),h=document.createElement('small'),b=document.createElement('b'),k=document.createElement('span');
+    li.dataset.i=n;h.textContent=`${n+1} · ${S[n][1]}`;b.textContent=S[n][2];b.lang='vi';k.textContent=S[n][3];d.append(h,b,k);d.onclick=()=>{jump(n);scrollTo(0,0)};li.append(d);
+    ['베','한'].forEach((x,l)=>{const p=document.createElement('button');p.textContent='▶ '+x;p.setAttribute('aria-label',(l?'한국어':'베트남어')+' 듣기');p.onclick=()=>one(n,l);li.append(p)});li.classList.toggle('now',n===i);return li}));
+  $('pg').textContent=hits.length?`${page+1} / ${max+1}쪽`:'결과 없음'}
+function search(){const q=plain($('find').value.trim());hits=[];S.forEach((s,n)=>{if(!q||String(n+1)===q||s[4].includes(q))hits.push(n)});page=0;rows()}
+$('play').onclick=()=>playing?stop():start();$('prev').onclick=()=>jump(i-1);$('next').onclick=()=>jump(i+1);
+$('seek').onchange=e=>jump(+e.target.value);$('seek').oninput=e=>{$('count').textContent=`${(+e.target.value+1).toLocaleString()} / ${S.length.toLocaleString()}`};
+$('speed').onchange=e=>{au.playbackRate=au.defaultPlaybackRate=+e.target.value;localStorage.setItem('vietlisten.speed',e.target.value)};
+$('levels').onclick=e=>{const l=e.target.textContent,n=S.findIndex(s=>s[1]===l);if(e.target.tagName==='BUTTON'&&n>=0)jump(n)};
+$('find').oninput=search;$('pp').onclick=()=>{page--;rows()};$('np').onclick=()=>{page++;rows()};
+$('app').onclick=()=>location.href='../files/viet-listen-1.0.apk';
+if('mediaSession'in navigator){const m=navigator.mediaSession;m.setActionHandler('play',start);m.setActionHandler('pause',stop);m.setActionHandler('nexttrack',()=>jump(i+1));m.setActionHandler('previoustrack',()=>jump(i-1))}
+$('speed').value=localStorage.getItem('vietlisten.speed')||'1';
+fetch('data/sentences.tsv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+  S=t.trim().split('\n').map(l=>{const f=l.split('\t');f.push(plain(f[2]+' '+f[3]));return f});
+  i=Math.min(S.length-1,+localStorage.getItem(KEY)||0);$('seek').max=S.length-1;hits=S.map((_,n)=>n);page=Math.floor(i/50);show();rows();requestAnimationFrame(paint);
+  if(localStorage.getItem(KEY)!==null)start(); else $('msg').textContent='재생을 누르면 처음부터 읽기 시작합니다.';
+}).catch(()=>{$('count').textContent='문장을 불러오지 못했습니다'});
+}
+</script>
+</body>
+</html>
