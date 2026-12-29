@@ -80,6 +80,7 @@ def build():
             rows+=[x for _,x in r]
         stat.append((f,T,uni,sum(1 for x in rows if x[3]==T)))
     o=[r for l in LV.values() for r in rows if r[0]==l]
+    k=next(i for i,r in enumerate(o) if r[1]=='Chào anh!'); o[0],o[k]=o[k],o[0]  # 첫 문장은 인사로
     return o,stat
 if __name__=='__main__':
     o,stat=build()

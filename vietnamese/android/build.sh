@@ -1,6 +1,6 @@
 #!/bin/bash
 # APK 만들기. 필요: JDK 17+, aapt, zipalign, apksigner, dalvik-exchange(dx), android.jar(API 34)
-# ALL=1 을 주면 모든 음성을 넣는다 (약 170MB, 인터넷 불필요). 없으면 초급 음성만 넣는다.
+# ALL=1 을 주면 모든 음성을 넣는다 (약 110MB, 인터넷 불필요). 없으면 초급 음성만 넣는다.
 # 사용: ANDROID_JAR=... KEYSTORE=... KS_PASS=... ./build.sh 출력.apk
 set -euo pipefail
 cd "$(dirname "$0")"; OUT=$(realpath -m "$1"); W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
