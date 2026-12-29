@@ -1,0 +1,14 @@
+# 이유 묻고 답하기
+1|Tại sao?|왜요?
+1|Vì sao anh nghĩ vậy?|왜 그렇게 생각해요?
+1|Không vì sao cả.|그냥요.
+1|Lý do là gì?|이유가 뭐예요?
+1|Ra vậy!|그렇구나!
+2|Chuyện dài lắm, để hôm nào tôi kể.|얘기가 길어요, 언제 한번 얘기해 줄게요.
+2|Hỏi thì hỏi vậy thôi, đừng để ý.|그냥 물어본 거니까 신경 쓰지 마요.
+3|Lý do thì nhiều, nhưng nói cho cùng là tại tôi thiếu can đảm.|이유야 많지만 결국은 제가 용기가 없어서예요.
+1|Tại sao anh [học tiếng Việt=베트남어를 배워요;không ăn=안 먹어요;về sớm thế=이렇게 일찍 가요;cười=웃어요;không ngủ=안 자요;đến muộn=늦었어요;buồn vậy=그렇게 우울해요;mua nhiều thế=이렇게 많이 샀어요;không đi cùng=같이 안 가요;chuyển nhà=이사해요;thích ở đây=여기가 좋아요;đổi việc=직장을 옮겨요;không nói gì=아무 말도 안 해요]?|왜 [1]?
+2|Tôi [đến muộn=늦었어요;không đến được=못 갔어요;phải đổi giờ hẹn=약속 시간을 바꿔야 했어요] vì [kẹt xe=길이 막혀서;xe bị hỏng=오토바이가 고장 나서;con bị ốm=아이가 아파서;trời mưa to=비가 많이 와서;có việc gấp=급한 일이 생겨서;đau bụng=배가 아파서]|[2] [1].
+2|Tôi thích quán này vì [yên tĩnh=조용해서;đồ ăn ngon=음식이 맛있어서;nhân viên thân thiện=직원들이 친절해서;gần nhà=집에서 가까워서;giá rẻ=값이 싸서;nhạc hay=음악이 좋아서;có chỗ ngồi ngoài trời=야외 자리가 있어서]|이 가게가 [1] 좋아요.
+2|[Vì mệt quá=너무 피곤해서;Vì bận quá=너무 바빠서;Vì không có tiền=돈이 없어서] nên tôi [không đi chơi=놀러 안 갔어요;từ chối rồi=거절했어요;ăn tạm mì gói=대충 라면을 먹었어요;hủy chuyến đi=여행을 취소했어요]|[1] [2].
+3|[Không phải tại tôi khó tính=제가 까다로워서가 아니라;Không phải vì tiền=돈 때문이 아니라;Không phải tôi giận=화가 나서가 아니라], [mà vì tôi thấy không công bằng=공평하지 않다고 느껴서예요;mà là tôi cần thời gian suy nghĩ=생각할 시간이 필요해서예요;mà vì tôi lo cho anh thôi=당신이 걱정돼서예요;mà tôi muốn mọi thứ rõ ràng=모든 걸 분명히 하고 싶어서예요]|[1] [2].

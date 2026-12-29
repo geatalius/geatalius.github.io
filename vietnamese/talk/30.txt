@@ -1,0 +1,31 @@
+# 사랑과 연애
+1|Anh yêu em!|사랑해!
+1|Em cũng yêu anh.|나도 사랑해.
+1|Anh nhớ em nhiều lắm.|너무 보고 싶어.
+1|Em có người yêu chưa?|애인 있어요?
+1|Làm bạn gái anh nhé?|내 여자 친구가 되어 줄래?
+1|Lấy anh nhé?|나랑 결혼해 줄래?
+1|Em đồng ý!|좋아요!
+1|Em đẹp lắm!|정말 예뻐!
+1|Anh ôm em một cái nhé.|한번 안아 봐도 돼?
+1|Anh đưa em về nhé.|집에 데려다줄게.
+1|Mình chia tay đi.|우리 헤어져.
+1|Em xin lỗi, em có người yêu rồi.|미안해요, 저 애인 있어요.
+1|Hai người quen nhau lâu chưa?|둘이 사귄 지 오래됐어요?
+2|Anh thích em từ lần đầu gặp mặt.|처음 만났을 때부터 좋아했어.
+2|Cho anh xin một cơ hội được không?|나한테 기회를 한번 줄래?
+2|Em chỉ coi anh là bạn thôi.|저는 그냥 친구로만 생각해요.
+2|Hôm nay là kỷ niệm một năm mình quen nhau.|오늘 우리 사귄 지 일 년 되는 날이야.
+2|Anh quên ngày kỷ niệm nên em giận cả tuần.|기념일을 깜빡해서 일주일 내내 화가 나 있어요.
+2|Yêu xa khổ lắm, chỉ biết gọi điện cho nhau.|장거리 연애는 힘들어요, 전화밖에 못 하니까요.
+2|Đừng nhắn tin với người yêu cũ nữa.|전 애인하고 문자 그만해.
+3|Yêu nhau thì dễ, sống với nhau cả đời mới khó.|사랑하는 건 쉬워도 평생 같이 사는 게 어렵죠.
+3|Em không cần quà đắt tiền, em chỉ cần anh dành thời gian cho em.|비싼 선물은 필요 없어, 나한테 시간을 좀 내줬으면 좋겠어.
+3|Chia tay rồi mới biết mình thương người ta nhiều đến vậy.|헤어지고 나서야 그 사람을 그렇게 사랑했다는 걸 알았어요.
+1|Anh [nhớ em lắm=정말 보고 싶어;thương em lắm=정말 사랑해;sẽ chờ em=기다릴게;tin em mà=너를 믿어;lo cho em=네가 걱정돼;thích em thật lòng=너를 진심으로 좋아해;chỉ có em thôi=나한텐 너밖에 없어;luôn ở bên em=항상 네 곁에 있을게]|[1].
+1|[Tối nay=오늘 저녁에;Cuối tuần này=이번 주말에;Ngày lễ này=이번 휴일에] em [đi xem phim với anh nhé=나랑 영화 보러 갈래;đi ăn tối với anh nhé=나랑 저녁 먹을래;về nhà anh chơi nhé=우리 집에 놀러 올래;muốn đi đâu=어디 가고 싶어;có rảnh không=시간 있어;đi biển với anh nhé=나랑 바다에 갈래;gặp bố mẹ anh nhé=우리 부모님 만나 볼래]?|[1] [2]?
+2|Em thích [người vui tính=재미있는 사람이;người biết lắng nghe=얘기를 잘 들어 주는 사람이;người chững chạc=듬직한 사람이;anh cười=오빠 웃는 게;anh nấu ăn=오빠가 요리해 주는 게;đi dạo với anh=오빠랑 산책하는 게;những bất ngờ nhỏ=작은 깜짝 선물이;người chăm chỉ=성실한 사람이]|저는 [1] 좋아요.
+2|[Anh ấy=그 사람은;Bạn trai em=제 남자 친구는;Bạn gái anh=내 여자 친구는;Người yêu tôi=제 애인은] [hiền lắm=정말 착해요;hay ghen=질투가 많아요;ngọt ngào lắm=정말 다정해요;ít nói mà chu đáo=말은 없어도 세심해요;nhắn tin cho tôi suốt=하루 종일 문자를 보내요;đang giận tôi=저한테 화가 나 있어요;sống ở xa=멀리 살아요;nấu ăn giỏi=요리를 잘해요]|[1] [2].
+2|[Sao=왜;Dạo này sao=요즘 왜] em [không trả lời tin nhắn=문자에 답을 안 해;lạnh lùng với anh thế=나한테 이렇게 차가워;hay giận thế=자꾸 화를 내;không nói gì với anh=나한테 아무 말도 안 해;tránh mặt anh=나를 피해;ít gọi cho anh thế=전화도 잘 안 해]?|[1] [2]?
+3|[Dù có cãi nhau=싸우더라도;Dù ở xa=멀리 있어도;Dù bận đến đâu=아무리 바빠도;Sau này có thế nào=나중에 어떻게 되든] [mình cũng đừng bỏ nhau nhé=우리 헤어지지 말자;ngày nào cũng phải nói chuyện nhé=매일 꼭 얘기하자;nhớ là anh luôn thương em=내가 항상 사랑한다는 거 잊지 마;đừng để qua đêm mới làm lành=화해는 그날 안에 하자]|[1] [2].|14
+1|Mình [đi dạo=산책할;ăn kem=아이스크림 먹을;chụp ảnh chung=같이 사진 찍을;nắm tay nhau=손잡을;ngồi đây một lát=여기 잠깐 앉을;nghe nhạc cùng nhau=같이 음악 들을;đi biển=바다에 갈] đi em.|우리 [1]까?

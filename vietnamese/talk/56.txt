@@ -1,0 +1,19 @@
+# 계획과 꿈
+1|Anh định làm gì?|뭐 할 생각이에요?
+1|Ước mơ của em là gì?|네 꿈은 뭐야?
+1|Tôi chưa quyết định.|아직 안 정했어요.
+1|Để xem đã.|두고 봐야죠.
+1|Sắp được nghỉ rồi!|곧 휴가다!
+1|Tôi sẽ cố gắng.|노력할게요.
+1|Kỳ nghỉ này anh đi đâu?|이번 휴가에 어디 가요?
+2|Năm nay nhất định tôi phải bỏ thuốc lá.|올해는 꼭 담배를 끊을 거예요.
+2|Tính thì nhiều mà làm chẳng được bao nhiêu.|계획은 많은데 실제로 한 건 별로 없어요.
+2|Cứ đi từng bước một thôi.|한 걸음씩 가면 돼요.
+2|Tôi chỉ mong cả nhà khỏe mạnh.|온 가족이 건강하기만 바라요.
+3|Mười năm nữa tôi muốn sống ở một nơi có thể nhìn thấy biển mỗi sáng.|십 년 뒤에는 매일 아침 바다가 보이는 곳에서 살고 싶어요.
+3|Kế hoạch thay đổi là chuyện bình thường, miễn là mình đừng quên mục tiêu.|계획이야 바뀔 수 있죠, 목표만 잊지 않으면 돼요.
+1|[Ngày mai=내일;Tuần sau=다음 주에;Tháng sau=다음 달에;Cuối tuần này=이번 주말에] tôi sẽ [về Hàn Quốc=한국에 갈;đi khám răng=치과에 갈;đi Đà Nẵng=다낭에 갈;gặp bạn cũ=옛 친구를 만날;dọn nhà=집을 청소할;cắt tóc=머리를 자를;đi mua điện thoại=휴대폰을 사러 갈;bắt đầu tập gym=헬스를 시작할;ăn tối với sếp=부장님과 저녁을 먹을;thi lái xe=운전면허 시험을 볼] |[1] [2] 거예요.
+1|Sau này tôi muốn [mở quán ăn=식당을 열고;làm bác sĩ=의사가 되고;sống ở Việt Nam=베트남에 살고;đi khắp thế giới=세계를 다 돌아보고;có nhà riêng=내 집을 갖고;làm cô giáo=선생님이 되고;viết sách=책을 쓰고;nuôi hai con chó=개 두 마리를 키우고;về quê trồng rau=시골에서 채소를 키우고;nghỉ hưu sớm=일찍 은퇴하고]|나중에 [1] 싶어요.
+2|[Năm nay=올해는;Từ tháng sau=다음 달부터는;Từ hôm nay=오늘부터는] tôi quyết tâm [dậy sớm mỗi ngày=매일 일찍 일어나기로;tiết kiệm hơn=돈을 더 아끼기로;giảm năm ký=오 킬로를 빼기로;học tiếng Việt chăm chỉ=베트남어를 열심히 공부하기로;đọc sách nhiều hơn=책을 더 많이 읽기로;bớt xem điện thoại=휴대폰을 덜 보기로;gọi về nhà thường xuyên=집에 자주 전화하기로]|[1] [2] 마음먹었어요.
+2|Tôi định [xin nghỉ một tuần=일주일 휴가를 낼;đổi chỗ ở=사는 곳을 옮길;mua xe máy=오토바이를 살;học lái xe=운전을 배울;tổ chức sinh nhật ở nhà=집에서 생일 파티를 할;mời bố mẹ sang chơi=부모님을 모셔 올;đi du lịch một mình=혼자 여행을 갈;thi chứng chỉ=자격증 시험을 볼] nhưng [chưa có thời gian=아직 시간이 없어요;còn đang suy nghĩ=아직 고민 중이에요;chưa đủ tiền=아직 돈이 모자라요]|[1] 생각인데 [2].
+3|[Khi nào về hưu=은퇴하면;Khi con lớn=아이가 크면;Khi trả hết nợ=빚을 다 갚으면;Khi tiếng Việt khá hơn=베트남어가 더 늘면] tôi [sẽ sống chậm lại=느긋하게 살 거예요;muốn đi đây đi đó nhiều hơn=여기저기 더 많이 다니고 싶어요;sẽ mở một lớp dạy nấu ăn=요리 교실을 열 거예요;muốn làm việc mình thích=하고 싶은 일을 하고 싶어요]|[1] [2].

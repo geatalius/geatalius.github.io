@@ -82,8 +82,9 @@ public class PlayerService extends Service {
     public void onCreate() {
         super.onCreate();
         list = Library.sentences(this);
+        Library.removeOld(this);
         prefs = getSharedPreferences("position", MODE_PRIVATE);
-        index = Math.max(0, Math.min(list.size() - 1, prefs.getInt("index", 0)));
+        index = Math.max(0, Math.min(list.size() - 1, prefs.getInt("index2", 0)));
         speed = prefs.getFloat("speed", 1f);
         audio = (AudioManager) getSystemService(AUDIO_SERVICE);
         wake = ((PowerManager) getSystemService(POWER_SERVICE)).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "vietlisten:play");
@@ -268,7 +269,7 @@ public class PlayerService extends Service {
     }
 
     private void save() {
-        prefs.edit().putInt("index", index).apply();
+        prefs.edit().putInt("index2", index).apply();
     }
 
     private void read() {

@@ -1,0 +1,27 @@
+# 집 구하기와 이웃
+1|Tôi đang tìm nhà thuê.|집을 구하고 있어요.
+1|Tiền thuê một tháng bao nhiêu?|한 달 월세가 얼마예요?
+1|Cho tôi xem phòng được không?|방 좀 볼 수 있을까요?
+1|Phải đặt cọc bao nhiêu?|보증금은 얼마예요?
+1|Có bao gồm tiền điện nước không?|전기 수도 요금 포함이에요?
+1|Khi nào dọn vào được?|언제 들어올 수 있어요?
+1|Tôi mới chuyển đến đây.|저 새로 이사 왔어요.
+1|Tôi ở phòng bên cạnh.|저 옆방에 살아요.
+1|Chào hàng xóm mới!|새 이웃이시군요, 반가워요!
+1|Ồn quá, tôi không ngủ được.|너무 시끄러워서 잠을 못 자겠어요.
+1|Khu này có an toàn không?|이 동네 안전해요?
+2|Phòng đẹp mà xa chỗ làm quá.|방은 예쁜데 직장에서 너무 멀어요.
+2|Chủ nhà dễ tính, muốn sửa gì cũng được.|집주인이 좋은 분이라 뭘 고쳐도 괜찮대요.
+2|Bớt cho tôi năm trăm nghìn thì tôi ký liền.|오십만 동만 깎아 주시면 바로 계약할게요.
+2|Sáng nào gà nhà bên cũng gáy từ bốn giờ.|옆집 닭이 매일 새벽 네 시부터 울어요.
+2|Biếu cô ít trái cây quê tôi gửi lên.|고향에서 보내 준 과일인데 좀 드세요.
+2|Đi vắng mấy hôm, nhờ chị để ý nhà giúp nhé.|며칠 집을 비우는데 저희 집 좀 봐주세요.
+3|Hợp đồng ghi rõ báo trước một tháng mà giờ ông ấy đòi nhà ngay.|계약서에는 한 달 전에 알린다고 돼 있는데 지금 당장 집을 비우래요.
+3|Bán anh em xa mua láng giềng gần, có việc gì cứ gọi tôi.|이웃사촌이라잖아요, 무슨 일 있으면 저를 불러요.
+3|Tối qua nhà trên lầu hát karaoke đến mười hai giờ đêm, tôi phải lên nhắc.|어젯밤 윗집이 밤 열두 시까지 노래를 불러서 올라가서 한마디 했어요.
+1|Phòng này có [máy lạnh=에어컨;ban công=발코니;bếp=부엌;máy giặt=세탁기;chỗ để xe=주차 공간;cửa sổ=창문;nước nóng=온수;giường=침대;tủ quần áo=옷장;thang máy=엘리베이터;wifi=와이파이] không?|이 방에 [1]{이} 있어요?
+1|Tôi muốn thuê [một phòng nhỏ=작은 방;căn hộ hai phòng ngủ=방 두 개짜리 아파트;nhà nguyên căn=단독 주택;phòng có bếp=부엌 있는 방;phòng gần trường=학교 근처 방;phòng yên tĩnh=조용한 방] [sáu tháng=여섯 달;một năm=일 년;ngắn hạn=단기로]|[1]{을} [2] 빌리고 싶어요.
+1|[Phòng này=이 방은;Căn hộ này=이 아파트는;Khu này=이 동네는] [yên tĩnh lắm=아주 조용해요;gần chợ=시장이 가까워요;hơi tối=좀 어두워요;hơi ồn=좀 시끄러워요;mới xây=새로 지었어요;thoáng mát=바람이 잘 통해요;đắt quá=너무 비싸요;tiện đi lại=교통이 편해요]|[1] [2].|48
+2|[Hàng xóm=이웃 사람들이;Bác chủ nhà=집주인이;Nhà bên cạnh=옆집이;Anh bảo vệ=경비 아저씨가] [tốt bụng lắm=정말 좋아요;hay cho tôi trái cây=과일을 자주 줘요;hay giúp tôi=자주 도와줘요;nói chuyện vui lắm=얘기를 재미있게 해요;nhắc tôi để xe gọn vào=오토바이를 바짝 대래요]|[1] [2].
+2|Phiền anh [vặn nhỏ nhạc lại=음악 소리 좀 줄여;đừng để xe chắn cửa=문 앞에 차를 세우지 말아;đừng hút thuốc ở hành lang=복도에서 담배 피우지 말아;nhận hàng giúp tôi=택배 좀 받아;giữ yên lặng sau mười giờ=열 시 이후엔 조용히 해;dời xe qua một chút=차를 조금만 빼] nhé.|죄송하지만 [1] 주세요.
+3|[Tìm nhà ở thành phố=도시에서 집 구하기가;Chuyển nhà=이사하는 게] [mệt hơn tôi tưởng=생각보다 힘들어요;tốn đủ thứ tiền=이래저래 돈이 많이 들어요;đúng là phải có duyên=정말 인연이 있어야 되는 것 같아요;mà có người quen giới thiệu thì nhanh lắm=아는 사람이 소개해 주면 금방이에요]|[1] [2].

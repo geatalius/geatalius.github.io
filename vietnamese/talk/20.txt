@@ -1,0 +1,28 @@
+# 버스와 기차
+1|Xe buýt này có đi chợ Bến Thành không?|이 버스 벤탄 시장 가요?
+1|Mấy giờ có chuyến tiếp theo?|다음 차는 몇 시에 있어요?
+1|Xe chạy mấy tiếng?|몇 시간 걸려요?
+1|Tôi xuống ở đâu?|어디서 내려요?
+1|Đến nơi thì báo tôi nhé.|도착하면 알려 주세요.
+1|Chỗ này còn trống không?|이 자리 비었어요?
+1|Đây là chỗ của tôi.|여기 제 자리인데요.
+1|Tôi bị say xe.|저 차멀미해요.
+1|Xe đến rồi kìa!|버스 왔어요!
+1|Trễ tàu mất rồi!|기차를 놓쳤어요!
+1|Mua vé ở đâu?|표는 어디서 사요?
+1|Xe có dừng nghỉ không?|중간에 쉬어요?
+2|Giường nằm tầng dưới hết chưa ạ?|아래층 침대칸은 다 나갔어요?
+2|Tàu trễ nửa tiếng, thông báo rồi đó.|기차가 삼십 분 늦는대요, 방송 나왔어요.
+2|Bác tài ơi, cho tôi xuống trạm tới.|기사님, 다음 정류장에서 내려 주세요.
+2|Nhường ghế cho bà cụ đi em.|할머니께 자리 양보해요.
+2|Coi chừng móc túi, đeo ba lô ra phía trước đi.|소매치기 조심해요, 배낭은 앞으로 메요.
+2|Xe giường nằm rẻ nhưng hơi khó ngủ.|침대 버스는 싸지만 잠자기가 좀 힘들어요.
+3|Đi tàu hỏa tuy lâu nhưng được ngắm cảnh dọc bờ biển.|기차는 오래 걸리지만 해안선을 따라 경치를 볼 수 있어요.
+3|Dịp Tết phải mua vé trước cả tháng, để sát ngày là hết sạch.|설에는 한 달 전에 표를 사야지, 닥쳐서 사려면 하나도 없어요.
+1|Cho tôi [một vé=한 장;hai vé=두 장;ba vé=세 장] đi [Đà Nẵng=다낭;Huế=후에;Sa Pa=사파;Nha Trang=냐짱;Đà Lạt=달랏;Hải Phòng=하이퐁;Vũng Tàu=붕따우;Hội An=호이안].|[2] 가는 표 [1] 주세요.|44
+1|[Xe buýt=버스는;Tàu=기차는;Chuyến cuối=막차는;Chuyến đầu tiên=첫차는;Xe đi Đà Lạt=달랏 가는 차는;Xe khách=시외버스는] chạy lúc [sáu giờ sáng=아침 여섯 시에;mười giờ tối=밤 열 시에;hai giờ chiều=오후 두 시에;bảy giờ rưỡi=일곱 시 반에]|[1] [2] 출발해요.|36
+1|Từ [Hà Nội=하노이;Sài Gòn=사이공;đây=여기] đến [Đà Nẵng=다낭;Huế=후에;Sa Pa=사파;Nha Trang=냐짱;Đà Lạt=달랏] [mất mấy tiếng=몇 시간 걸려요;giá vé bao nhiêu=표가 얼마예요;có tàu không=기차가 있어요]?|[1]에서 [2]까지 [3]?|44
+2|Tôi muốn [đổi vé=표를 바꾸고;trả vé=표를 환불받고;đặt vé khứ hồi=왕복표를 예약하고;đổi chỗ ngồi=자리를 바꾸고;mua vé cho ngày mai=내일 표를 사고;đặt ghế gần cửa sổ=창가 자리를 예약하고;gửi hành lý=짐을 부치고] [được không=싶은데 돼요;thì hỏi ở đâu=싶은데 어디에 물어봐요]?|[1] [2]?
+2|[Trạm này=이 정류장에는;Chỗ này=여기에는] [xe số mấy dừng=몇 번 버스가 서요;bao lâu có một chuyến=얼마 만에 한 대씩 와요;có xe đi sân bay không=공항 가는 버스가 있어요;xe chạy đến mấy giờ=몇 시까지 버스가 다녀요]?|[1] [2]?
+3|[Nếu lỡ chuyến này=이 차를 놓치면;Nếu hết vé tàu=기차표가 없으면] thì [phải chờ đến sáng mai=내일 아침까지 기다려야 해요;mình đi xe khách vậy=시외버스를 타고 가요;coi như hỏng kế hoạch=계획이 다 틀어져요]|[1] [2].
+3|Nếu xe đến trễ thì gọi cho tôi, muộn mấy tôi cũng ra đón.|버스가 늦으면 전화해요, 아무리 늦어도 마중 나갈게요.

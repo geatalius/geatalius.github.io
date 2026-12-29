@@ -1,0 +1,33 @@
+# 기분과 감정
+1|Hôm nay tôi vui lắm!|오늘 기분 정말 좋아요!
+1|Tôi buồn quá.|너무 슬퍼요.
+1|Tôi hơi lo.|좀 걱정돼요.
+1|Tức quá đi mất!|열받아 죽겠어요!
+1|Hồi hộp quá!|너무 떨려요!
+1|Chán quá!|너무 지루해요!
+1|Hết hồn!|깜짝이야!
+1|Tôi sợ lắm.|너무 무서워요.
+1|Sao mặt buồn thế?|왜 그렇게 슬픈 얼굴이에요?
+1|Đừng khóc nữa.|울지 마요.
+1|Đừng buồn nữa nhé.|기운 내요.
+1|Anh giận à?|화났어요?
+1|Tôi không giận đâu.|화 안 났어요.
+1|Tôi nhớ nhà quá.|집이 너무 그리워요.
+1|Ngại quá!|너무 쑥스러워요!
+1|Có tôi ở đây rồi.|내가 옆에 있잖아요.
+2|Tôi muốn ở một mình một lúc.|잠깐 혼자 있고 싶어요.
+2|Muốn khóc thì cứ khóc cho nhẹ lòng.|울고 싶으면 울어요, 마음이 좀 풀리게.
+2|Tôi thất vọng vì mọi chuyện không như ý.|일이 뜻대로 안 돼서 실망했어요.
+2|Nghe tin đó tôi mừng rơi nước mắt.|그 소식 듣고 기뻐서 눈물이 났어요.
+2|Tự dưng hôm nay thấy trống trải trong lòng.|오늘따라 괜히 마음이 허전해요.
+2|Anh ấy nói thế làm tôi tự ái.|그 사람이 그렇게 말해서 자존심이 상했어요.
+3|Giận thì giận vậy thôi chứ trong lòng vẫn thương.|화를 내긴 해도 마음속으로는 여전히 아껴요.
+3|Đừng giữ trong lòng, nói ra được là nhẹ đi một nửa rồi.|속에 담아 두지 마요, 말하고 나면 반은 풀려요.
+3|Có những ngày chẳng vì lý do gì mà thấy mệt mỏi kinh khủng.|아무 이유 없이 너무 지치는 날이 있어요.
+1|[Tôi=저는;Hôm nay tôi=오늘은;Dạo này tôi=요즘은] [vui lắm=정말 즐거워요;buồn quá=너무 슬퍼요;mệt lắm=정말 피곤해요;chán quá=너무 심심해요;lo quá=너무 걱정돼요;cô đơn quá=너무 외로워요;hạnh phúc lắm=정말 행복해요;căng thẳng quá=너무 긴장돼요;thoải mái lắm=아주 편안해요;bực mình quá=너무 짜증 나요]|[1] [2].
+1|Đừng [lo=걱정하;khóc=울;giận=화내;sợ=무서워하;ngại=어색해하;buồn=슬퍼하;căng thẳng=긴장하;thất vọng=실망하;nóng=흥분하] [nữa=;quá=너무;nhé=]!|[2] [1]지 마세요!
+2|Tôi vui vì [được gặp lại anh=다시 만나서;có nhiều bạn mới=새 친구가 많이 생겨서;con khỏe mạnh=아이가 건강해서;tìm được nhà rồi=집을 구해서;mọi người thích món tôi nấu=다들 제 요리를 좋아해 줘서;thi đậu rồi=시험에 붙어서;cuối cùng cũng xong việc=드디어 일이 끝나서]|[1] 기뻐요.
+2|Tôi buồn vì [sắp phải chia tay mọi người=곧 다들과 헤어져야 해서;bạn thân chuyển đi xa=친한 친구가 멀리 이사 가서;con mèo bị ốm=고양이가 아파서;không được về nhà dịp Tết=설에 집에 못 가서;bị hiểu lầm=오해를 받아서;chẳng ai nhớ sinh nhật tôi=아무도 제 생일을 기억 못 해서]|[1] 속상해요.
+2|Tôi lo [con đi học một mình=아이가 혼자 학교 다니는 게;mẹ ở nhà một mình=어머니가 혼자 집에 계시는 게;không kịp giờ=시간에 못 맞출까 봐;thi rớt=시험에 떨어질까 봐;tiền nhà tháng này=이번 달 집세가;nói sai tiếng Việt=베트남어를 틀리게 말할까 봐] quá.|[1] 너무 걱정돼요.
+2|[Thấy anh cười=웃는 얼굴을 보니까;Nghe giọng mẹ=엄마 목소리를 들으니까;Uống ly trà nóng=따뜻한 차를 마시니까;Ngủ một giấc dậy=한숨 자고 일어나니까;Nói chuyện với em=너랑 얘기하니까;Đi dạo một vòng=한 바퀴 걸으니까] là tôi [thấy đỡ mệt hẳn=피로가 확 풀려요;hết buồn ngay=금방 기분이 풀려요;thấy nhẹ cả người=몸도 마음도 가벼워져요;thấy yên tâm=마음이 놓여요]|[1] [2].
+3|[Lúc chán nản nhất=제일 지쳤을 때;Mỗi khi gặp khó khăn=어려운 일이 있을 때마다;Những lúc yếu lòng=마음이 약해질 때면] tôi [lại nghĩ đến gia đình=가족을 떠올려요;chỉ cần một người lắng nghe=얘기 들어 줄 사람 하나면 돼요;tắt điện thoại rồi đi ngủ sớm=휴대폰을 끄고 일찍 자요;tự nhủ rồi mọi chuyện sẽ qua=다 지나갈 거라고 스스로 다독여요;hay ra biển ngồi một mình=혼자 바다에 나가 앉아 있곤 해요]|[1] [2].

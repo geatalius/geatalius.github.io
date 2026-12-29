@@ -1,0 +1,19 @@
+# 비교하고 고르기
+1|Cái nào tốt hơn?|어느 게 더 좋아요?
+1|Cái nào rẻ hơn?|어느 게 더 싸요?
+1|Hai cái khác nhau thế nào?|두 개가 어떻게 달라요?
+1|Giống nhau mà!|똑같은데요!
+1|Cái này đẹp hơn cái kia.|이게 저것보다 예뻐요.
+1|Khó chọn quá!|고르기 너무 어려워요!
+1|Lấy cả hai luôn!|둘 다 살게요!
+2|Rẻ thì rẻ thật nhưng mau hỏng lắm.|싸긴 진짜 싼데 금방 망가져요.
+2|Càng xem càng thấy khó chọn.|볼수록 더 고르기가 힘들어요.
+2|Tiền nào của nấy thôi.|싼 게 비지떡이죠.
+3|Chọn cái nào rồi cũng tiếc cái kia, thôi cứ theo cảm giác đầu tiên.|뭘 골라도 다른 게 아쉬우니까 그냥 첫 느낌대로 해요.
+1|Anh thích [cà phê hay trà=커피가 좋아요, 차가;biển hay núi=바다가 좋아요, 산이;chó hay mèo=개가 좋아요, 고양이가;mùa hè hay mùa đông=여름이 좋아요, 겨울이;màu đen hay màu trắng=검은색이 좋아요, 흰색이;phở hay bún=쌀국수가 좋아요, 분이;Hà Nội hay Sài Gòn=하노이가 좋아요, 사이공이;đi máy bay hay đi tàu=비행기가 좋아요, 기차가;ở nhà hay ra ngoài=집에 있는 게 좋아요, 나가는 게;ngọt hay cay=단 게 좋아요, 매운 게;ngồi trong hay ngồi ngoài=안이 좋아요, 밖이;sáng hay tối=아침이 좋아요, 저녁이]?|[1] 좋아요?
+1|[Cái này=이게;Quán này=이 가게가;Phòng này=이 방이;Khách sạn này=이 호텔이] [rẻ hơn=더 싸요;tốt hơn=더 좋아요;đẹp hơn=더 예뻐요;sạch hơn=더 깨끗해요;đắt hơn một chút=조금 더 비싸요;rộng hơn=더 넓어요] đấy.|[1] [2].
+2|[Đi máy bay=비행기로 가는 게;Đi tàu=기차로 가는 게;Đi xe máy=오토바이로 가는 게;Đi bộ=걸어가는 게] [nhanh hơn=더 빨라요;rẻ hơn=더 싸요;vui hơn=더 재미있어요;tiện hơn=더 편해요;an toàn hơn=더 안전해요;mệt hơn=더 힘들어요] nhiều.|[1] 훨씬 [2].|18
+2|Tôi thích [nấu ở nhà=집에서 해 먹는 걸;đi một mình=혼자 다니는 걸;sống ở quê=시골에서 사는 걸;nhắn tin=문자 하는 걸;xem ở nhà=집에서 보는 걸;mua ở chợ=시장에서 사는 걸;ngồi ngoài trời=야외에 앉는 걸;dậy sớm=일찍 일어나는 걸] hơn.|저는 [1] 더 좋아해요.
+2|[Giá=가격은;Chất lượng=품질은;Màu sắc=색깔은;Kích cỡ=크기는;Vị=맛은] [cũng gần như nhau=거의 비슷해요;khác nhau nhiều=많이 달라요;tôi thấy được đấy=괜찮은 것 같아요]|[1] [2].
+2|[Hà Nội=하노이가;Đà Nẵng=다낭이;Đà Lạt=달랏이;Hội An=호이안이] [ít xe hơn=차가 더 적어요;yên tĩnh hơn=더 조용해요;đồ ăn rẻ hơn=음식이 더 싸요;dễ sống hơn=살기 더 좋아요;nhiều cảnh đẹp hơn=예쁜 데가 더 많아요] Sài Gòn.|사이공보다 [1] [2].
+3|[So với năm ngoái=작년에 비하면;So với lúc mới sang=처음 왔을 때에 비하면;So với bạn bè cùng tuổi=또래 친구들에 비하면] thì [tôi sống khỏe hơn nhiều=저는 훨씬 건강하게 살고 있어요;mọi thứ đã dễ dàng hơn=모든 게 한결 수월해졌어요;tôi vẫn còn phải cố nhiều=저는 아직 더 노력해야 해요;giá cả tăng chóng mặt=물가가 무섭게 올랐어요]|[1] [2].|9

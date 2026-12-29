@@ -1,0 +1,18 @@
+# 정리하고 헤어질 때
+1|Vui quá, lần sau lại gặp nhé!|정말 즐거웠어요, 다음에 또 봐요!
+1|Muộn rồi, tôi xin phép về.|늦었네요, 이만 가 볼게요.
+1|Về đến nhà nhắn tôi nhé.|집에 도착하면 문자 줘요.
+1|Để tôi tiễn anh ra cửa.|문 앞까지 배웅할게요.
+1|Ở lại chơi thêm chút nữa đi!|조금만 더 놀다 가요!
+1|Cho tôi gửi lời chào cả nhà nhé.|가족분들께 인사 전해 주세요.
+1|Giữ liên lạc nhé!|계속 연락해요!
+1|Đừng quên tôi nhé!|저 잊지 마세요!
+2|Mới đó mà đã đến lúc chia tay rồi.|엊그제 만난 것 같은데 벌써 헤어질 시간이네요.
+2|Rảnh thì ghé nhà tôi chơi, lúc nào cũng được.|시간 나면 우리 집에 놀러 와요, 언제든지 좋아요.
+2|Cảm ơn mọi người, tôi sẽ nhớ lắm.|다들 고마워요, 정말 보고 싶을 거예요.
+2|Hôm nay chơi vui quá, về cẩn thận nhé.|오늘 정말 재미있었어요, 조심히 들어가요.
+3|Chia tay không phải là hết, mình sẽ còn gặp lại nhau mà.|헤어진다고 끝은 아니에요, 우리는 또 만날 거니까요.
+3|Đi đâu thì đi, nhớ rằng ở đây luôn có một người bạn chờ anh.|어디를 가든 여기 언제나 기다리는 친구가 있다는 걸 기억해요.
+3|Cảm ơn vì những ngày vừa qua, tôi học được từ anh nhiều lắm.|그동안 고마웠어요, 당신에게서 정말 많은 걸 배웠어요.
+2|[Hôm nào=언제;Lần sau=다음에;Tháng sau=다음 달에] [ghé nhà tôi ăn cơm=우리 집에 밥 먹으러 와요;mình đi chơi xa=우리 멀리 놀러 가요;tụ tập đông đủ hơn=더 많이 모여요;kể tôi nghe tiếp chuyện đó=그 얘기 마저 해 줘요;mình lại đi nhậu=우리 또 한잔해요] nhé.|[1] [2].
+1|Tôi phải về vì [sáng mai đi làm sớm=내일 일찍 출근해서;con đang đợi=아이가 기다려서;sắp hết xe buýt=버스가 곧 끊겨서;trời sắp mưa=비가 올 것 같아서;buồn ngủ rồi=졸려서;vợ gọi rồi=아내가 전화해서;nhà xa=집이 멀어서].|[1] 가야 해요.

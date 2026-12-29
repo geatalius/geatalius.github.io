@@ -1,0 +1,19 @@
+# 지난 일과 추억
+1|Hôm qua anh làm gì?|어제 뭐 했어요?
+1|Cuối tuần vui không?|주말 재미있었어요?
+1|Hồi nhỏ tôi sống ở quê.|어릴 때 시골에 살았어요.
+1|Anh còn nhớ không?|기억나요?
+1|Tôi không nhớ gì cả.|하나도 기억이 안 나요.
+1|Lâu quá rồi!|정말 오래됐네요!
+1|Chuyến đi thế nào?|여행 어땠어요?
+2|Nhìn ảnh cũ mà buồn cười quá.|옛날 사진 보니까 너무 웃겨요.
+2|Hồi đó làm gì có điện thoại, toàn viết thư tay.|그때는 휴대폰이 어디 있어요, 다 손으로 편지 썼죠.
+2|Nghe bài này là nhớ hồi cấp ba.|이 노래 들으면 고등학교 때가 생각나요.
+2|Trước đây chỗ này toàn là ruộng.|예전에 여기는 다 논이었어요.
+3|Ngày xưa nghèo mà vui, cả xóm xúm lại xem chung một cái tivi.|옛날엔 가난해도 즐거웠어요, 온 동네가 모여서 텔레비전 하나를 같이 봤죠.
+3|Giá mà hồi đó tôi chịu khó học hơn một chút.|그때 조금만 더 열심히 공부했더라면 좋았을 텐데요.
+1|[Hôm qua=어제;Cuối tuần trước=지난 주말에;Tối qua=어젯밤에;Tháng trước=지난달에] tôi [đi xem phim=영화를 봤어요;ăn phở=쌀국수를 먹었어요;gặp bạn=친구를 만났어요;ở nhà nghỉ=집에서 쉬었어요;đi biển=바다에 갔어요;bị cảm=감기에 걸렸어요;mua giày mới=새 신발을 샀어요;đi nhậu=술을 마셨어요;xem bóng đá=축구를 봤어요;đi ăn đám cưới=결혼식에 갔어요]|[1] [2].
+1|Hồi nhỏ tôi [hay bơi ở sông=강에서 자주 수영했어요;sợ ma lắm=귀신을 정말 무서워했어요;ghét ăn rau=채소를 싫어했어요;thích leo cây=나무 타는 걸 좋아했어요;muốn làm phi công=조종사가 되고 싶었어요;hay ốm=자주 아팠어요;ở với bà=할머니와 살았어요;nghịch lắm=장난이 심했어요;học rất chăm=공부를 아주 열심히 했어요]|어릴 때 [1].
+2|[Hồi mới sang Việt Nam=베트남에 처음 왔을 때;Hồi còn sinh viên=대학생 때;Hồi mới cưới=신혼 때;Hồi mới đi làm=취직한 지 얼마 안 됐을 때] tôi [chẳng có đồng nào=돈이 한 푼도 없었어요;ở phòng trọ bé tí=아주 작은 자취방에 살았어요;cái gì cũng lạ=모든 게 낯설었어요;ngày nào cũng ăn mì gói=매일 라면만 먹었어요;hay đi lạc=자주 길을 잃었어요;khóc vì nhớ nhà=집이 그리워서 울었어요;vui lắm=정말 즐거웠어요]|[1] [2].
+2|Tôi từng [sống ở Nhật một năm=일본에서 일 년 산;học đàn piano=피아노를 배운;làm phục vụ bàn=식당에서 서빙한;nuôi thỏ=토끼를 키운;leo núi Phan Xi Păng=판시판산에 오른;đi máy bay một mình=혼자 비행기를 탄;gãy tay=팔이 부러진;gặp người nổi tiếng=유명한 사람을 만난;lạc đường cả buổi=반나절 동안 길을 헤맨;nhầm muối với đường=소금을 설탕으로 착각한] rồi.|[1] 적이 있어요.
+3|[Mỗi lần đi ngang trường cũ=옛 학교 앞을 지날 때마다;Mỗi khi trời mưa=비가 올 때마다;Mỗi lần ăn món này=이 음식을 먹을 때마다;Nhìn tấm ảnh này=이 사진을 보면] tôi lại [nhớ đến bà=할머니 생각이 나요;nhớ những ngày còn trẻ=젊은 시절이 떠올라요;thấy mình đã đi xa quá rồi=참 멀리 왔구나 싶어요;muốn gọi cho đám bạn cũ=옛 친구들에게 전화하고 싶어져요]|[1] [2].

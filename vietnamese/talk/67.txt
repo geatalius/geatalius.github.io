@@ -1,0 +1,14 @@
+# 할 수 있는 것과 못하는 것
+1|Anh làm được không?|할 수 있어요?
+1|Tôi làm được.|할 수 있어요.
+1|Tôi không làm được.|못 하겠어요.
+1|Dễ ợt!|식은 죽 먹기죠!
+1|Khó quá, tôi chịu.|너무 어려워요, 포기할래요.
+2|Tập dần rồi cũng quen thôi.|차차 연습하면 익숙해져요.
+2|Để tôi thử xem, không chắc được đâu nhé.|한번 해 볼게요, 장담은 못 해요.
+3|Không phải tôi không muốn làm, mà là sức tôi có hạn.|하기 싫어서가 아니라 제 힘에 한계가 있어서 그래요.
+1|Tôi biết [bơi=수영할;lái xe máy=오토바이 탈;nấu món Việt=베트남 음식 할;chơi đàn ghi ta=기타 칠;nói tiếng Anh=영어 할;sửa máy tính=컴퓨터 고칠;cắt tóc=머리 자를;đánh cờ=바둑 둘;làm bánh=빵 만들;nhảy=춤출;chụp ảnh đẹp=사진 잘 찍을;may quần áo=옷 만들] [rồi=;một chút=조금]|저는 [2] [1] 줄 알아요.|12
+1|Tôi không biết [bơi=수영할;lái xe=운전할;nấu ăn=요리할;hát=노래할;đi xe đạp=자전거 탈;nói tiếng Trung=중국어 할;dùng máy này=이 기계 쓸;chơi bài=카드놀이 할;uống rượu=술 마실;nhảy=춤출].|저는 [1] 줄 몰라요.
+2|Tôi không thể [ngủ khi có ánh sáng=빛이 있으면 못 자요;ăn cay được=매운 건 못 먹어요;dậy sớm được=일찍은 못 일어나요;nói dối anh được=당신한테 거짓말은 못 하겠어요;sống thiếu cà phê=커피 없이는 못 살아요;tập trung khi ồn=시끄러우면 집중을 못 해요;đi giày cao gót=하이힐은 못 신어요;đợi thêm nữa=더는 못 기다려요;quên chuyện đó=그 일을 못 잊어요;xem phim ma=공포 영화는 못 봐요].|저는 [1].
+2|[Anh=;Chị=;Bạn=] có thể [đến sớm hơn=더 일찍 올;nói rõ hơn=더 자세히 말해 줄;chờ tôi một lát=잠깐 기다려 줄;ở lại ăn tối=남아서 저녁 먹고 갈;đi thay tôi=저 대신 가 줄;bớt chút thời gian=시간 좀 내 줄;đọc tiếng Hàn=한국어를 읽을;giữ bí mật=비밀 지켜 줄;gửi lại cho tôi=다시 보내 줄;giải thích thêm=더 설명해 줄] không?|[2] 수 있어요?|20
+3|[Nếu chịu khó luyện tập=꾸준히 연습하면;Có người chỉ cho=누가 가르쳐 주면;Không vội vàng=서두르지 않으면] thì [ai cũng làm được=누구나 할 수 있어요;sẽ thấy dễ hơn nhiều=훨씬 쉬워질 거예요;chẳng có gì là quá khó=아주 어려운 건 없어요;một tháng là quen=한 달이면 익숙해져요]|[1] [2].

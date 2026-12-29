@@ -1,0 +1,15 @@
+# 해야 하는 일
+1|Tôi phải đi rồi.|저 가야 돼요.
+1|Có cần không?|꼭 해야 돼요?
+1|Không cần đâu.|안 해도 돼요.
+1|Việc này gấp lắm.|이거 아주 급해요.
+2|Không làm bây giờ thì còn đợi đến khi nào?|지금 안 하면 언제 하겠어요?
+2|Muốn hay không cũng phải làm thôi.|싫든 좋든 해야죠.
+3|Việc gì khó thì làm trước, để cuối ngày là chẳng còn sức.|어려운 일을 먼저 해요, 하루 끝에는 힘이 없으니까요.
+1|Tôi phải [@h].|저는 [1]야 해요.
+1|Anh có phải [@h] không?|[1]야 해요?
+1|[Hôm nay=오늘;Bây giờ=지금;Ngày mai=내일;Lát nữa=이따가;Chiều nay=오늘 오후에] tôi phải [@h].|[1] [2]야 해요.|74
+2|Chắc tôi phải [@h] thôi.|아무래도 [1]야겠어요.
+2|Tôi phải [@h] nên không đi được.|[1]야 해서 못 가요.
+1|Sao tôi phải [@h]?|왜 제가 [1]야 해요?
+2|Vợ nhắc tôi phải [@h].|아내가 저보고 [1]야 한다고 했어요.

@@ -1,0 +1,27 @@
+# 오토바이와 운전
+1|Đổ đầy bình giúp tôi.|가득 넣어 주세요.
+1|Hết xăng rồi!|기름이 떨어졌어요!
+1|Xe bị xẹp lốp rồi.|타이어에 바람이 빠졌어요.
+1|Gửi xe ở đâu?|오토바이 어디에 세워요?
+1|Gửi xe bao nhiêu tiền?|주차비가 얼마예요?
+1|Nhớ khóa cổ xe nhé.|핸들 꼭 잠그세요.
+1|Chạy chậm thôi!|천천히 몰아요!
+1|Đèn đỏ kìa!|빨간불이에요!
+1|Để tôi chở anh.|제가 태워 드릴게요.
+1|Lên xe đi!|타요!
+1|Kẹt xe quá!|차가 너무 막혀요!
+1|Anh có bằng lái không?|면허 있어요?
+2|Lần đầu sang đường ở Hà Nội tôi đứng mười phút không dám đi.|하노이에서 처음 길 건널 때 십 분을 서서 엄두를 못 냈어요.
+2|Cứ đi từ từ, xe họ tự tránh mình.|천천히 걸어가면 오토바이들이 알아서 피해 가요.
+2|Xe này đề mãi không nổ.|이 오토바이는 아무리 해도 시동이 안 걸려요.
+2|Tôi bị phạt vì vượt đèn đỏ.|신호 위반으로 벌금을 냈어요.
+2|Mất vé gửi xe thì phải trình giấy tờ.|주차표를 잃어버리면 서류를 보여 줘야 해요.
+2|Trời mưa đường trơn lắm, đi cẩn thận.|비 와서 길이 아주 미끄러워요, 조심히 가요.
+3|Giờ tan tầm nhìn đâu cũng thấy xe máy, nhích từng chút một.|퇴근 시간엔 어디를 봐도 오토바이뿐이고 조금씩밖에 못 움직여요.
+3|Đi xe máy mới cảm nhận hết được mùi vị và âm thanh của thành phố này.|오토바이를 타 봐야 이 도시의 냄새와 소리를 제대로 느낄 수 있어요.
+1|Xe tôi [bị hỏng=고장 났어요;hết xăng=기름이 떨어졌어요;bị thủng lốp=펑크 났어요;không nổ máy=시동이 안 걸려요;cần thay nhớt=엔진 오일을 갈아야 해요;kêu lạ lắm=이상한 소리가 나요;bị mất phanh=브레이크가 안 들어요;mới mua=새로 샀어요;gửi ở kia=저기 세워 놨어요;bị trầy rồi=긁혔어요]|제 오토바이는 [1].
+1|Đổ cho tôi [@price] xăng.|휘발유 [1]어치 넣어 주세요.
+1|[Ở đây=여기;Trước nhà=집 앞에;Trên vỉa hè=인도에;Trong hẻm=골목 안에] [đậu xe được không=주차해도 돼요;có chỗ gửi xe không=주차할 곳 있어요]?|[1] [2]?
+2|Khi lái xe [đừng nghe điện thoại=전화받지 마세요;nhớ đội mũ bảo hiểm=헬멧을 꼭 쓰세요;giữ khoảng cách nhé=거리를 유지하세요;đừng chạy nhanh quá=너무 빨리 달리지 마세요;nhìn gương trước khi rẽ=돌기 전에 거울을 보세요;buồn ngủ thì dừng lại nghỉ=졸리면 세우고 쉬세요;nhường người đi bộ nhé=보행자에게 양보하세요]|운전할 때 [1].
+2|Thay [lốp=타이어;nhớt=엔진 오일;bình ắc quy=배터리;má phanh=브레이크 패드;gương=거울;bóng đèn=전구] [hết bao nhiêu=가는 데 얼마예요;mất bao lâu=가는 데 얼마나 걸려요]?|[1] [2]?
+3|[Từ ngày biết đi xe máy=오토바이를 탈 줄 알게 된 뒤로;Từ ngày dọn ra ngoại ô=교외로 이사한 뒤로] tôi [đi đâu cũng chủ động hơn=어디든 마음대로 다녀요;tốn tiền xăng lắm=기름값이 많이 들어요;ngày nào cũng mất cả tiếng trên đường=매일 길에서 한 시간씩 보내요;khám phá được bao nhiêu quán ngon=맛집을 정말 많이 찾아냈어요]|[1] [2].

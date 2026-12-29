@@ -1,0 +1,27 @@
+# 은행과 환전
+1|Tôi muốn đổi tiền.|환전하려고요.
+1|Hôm nay tỷ giá bao nhiêu?|오늘 환율이 얼마예요?
+1|Tôi muốn mở tài khoản.|계좌를 만들고 싶어요.
+1|Anh ký vào đây ạ.|여기에 서명해 주세요.
+1|Tôi quên mật khẩu rồi.|비밀번호를 잊어버렸어요.
+1|Máy nuốt thẻ của tôi rồi!|기계가 제 카드를 먹었어요!
+1|Lấy số rồi ngồi chờ ạ.|번호표 뽑고 앉아서 기다려 주세요.
+1|Cho tôi tiền lẻ nhé.|잔돈으로 주세요.
+1|Phí bao nhiêu?|수수료가 얼마예요?
+1|Tôi chuyển khoản rồi nhé.|계좌 이체했어요.
+1|Tiền vào chưa?|돈 들어왔어요?
+2|Anh đếm lại tiền giúp tôi nhé.|돈을 다시 세어 주세요.
+2|Đổi ở tiệm vàng thường được giá hơn ở sân bay.|공항보다 금은방에서 바꾸는 게 보통 더 이득이에요.
+2|Tôi bị mất thẻ, khóa thẻ giúp tôi với.|카드를 잃어버렸어요, 정지시켜 주세요.
+2|Tôi chuyển nhầm tiền cho người khác rồi, làm sao đây?|돈을 다른 사람한테 잘못 보냈는데 어떡하죠?
+2|Đừng cho ai biết mã xác nhận nhé.|인증 번호는 아무한테도 알려 주지 마세요.
+2|Cuối tháng nào cũng cháy túi.|월말만 되면 지갑이 텅 비어요.
+3|Có người gọi xưng là nhân viên ngân hàng, tôi thấy nghi nên cúp máy luôn.|은행 직원이라면서 전화가 왔는데 수상해서 바로 끊었어요.
+3|Lương vừa về đã phải trả tiền nhà, tiền điện, còn lại chẳng bao nhiêu.|월급 들어오자마자 집세에 전기세 내고 나면 남는 게 별로 없어요.
+1|Tôi muốn [rút tiền=돈을 찾고;gửi tiền=돈을 입금하고;chuyển tiền về Hàn Quốc=한국으로 송금하고;làm thẻ mới=카드를 새로 만들고;đổi mật khẩu=비밀번호를 바꾸고;đóng tài khoản=계좌를 해지하고;gửi tiết kiệm=적금을 들고;đổi tiền lẻ=잔돈으로 바꾸고] ạ.|[1] 싶어요.
+1|Đổi giúp tôi [một trăm đô=백 달러;năm trăm đô=오백 달러;hai trăm nghìn won=이십만 원;năm mươi nghìn won=오만 원;một nghìn đô=천 달러] sang tiền Việt.|[1]{을} 베트남 돈으로 바꿔 주세요.
+1|Cho tôi mượn [@price] được không?|[1]만 빌려줄래요?
+2|[Tôi=저는;Vợ chồng tôi=저희 부부는] đang [tiết kiệm tiền mua nhà=집을 사려고 돈을 모으고 있어요;để dành tiền đi du lịch=여행 가려고 돈을 모으고 있어요;trả góp tiền xe=오토바이 할부금을 갚고 있어요;cố chi tiêu ít lại=씀씀이를 줄이려고 하고 있어요;vay ngân hàng=은행 대출을 받고 있어요]|[1] [2].
+2|[Tháng này=이번 달은;Dạo này=요즘은] [tôi tiêu hơi nhiều=제가 돈을 좀 많이 썼어요;tôi kẹt tiền quá=돈이 너무 쪼들려요;tiền điện tăng gấp đôi=전기 요금이 두 배로 나왔어요;tôi chưa nhận lương=월급을 아직 못 받았어요;cái gì cũng lên giá=뭐든지 다 올랐어요;phải thắt lưng buộc bụng thôi=허리띠를 졸라매야겠어요]|[1] [2].
+2|Anh cần mang theo [hộ chiếu=여권;hợp đồng thuê nhà=집 계약서;giấy tạm trú=임시 거주증;số điện thoại Việt Nam=베트남 전화번호;thẻ cũ=예전 카드] [để mở tài khoản=계좌를 만들려면;để làm lại thẻ=카드를 재발급받으려면] ạ.|[2] [1]{이} 필요해요.
+3|[Tiền bạc=돈 문제는;Chuyện cho mượn tiền=돈을 빌려주는 일은] thì [phải rõ ràng ngay từ đầu=처음부터 분명히 해야 해요;dễ làm mất tình bạn lắm=우정을 망치기 쉬워요;vợ chồng nên bàn với nhau=부부가 서로 의논해야 해요;ghi giấy cho chắc=확실하게 적어 두세요]|[1] [2].

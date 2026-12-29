@@ -1,0 +1,31 @@
+# 속 깊은 대화
+3|Dạo này tôi hay tự hỏi mình đang chạy theo cái gì.|요즘 내가 뭘 좇고 있는 건지 자주 생각하게 돼요.
+3|Ai cũng có lúc yếu đuối, đâu cần lúc nào cũng tỏ ra mạnh mẽ.|누구나 약해질 때가 있어요, 늘 강한 척할 필요 없어요.
+3|Tôi mất nhiều năm mới học được cách nói "không".|저는 거절하는 법을 배우는 데 여러 해가 걸렸어요.
+3|Bố mẹ già đi nhanh lắm, có thời gian thì về thăm nhiều vào.|부모님은 금방 늙으세요, 시간 있을 때 자주 찾아뵈세요.
+3|Tiền thì kiếm lại được, chứ thời gian đã qua là mất luôn.|돈은 다시 벌 수 있지만 지나간 시간은 돌아오지 않아요.
+3|Có những chuyện nói ra thì buồn cười, nhưng lúc đó tôi khóc thật.|지금 말하면 웃긴 일이지만 그때는 정말 울었어요.
+3|Bạn không cần nhiều, có vài người hiểu mình là đủ.|친구는 많을 필요 없어요, 나를 알아주는 몇 명이면 충분해요.
+3|Tôi không hối hận vì đã thử, chỉ tiếc là thử hơi muộn.|해 본 건 후회하지 않아요, 조금 늦게 해 본 게 아쉬울 뿐이죠.
+3|Người ta nói xa mặt cách lòng, nhưng tôi thấy không hẳn vậy.|눈에서 멀어지면 마음도 멀어진다는데 꼭 그렇진 않은 것 같아요.
+3|Hồi đó giận nhau vì một chuyện chẳng đâu vào đâu.|그때는 정말 아무것도 아닌 일로 토라졌죠.
+3|Càng cố làm vừa lòng mọi người thì mình càng mệt.|모두를 만족시키려고 할수록 나만 더 지쳐요.
+3|Im lặng đôi khi cũng là một câu trả lời.|때로는 침묵도 대답이에요.
+3|Tôi vẫn đang học cách tha thứ cho chính mình.|저는 아직 저 자신을 용서하는 법을 배우는 중이에요.
+3|Cứ nghĩ người khác sướng hơn mình, hỏi ra ai cũng có nỗi khổ riêng.|남들은 다 편해 보여도 들어 보면 저마다 고민이 있더라고요.
+3|Lớn rồi mới thấy những lời mẹ cằn nhằn ngày xưa đều đúng cả.|커 보니까 옛날 엄마 잔소리가 다 맞는 말이었어요.
+3|Đôi khi không cần lời khuyên, chỉ cần có người ngồi nghe là đủ.|가끔은 조언보다 그냥 들어 주는 사람이면 충분해요.
+3|Chuyện đã qua thì để nó qua, giữ mãi chỉ nặng lòng.|지난 일은 그냥 흘려보내요, 붙들고 있으면 마음만 무거워요.
+3|Ngày mai thế nào chưa biết, hôm nay cứ sống cho tử tế đã.|내일은 어떻게 될지 모르니 오늘 하루 제대로 살면 돼요.
+3|Có lần tôi định bỏ hết mọi thứ về quê, may mà có người giữ lại.|다 그만두고 고향에 가려던 적이 있는데 다행히 붙잡아 준 사람이 있었어요.
+3|Thương nhau thì phải nói ra, đừng để người ta đoán.|아끼는 마음은 말로 해야 해요, 짐작하게 두지 마세요.
+3|Con người ta thay đổi là chuyện thường, quan trọng là thay đổi theo hướng nào.|사람이 변하는 건 당연해요, 어느 쪽으로 변하느냐가 중요하죠.
+3|Ba mươi tuổi tưởng già, giờ nhìn lại thấy hồi đó còn trẻ con lắm.|서른이면 늙은 줄 알았는데 지금 돌아보면 그땐 참 어렸어요.
+3|Hạnh phúc nhiều khi chỉ là tan làm về có người chờ cơm.|행복이란 게 퇴근했을 때 밥 차려 놓고 기다리는 사람이 있는 것일 때가 많아요.
+3|Đừng đợi đến lúc rảnh, vì chẳng bao giờ mình rảnh hẳn đâu.|한가해지길 기다리지 마요, 완전히 한가해지는 날은 안 와요.
+3|Tôi học được một điều là đừng hứa lúc vui và đừng quyết lúc giận.|기쁠 때 약속하지 말고 화날 때 결정하지 말라는 걸 배웠어요.
+3|Nghe thì tưởng đơn giản, đến lượt mình mới thấy khó xử.|들을 땐 간단한 것 같더니 막상 내 일이 되니까 난감해요.
+3|Có người đến chỉ để dạy mình một bài học rồi đi.|교훈 하나를 남기고 떠나는 사람도 있어요.
+3|Đi một vòng thật xa mới nhận ra nơi mình muốn ở là nhà.|멀리 한 바퀴 돌고 나서야 있고 싶은 곳이 집이라는 걸 알았어요.
+3|Tôi thà nghe một sự thật khó nghe còn hơn một lời nói dối ngọt ngào.|달콤한 거짓말보다 듣기 힘든 진실이 나아요.
+3|Cảm ơn vì đã không phán xét khi tôi kể chuyện đó.|그 얘기를 했을 때 나무라지 않아 줘서 고마워요.

@@ -1,0 +1,30 @@
+# 회사 생활
+1|Chào buổi sáng cả nhà!|다들 좋은 아침이에요!
+1|Mấy giờ tan làm?|몇 시에 퇴근해요?
+1|Hôm nay phải tăng ca rồi.|오늘 야근해야 해요.
+1|Đi ăn trưa thôi!|점심 먹으러 가요!
+1|Trưa nay ăn gì?|점심 뭐 먹을까요?
+1|Lương về rồi!|월급 들어왔다!
+1|Mai tôi xin nghỉ.|내일 휴가 낼게요.
+1|Sếp đang tìm anh đấy.|부장님이 찾으세요.
+1|Anh về trước đi.|먼저 퇴근하세요.
+1|Vất vả rồi!|수고하셨습니다!
+1|Pha cho tôi ly cà phê với.|저도 커피 한 잔 타 주세요.
+1|Máy in lại hỏng rồi.|프린터가 또 고장 났어요.
+1|Chúc mừng anh lên chức!|승진 축하해요!
+2|Hôm nay sếp khó ở, cẩn thận đấy.|오늘 부장님 기분이 안 좋으세요, 조심해요.
+2|Tôi xin nghỉ nửa buổi để đi khám bệnh.|병원에 가려고 반차 냈어요.
+2|Sáng nào cũng kẹt xe nên hay đến trễ.|아침마다 길이 막혀서 자주 지각해요.
+2|Nhân viên mới dễ thương mà làm việc cũng nhanh.|새로 온 직원이 싹싹하고 일도 빨라요.
+2|Tối nay cả phòng đi liên hoan, anh đi không?|오늘 저녁에 부서 회식인데 가세요?
+2|Ngồi máy lạnh cả ngày lạnh cóng người.|하루 종일 에어컨 밑에 있으니까 몸이 얼어요.
+3|Việc thì nhiều mà người thì ít, tháng này ai cũng đuối.|일은 많고 사람은 적어서 이번 달은 다들 녹초예요.
+3|Đồng nghiệp hợp nhau thì việc khó mấy cũng thấy nhẹ.|동료끼리 잘 맞으면 아무리 힘든 일도 가볍게 느껴져요.
+3|Nhiều lúc muốn nghỉ việc lắm, nhưng nghĩ đến tiền nhà lại thôi.|그만두고 싶을 때가 많은데 집세 생각하면 그냥 참게 돼요.
+1|[Sếp tôi=우리 부장님은;Đồng nghiệp tôi=제 동료는;Nhân viên mới=신입 사원은;Thư ký=비서는] [khó tính lắm=아주 까다로워요;dễ thương lắm=참 친절해요;đang họp=회의 중이에요;đi công tác rồi=출장 갔어요;hôm nay nghỉ=오늘 쉬어요;nói tiếng Hàn giỏi=한국어를 잘해요;về rồi=퇴근했어요;lúc nào cũng đến sớm=항상 일찍 와요]|[1] [2].
+1|Trưa nay [ăn cơm văn phòng=구내식당에서 먹어요;gọi đồ về ăn=시켜 먹어요;ra quán phở đi=쌀국수집에 가요;ăn gì nhẹ thôi=가볍게 먹어요;ăn cùng phòng kế toán=회계팀이랑 같이 먹어요;tôi mang cơm theo=저는 도시락 싸 왔어요] nhé.|오늘 점심은 [1].|5
+1|Tôi xin nghỉ [ngày mai=내일;hai ngày=이틀;chiều nay=오늘 오후;thứ Sáu=금요일;một tuần=일주일] vì [bị ốm=몸이 아파서;có việc gia đình=집안일이 있어서;con bị sốt=아이가 열이 나서;phải về quê=고향에 가야 해서;đi du lịch=여행을 가서]|[2] [1] 쉬겠습니다.
+2|[Dạo này=요즘;Tháng này=이번 달에;Cuối năm=연말이라] [công ty bận lắm=회사가 아주 바빠요;tôi tăng ca suốt=계속 야근해요;việc cứ dồn lại=일이 자꾸 쌓여요;tôi đi công tác nhiều=출장이 잦아요;sếp hay nhắc nhở=부장님이 자주 뭐라고 하세요;không khí hơi căng thẳng=분위기가 좀 무거워요]|[1] [2].
+2|Tôi [thích=마음에 들어요;không thích=마음에 안 들어요] [công việc này=이 일이;môi trường ở đây=여기 분위기가;cách làm việc của anh ấy=그 사람 일하는 방식이;chỗ ngồi mới=새 자리가;bộ đồng phục này=이 유니폼이]|[2] [1].
+2|[Đi làm xa quá=출근길이 너무 멀어서;Lương thấp quá=월급이 너무 적어서;Muốn học thêm=공부를 더 하고 싶어서;Hết hợp đồng=계약이 끝나서] nên [tôi định nghỉ việc=그만둘 생각이에요;tôi đang tìm việc khác=다른 일자리를 알아보고 있어요;tôi nghỉ từ tháng trước=지난달에 그만뒀어요]|[1] [2].
+3|[Làm ở đây lâu=여기서 오래 일하다 보니;Đổi việc mấy lần=직장을 몇 번 옮기고 나니;Làm việc với người Hàn=한국 사람들과 일하다 보니] mới thấy [đồng nghiệp tốt quan trọng hơn lương=월급보다 좋은 동료가 중요하더라고요;giao tiếp là quan trọng nhất=소통이 제일 중요하더라고요;chỗ nào cũng có cái khó riêng=어디나 나름의 어려움이 있더라고요;đúng giờ là một phép lịch sự=시간 지키는 게 예의더라고요]|[1] [2].

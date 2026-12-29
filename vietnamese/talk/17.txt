@@ -1,0 +1,25 @@
+# 마트와 편의점
+1|Tôi cần mua ít đồ.|살 게 좀 있어요.
+1|Lấy giúp tôi cái giỏ.|바구니 좀 갖다줘요.
+1|Quầy tính tiền ở đâu?|계산대가 어디예요?
+1|Có lấy túi không ạ?|봉투 드릴까요?
+1|Tôi có túi rồi.|봉투 있어요.
+1|Mua một tặng một này!|원 플러스 원이네요!
+1|Hàng này hết rồi ạ.|이 상품은 품절이에요.
+1|Anh có thẻ thành viên không?|회원 카드 있으세요?
+1|Xếp hàng ở đây ạ?|여기서 줄 서는 거예요?
+1|Cho tôi đổi tiền lẻ được không?|잔돈으로 바꿔 주실 수 있어요?
+2|Quên mang danh sách nên cứ thấy gì mua nấy.|목록을 안 가져와서 보이는 대로 다 샀어요.
+2|Xem kỹ hạn sử dụng rồi hãy mua.|유통기한을 잘 보고 사세요.
+2|Đói bụng mà đi siêu thị là mua quá tay.|배고플 때 마트 가면 너무 많이 사게 돼요.
+2|Hàng khuyến mãi để ở ngay lối vào.|할인 상품은 입구 바로 옆에 있어요.
+2|Hàng này đông quá, sang quầy kia đi.|이 줄은 너무 기네요, 저쪽 계산대로 가요.
+3|Định mua mỗi chai nước mà cuối cùng xách về hai túi đầy.|물 한 병만 사려고 했는데 결국 두 봉지 가득 들고 왔어요.
+3|Đồ ở siêu thị đắt hơn chợ một chút nhưng khỏi phải trả giá.|마트가 시장보다 조금 비싸지만 흥정할 필요가 없어요.
+1|[Sữa=우유;Trứng=달걀;Bánh mì=빵;Nước mắm=느억맘;Mì gói=라면;Dầu gội=샴푸;Khăn giấy=휴지;Bia=맥주;Gạo=쌀;Kem chống nắng=선크림;Bàn chải đánh răng=칫솔;Thuốc xịt muỗi=모기약;Pin=건전지;Tã em bé=기저귀] để ở đâu?|[1]{은} 어디 있어요?
+1|Ở đây có bán [sim điện thoại=유심;ô=우산;áo mưa=비옷;thuốc đau đầu=두통약;đá viên=얼음;cà phê hòa tan=인스턴트커피;kim chi=김치;rượu soju=소주;sạc điện thoại=휴대폰 충전기;khẩu trang=마스크;rong biển=김;dao cạo râu=면도기] không?|여기 [1] 팔아요?
+1|Nhớ mua [sữa=우유;trứng=달걀;bánh mì=빵;nước rửa bát=주방 세제;trái cây=과일;giấy vệ sinh=휴지;nước uống=물;thịt bò=소고기] [cho tôi=;trên đường về=오는 길에;ở siêu thị=마트에서] nhé.|[2] [1] 좀 꼭 사 와요.|44
+2|[Loại này=이 제품은;Hiệu này=이 브랜드는] [bán chạy nhất=제일 잘 팔려요;đang giảm hai mươi phần trăm=이십 퍼센트 할인 중이에요;tôi dùng quen rồi=제가 늘 쓰던 거예요;dùng tốt mà rẻ=싸고 좋아요;hàng nhập nên hơi đắt=수입품이라 좀 비싸요;tôi chưa dùng bao giờ=한 번도 안 써 봤어요]|[1] [2].
+2|[Mua thùng lớn=큰 상자로 사는 게;Mua loại này=이 종류를 사는 게;Đi buổi tối=저녁에 가는 게;Mua trên mạng=인터넷으로 사는 게] [rẻ hơn=더 싸요;tiện hơn=더 편해요;lợi hơn nhiều=훨씬 이득이에요]|[1] [2].
+2|[Đồ tươi=신선 식품은;Đồ đông lạnh=냉동식품은;Đồ uống=음료는;Đồ gia dụng=생활용품은;Bánh kẹo=과자는] ở [tầng một=일 층에;tầng hai=이 층에;dãy cuối=맨 끝 줄에;bên tay phải=오른쪽에;gần quầy tính tiền=계산대 근처에] ạ.|[1] [2] 있어요.|40
+3|[Từ ngày có siêu thị gần nhà=집 근처에 마트가 생긴 뒤로;Từ ngày vật giá tăng=물가가 오른 뒤로;Từ ngày mua đồ qua mạng=인터넷으로 장을 보면서부터] [tôi ít đi chợ hẳn=시장에 잘 안 가게 됐어요;tháng nào cũng tiêu lố=달마다 돈을 넘치게 써요;tôi phải ghi lại từng khoản=하나하나 다 적어야 해요;tôi toàn so giá trước khi mua=사기 전에 꼭 값을 비교해요]|[1] [2].

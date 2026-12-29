@@ -18,9 +18,9 @@ import java.util.List;
 final class Library {
     static final String[] LANG = {"vi", "ko"};
     static String[] bases = {
-            "https://geatalius.github.io/vietnamese/audio/",
-            "https://raw.githubusercontent.com/geatalius/geatalius.github.io/main/vietnamese/audio/",
-            "https://raw.githubusercontent.com/geatalius/geatalius.github.io/claude/gallant-euler-zk61d9/vietnamese/audio/"
+            "https://geatalius.github.io/vietnamese/voice/",
+            "https://raw.githubusercontent.com/geatalius/geatalius.github.io/main/vietnamese/voice/",
+            "https://raw.githubusercontent.com/geatalius/geatalius.github.io/claude/gallant-euler-zk61d9/vietnamese/voice/"
     };
     private static List<Sentence> all;
 
@@ -32,7 +32,7 @@ final class Library {
             String line;
             while ((line = r.readLine()) != null) {
                 String[] f = line.split("\t");
-                if (f.length == 4) list.add(new Sentence(f[0], f[1], f[2], f[3]));
+                if (f.length == 5) list.add(new Sentence(f[0], f[1], f[2], f[3], f[4]));
             }
             r.close();
         } catch (IOException e) {
@@ -49,14 +49,14 @@ final class Library {
 
     static AssetFileDescriptor bundled(Context c, Sentence s, int lang) {
         try {
-            return c.getAssets().openFd("audio/" + path(s, lang));
+            return c.getAssets().openFd("voice/" + path(s, lang));
         } catch (IOException e) {
             return null;
         }
     }
 
     static File file(Context c, Sentence s, int lang) {
-        return new File(c.getFilesDir(), "audio/" + path(s, lang));
+        return new File(c.getFilesDir(), "voice/" + path(s, lang));
     }
 
     static boolean ready(Context c, Sentence s, int lang) {
@@ -102,6 +102,24 @@ final class Library {
             }
         }
         return false;
+    }
+
+    /** 1.0 판에서 저장한 음성은 문장 번호가 달라 쓸 수 없으므로 지운다. */
+    static void removeOld(final Context c) {
+        final File old = new File(c.getFilesDir(), "audio");
+        if (!old.exists()) return;
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                remove(old);
+            }
+        }).start();
+    }
+
+    private static void remove(File f) {
+        File[] in = f.listFiles();
+        if (in != null) for (File x : in) remove(x);
+        f.delete();
     }
 
     static void close(AssetFileDescriptor fd) {

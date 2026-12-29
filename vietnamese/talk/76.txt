@@ -1,0 +1,17 @@
+# 이웃 어른과 나누는 말
+1|Cháu chào bác ạ!|안녕하세요!
+1|Bác ăn cơm chưa ạ?|진지 드셨어요?
+1|Bác khỏe không ạ?|건강하시죠?
+1|Để cháu xách giúp bác.|제가 들어 드릴게요.
+1|Mời bác uống nước ạ.|물 좀 드세요.
+1|Cháu cảm ơn bác nhiều ạ!|정말 감사합니다!
+1|Bác đi đâu đấy ạ?|어디 가세요?
+2|Bác trông trẻ hơn tuổi nhiều ạ.|연세보다 훨씬 젊어 보이세요.
+2|Cháu mới nấu ít chè, mời bác ăn thử.|쩨를 좀 만들었는데 맛 좀 보세요.
+2|Bác cho cháu hỏi, chợ này họp đến mấy giờ ạ?|말씀 좀 여쭐게요, 이 시장은 몇 시까지 해요?
+3|Nói chuyện với người lớn thì phải dạ thưa, nói trống không là bị trách đấy.|어른과 말할 때는 존댓말을 써야지, 반말하면 혼나요.
+1|[Ông=할아버지;Bà=할머니] [ngồi đây ạ=여기 앉으세요;đi cẩn thận nhé=조심히 가세요;giữ sức khỏe ạ=건강하세요;để cháu giúp=제가 도와드릴게요;ăn thử món này ạ=이것 좀 드셔 보세요;nghỉ ngơi đi ạ=좀 쉬세요;uống trà ạ=차 드세요;kể chuyện cho cháu nghe đi=옛날얘기 해 주세요]|[1], [2].
+1|Bác ơi, cho cháu hỏi đường ạ.|실례합니다, 길 좀 여쭤볼게요.
+1|Để cháu dắt bà qua đường.|할머니, 제가 길 건너게 도와드릴게요.
+1|Bác bán cho cháu ổ bánh mì ạ.|아주머니, 반미 하나 주세요.
+1|[Bác=;Cô=;Chú=] [ăn cơm chưa=식사하셨어요;bán hàng đến mấy giờ=몇 시까지 장사하세요;sống ở đây lâu chưa=여기 오래 사셨어요;dạo này khỏe không=요즘 건강하시죠;đi chợ về à=장 보고 오세요;quê ở đâu=고향이 어디세요;cần cháu giúp gì không=뭐 도와드릴까요] ạ?|[2]?

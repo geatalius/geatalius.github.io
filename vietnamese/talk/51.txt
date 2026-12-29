@@ -1,0 +1,14 @@
+# 해야 할 일과 잊은 일
+1|Đừng quên [@todo] nhé!|[1]는 거 잊지 마세요!
+1|Tôi quên [@todo] rồi.|[1]는 걸 깜빡했어요.
+1|[Tối nay=오늘 저녁에;Sáng mai=내일 아침에;Trước khi đi=나가기 전에] nhớ [@todo] nhé.|[1] [2]는 거 잊지 마요.|60
+2|Suýt nữa thì tôi quên [@todo].|하마터면 [1]는 걸 잊을 뻔했어요.
+2|Tôi bận quá nên chưa kịp [@todo].|너무 바빠서 아직 [1]지 못했어요.
+2|Lần nào anh cũng quên [@todo].|당신은 맨날 [1]는 걸 잊어버려요.
+1|Hôm nay có [nhiều việc quá=할 일이 너무 많아요;ba việc phải làm=할 일이 세 가지 있어요;cuộc hẹn quan trọng=중요한 약속이 있어요;khách đến nhà=집에 손님이 와요]|오늘 [1].
+2|Để tôi ghi lại kẻo quên.|잊어버리기 전에 적어 둘게요.
+2|Việc hôm nay đừng để ngày mai.|오늘 할 일을 내일로 미루지 마요.
+2|Từ từ làm từng việc một thôi.|천천히 하나씩 해요.
+3|Trí nhớ tôi dạo này kém quá, vào phòng rồi mà không nhớ vào để làm gì.|요즘 기억력이 너무 나빠져서 방에 들어가 놓고 왜 들어왔는지 몰라요.
+3|Ghi việc cần làm ra giấy rồi gạch từng cái, thấy nhẹ người hẳn.|할 일을 종이에 적어 놓고 하나씩 지우면 한결 마음이 가벼워요.
+2|Khỏi cần [@todo] đâu, để tôi lo.|[1]지 않아도 돼요, 제가 할게요.

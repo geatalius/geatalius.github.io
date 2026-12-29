@@ -1,0 +1,33 @@
+# 택시와 그랩
+1|Cho tôi đến địa chỉ này.|이 주소로 가 주세요.
+1|Anh bật đồng hồ giúp tôi.|미터기 켜 주세요.
+1|Dừng ở đây được rồi.|여기서 세워 주세요.
+1|Đi nhanh giúp tôi, tôi trễ rồi.|빨리 가 주세요, 늦었어요.
+1|Chạy chậm thôi anh ơi.|천천히 가 주세요.
+1|Sắp đến chưa ạ?|거의 다 왔어요?
+1|Đến nơi rồi ạ.|도착했습니다.
+1|Mở cốp giúp tôi với.|트렁크 좀 열어 주세요.
+1|Anh đang ở đâu ạ?|지금 어디 계세요?
+1|Tôi đang đứng trước cổng.|정문 앞에 서 있어요.
+1|Tôi mặc áo trắng.|흰옷 입고 있어요.
+1|Chờ tôi hai phút nhé, tôi ra ngay.|이 분만 기다려 주세요, 바로 나갈게요.
+1|Đội mũ bảo hiểm vào nhé.|헬멧 쓰세요.
+1|Bám chắc vào nhé!|꽉 잡으세요!
+2|Xe biển số bao nhiêu vậy anh?|차 번호가 어떻게 돼요?
+2|Đường này kẹt xe quá, có đường nào khác không?|이 길은 너무 막히네요, 다른 길 없어요?
+2|Tôi để quên điện thoại trên xe rồi.|차에 휴대폰을 두고 내렸어요.
+2|Tài xế hủy chuyến rồi, phải đặt lại.|기사가 취소해서 다시 불러야 해요.
+2|Trời mưa nên gọi xe mãi không được.|비가 와서 차가 통 안 잡혀요.
+2|Sao đi đường vòng xa thế anh?|왜 이렇게 멀리 돌아가요?
+2|Tôi không có tiền lẻ, chuyển khoản được không?|잔돈이 없는데 계좌 이체해도 돼요?
+3|Trên ứng dụng ghi năm mươi nghìn mà sao anh lấy tám mươi?|앱에는 오만 동이라고 나오는데 왜 팔만 동을 받으세요?
+3|Giờ cao điểm giá tăng gấp đôi, chờ nửa tiếng nữa rồi hãy đặt.|출퇴근 시간엔 요금이 두 배니까 삼십 분 뒤에 불러요.
+3|Bác tài vui tính, kể chuyện suốt cả đường đi.|기사님이 재미있는 분이라 가는 내내 이야기를 해 주셨어요.
+1|Cho tôi đến [@go] nhé.|[1]까지 가 주세요.
+1|Đi [@go] hết bao nhiêu tiền?|[1]까지 얼마예요?
+1|[Dừng=세워;Cho tôi xuống=내려] ở [ngã tư=사거리;cổng trường=학교 정문;trước khách sạn=호텔 앞;chỗ đèn đỏ=신호등;cửa hàng kia=저 가게;góc đường=길모퉁이] giúp tôi.|[2]에서 [1] 주세요.
+1|[Rẽ trái=왼쪽으로 가;Rẽ phải=오른쪽으로 가;Đi thẳng=쭉 가;Quay đầu xe=유턴해;Bật máy lạnh=에어컨 틀어;Vặn nhỏ nhạc=음악 소리 줄여;Chờ ở đây=여기서 기다려;Đi đường cao tốc=고속 도로로 가] giúp tôi.|[1] 주세요.
+2|[Tôi đang vội=제가 좀 급한데;Máy bay lúc ba giờ=세 시 비행기인데;Tôi có hẹn lúc bảy giờ=일곱 시에 약속이 있는데], [mình đến kịp không anh=제시간에 갈 수 있을까요;đi đường nào nhanh nhất=어느 길이 제일 빨라요;còn bao lâu nữa thì tới=얼마나 더 가야 해요;chạy nhanh hơn được không=좀 더 빨리 갈 수 있어요]?|[1] [2]?
+2|Đặt giúp tôi một chiếc [xe bốn chỗ=사 인승 차;xe bảy chỗ=칠 인승 차;xe máy=오토바이] đi [sân bay=공항;ga tàu=기차역;phố cổ=구시가지;bệnh viện=병원] [lúc năm giờ sáng=새벽 다섯 시에;ngay bây giờ=지금 바로;sáng mai=내일 아침에]|[3] [2]까지 가는 [1] 한 대 불러 주세요.|40
+3|Đặt xe qua ứng dụng thì biết trước giá nên yên tâm.|앱으로 차를 부르면 요금을 미리 알 수 있어서 안심돼요.
+3|Đi xe ôm thì luồn lách qua chỗ kẹt xe dễ hơn.|오토바이 택시를 타면 막히는 데서도 요리조리 빠져나갈 수 있어요.

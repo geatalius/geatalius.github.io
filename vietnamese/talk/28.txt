@@ -1,0 +1,26 @@
+# 영화와 음악, 텔레비전
+1|Anh thích phim gì?|어떤 영화 좋아하세요?
+1|Phim này hay không?|이 영화 재미있어요?
+1|Phim chiếu lúc mấy giờ?|영화 몇 시에 시작해요?
+1|Cho tôi hai vé.|표 두 장 주세요.
+1|Đừng kể trước nội dung nhé!|내용 미리 말하지 마요!
+1|Bài này tên gì vậy?|이 노래 제목이 뭐예요?
+1|Ai hát bài này?|이 노래 누가 불렀어요?
+1|Mở nhạc lên đi!|음악 좀 틀어요!
+1|Nhỏ tiếng lại giúp tôi.|소리 좀 줄여 주세요.
+1|Tối nay có phim gì hay không?|오늘 밤에 재미있는 영화 해요?
+1|Đổi kênh khác đi.|다른 채널로 돌려요.
+2|Xem phim đó tôi khóc hết nước mắt.|그 영화 보고 펑펑 울었어요.
+2|Phim có phụ đề tiếng Việt không?|베트남어 자막 있어요?
+2|Xem tập một rồi là không dừng được.|일 화를 보면 멈출 수가 없어요.
+2|Bài này nghe một lần là dính trong đầu.|이 노래는 한 번 들으면 머릿속에서 안 떠나요.
+2|Phim ma tôi sợ lắm, không dám xem một mình.|저는 공포 영화가 무서워서 혼자 못 봐요.
+2|Tôi học tiếng Việt qua phim truyền hình.|저는 드라마로 베트남어를 공부해요.
+3|Đọc truyện thấy hay hơn phim, nhiều chi tiết bị cắt quá.|영화보다 원작이 나아요, 잘린 내용이 너무 많아요.
+3|Nhà ai có mẹ mê phim Hàn thì khỏi tranh tivi buổi tối.|엄마가 한국 드라마에 빠진 집은 저녁에 텔레비전 볼 생각을 말아야죠.
+1|Tôi thích [phim hài=코미디 영화;phim hành động=액션 영화;phim tình cảm=멜로 영화;phim hoạt hình=애니메이션;phim Hàn Quốc=한국 영화;nhạc trẻ=가요;nhạc trữ tình=발라드;nhạc bolero=볼레로;phim ma=공포 영화;chương trình nấu ăn=요리 프로그램] [lắm=정말 좋아해요;hơn=더 좋아해요;từ nhỏ=어릴 때부터 좋아했어요]|저는 [1]{을} [2].
+1|[Phim này=이 영화;Phim hôm qua=어제 본 영화;Phim đó=그 영화] [hay quá=정말 재미있어요;chán lắm=지루해요;buồn thật=참 슬퍼요;dài quá=너무 길어요;đang hot lắm=요즘 인기 많아요;xem lại vẫn hay=다시 봐도 재미있어요;dành cho trẻ em=어린이용이에요]|[1] [2].
+2|[Ca sĩ này=이 가수는;Nhóm này=이 그룹은] [hát hay thật=노래를 정말 잘해요;sắp sang Việt Nam biểu diễn=곧 베트남에서 공연해요;đang nổi lắm=요즘 정말 떠요;ra bài mới rồi=신곡을 냈어요;tôi mê từ hồi cấp ba=제가 고등학교 때부터 팬이에요;hát trực tiếp còn hay hơn=라이브가 더 좋아요]|[1] [2].
+2|[Diễn viên=배우 연기가;Nhạc phim=영화 음악이;Kịch bản=대본이;Cảnh phim=장면이;Đoạn kết=결말이] [tuyệt vời=훌륭해요;không có gì đặc sắc=별로 특별한 게 없어요;làm tôi bất ngờ=의외였어요;hơi gượng=좀 어색해요;ấn tượng thật=정말 인상적이에요]|[1] [2].
+2|[Cuối tuần=주말에;Tối nay=오늘 밤에;Mai=내일] [ở nhà xem phim=집에서 영화 볼;ra rạp xem phim mới=영화관에 새 영화 보러 갈;đi nghe nhạc sống=라이브 음악 들으러 갈;đi hát karaoke=노래방 갈;đi xem ca nhạc=콘서트 보러 갈] không?|[1] [2]래요?
+3|[Xem đến đoạn cuối=끝까지 보고 나서야;Xem lại lần hai=두 번째 볼 때에야] tôi mới [hiểu ý đạo diễn=감독의 뜻을 알겠더라고요;biết ai là kẻ xấu=누가 악당인지 알았어요;để ý mấy chi tiết nhỏ=작은 디테일들이 눈에 들어왔어요;thấy phim hay thật=영화가 정말 좋다는 걸 느꼈어요]|[1] [2].

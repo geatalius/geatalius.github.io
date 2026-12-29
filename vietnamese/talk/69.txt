@@ -1,0 +1,11 @@
+# 경험 이야기
+1|Anh thử chưa?|해 봤어요?
+1|Tôi thử rồi, hay lắm!|해 봤는데 정말 재미있어요!
+1|Đây là lần đầu của tôi.|저는 이번이 처음이에요.
+2|Thử một lần cho biết.|경험 삼아 한번 해 봐요.
+2|Trải nghiệm nhớ đời luôn.|평생 못 잊을 경험이었어요.
+3|Đi nhiều, gặp nhiều mới thấy thế giới rộng đến mức nào.|많이 다니고 많이 만나 봐야 세상이 얼마나 넓은지 알게 돼요.
+1|Anh đã bao giờ [đi Hàn Quốc=한국에 가 본;ăn sầu riêng=두리안 먹어 본;lái xe máy=오토바이 타 본;đi máy bay=비행기 타 본;leo núi=등산해 본;ngủ ngoài trời=밖에서 자 본;hát trước đám đông=사람들 앞에서 노래해 본;nuôi chó=개 키워 본;nấu món Hàn=한국 음식 만들어 본;bị lạc đường=길 잃어 본;mất ví=지갑 잃어버린;yêu xa=장거리 연애해 본;mặc áo dài=아오자이 입어 본;lặn biển=스쿠버 다이빙해 본;đi làm thêm=아르바이트해 본;cưỡi ngựa=말 타 본;thức trắng đêm=밤새워 본] chưa?|[1] 적 있어요?
+1|Tôi chưa bao giờ [thấy tuyết=눈을 본;đi nước ngoài=외국에 가 본;ăn món này=이 음식을 먹어 본;lái ô tô=자동차를 운전해 본;hút thuốc=담배를 피워 본;đến đây=여기 와 본;chơi trò này=이 게임을 해 본;nghe chuyện đó=그 얘기를 들어 본;nhuộm tóc=머리를 염색해 본;đi muộn=지각한].|저는 한 번도 [1] 적이 없어요.
+2|Tôi [ăn bún đậu mắm tôm=분더우맘똠을 먹어;đi tàu đêm=야간열차를 타;mặc áo dài=아오자이를 입어;hát karaoke với đồng nghiệp=동료들과 노래방에 가;đi chợ nổi=수상 시장에 가;ngủ võng=해먹에서 자;uống cà phê trứng=에그커피를 마셔;gói bánh chưng=바인쯩을 만들어] rồi, [vui lắm=정말 재미있었어요;cũng được=그럭저럭 괜찮았어요;muốn thử lại=또 해 보고 싶어요]|[1] 봤는데 [2].
+2|Lần đầu tiên [sang đường ở đây=여기서 길을 건널;đi xe ôm=오토바이 택시를 탈;gặp bố mẹ vợ=장인 장모님을 뵐;ăn mắm tôm=새우젓 소스를 먹을;nói tiếng Việt với người lạ=모르는 사람과 베트남어로 말할;đi làm=출근할] tôi [run lắm=정말 떨렸어요;không biết phải làm sao=어떻게 해야 할지 몰랐어요;thấy vui vui=은근히 재미있었어요]|처음 [1] 때 [2].

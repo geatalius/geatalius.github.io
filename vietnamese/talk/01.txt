@@ -1,0 +1,46 @@
+# 인사와 안부
+1|Chào anh!|안녕하세요!
+1|Chào chị, lâu quá không gặp!|안녕하세요, 정말 오랜만이에요!
+1|Chào em, em khỏe không?|안녕, 잘 지내?
+1|Anh khỏe, còn em?|난 잘 지내, 너는?
+1|Em vẫn khỏe, cảm ơn anh.|저는 잘 지내요, 고마워요.
+1|Dạo này anh thế nào?|요즘 어떻게 지내세요?
+1|Dạo này tôi hơi bận.|요즘 좀 바빠요.
+1|Cũng bình thường thôi.|그냥 그래요.
+1|Vẫn như mọi khi.|늘 똑같죠 뭐.
+1|Rất vui được gặp anh.|만나서 반가워요.
+1|Tôi cũng rất vui được gặp chị.|저도 만나서 반가워요.
+1|Tạm biệt nhé!|잘 가요!
+1|Hẹn gặp lại!|또 만나요!
+1|Mai gặp nhé!|내일 봐요!
+1|Tôi về trước nhé.|저 먼저 갈게요.
+1|Đi cẩn thận nhé!|조심히 가세요!
+1|Ngủ ngon nhé!|잘 자요!
+1|Chúc anh một ngày tốt lành!|좋은 하루 보내세요!
+1|Mời anh vào nhà.|어서 들어오세요.
+1|Mời chị ngồi.|앉으세요.
+1|Anh ăn cơm chưa?|식사하셨어요?
+1|Tôi ăn rồi, còn anh?|저는 먹었어요, 당신은요?
+1|Anh đi đâu đấy?|어디 가세요?
+1|Tôi đi làm.|출근해요.
+1|Cho tôi gửi lời hỏi thăm bố mẹ anh nhé.|부모님께 안부 전해 주세요.
+2|Trông chị dạo này tươi tắn hẳn ra.|요즘 얼굴이 확 피셨어요.
+2|Lâu rồi mới gặp mà anh chẳng thay đổi gì cả.|오랜만인데 하나도 안 변하셨네요.
+2|Tình cờ quá, không ngờ gặp anh ở đây!|이런 우연이, 여기서 만날 줄 몰랐어요!
+2|Bữa nào rảnh mình đi uống cà phê nhé.|언제 시간 되면 커피 한잔해요.
+2|Công việc dạo này có ổn không?|요즘 일은 잘돼요?
+2|Nghe nói anh mới chuyển nhà, nhà mới thế nào?|이사하셨다면서요, 새집은 어때요?
+2|Thôi tôi phải đi đây, hôm khác nói chuyện tiếp nhé.|이제 가 봐야겠어요, 다음에 또 얘기해요.
+2|Trông anh có vẻ mệt, tối qua ngủ không ngon à?|피곤해 보이는데 어젯밤에 잘 못 잤어요?
+3|Mấy năm nay mỗi người một nơi nên khó gặp nhau quá.|몇 년째 다들 흩어져 사니까 얼굴 보기가 참 힘드네요.
+3|Lần sau về Việt Nam nhớ báo trước để tôi ra đón nhé.|다음에 베트남 오면 마중 나갈 테니까 꼭 미리 알려 줘요.
+3|Nói chuyện với anh vui quá nên tôi quên cả thời gian.|얘기하는 게 너무 즐거워서 시간 가는 줄도 몰랐어요.
+3|Tôi định gọi cho anh mấy lần rồi mà cứ bận suốt.|몇 번이나 전화하려고 했는데 계속 바빴어요.
+1|Chào buổi [sáng=아침;trưa=점심;chiều=오후;tối=저녁]!|좋은 [1]이에요!
+1|[Bố mẹ anh=부모님;Vợ anh=아내분;Chồng chị=남편분;Các con chị=아이들;Ông bà=할아버지 할머니;Em gái anh=여동생;Anh trai chị=오빠;Gia đình anh=가족들] dạo này khỏe không?|[1]{은} 요즘 잘 지내세요?
+1|Chúc [anh=;chị=;bạn=;em=] [cuối tuần vui vẻ=주말 잘 보내세요;ngủ ngon=안녕히 주무세요;may mắn=행운을 빌어요;đi đường bình an=조심해서 다녀오세요;ăn ngon miệng=맛있게 드세요;mau khỏe=빨리 나으세요;thi tốt=시험 잘 보세요;làm việc vui vẻ=즐겁게 일하세요]!|[2]!|28
+1|[Hẹn=;Mình=] gặp lại [vào thứ Hai=월요일에;vào cuối tuần=주말에;vào tuần sau=다음 주에;lúc bảy giờ tối=저녁 일곱 시에;sau giờ làm=퇴근 후에;vào sáng mai=내일 아침에] nhé!|[2] 봐요!|9
+2|Lâu rồi không gặp, [anh=;chị=;em=] vẫn [làm ở công ty cũ=예전 회사에 다녀요;sống ở Hà Nội=하노이에 살아요;học tiếng Hàn=한국어 공부해요;tập thể dục đều=운동 꾸준히 해요;ở nhà cũ=예전 집에 살아요;chơi bóng đá=축구해요] chứ?|오랜만이에요. 아직도 [2]?|28
+2|[Dạo này=요즘;Tuần này=이번 주에;Tháng này=이번 달에;Mấy hôm nay=요 며칠] tôi [bận chuyển nhà=이사하느라 바빠요;bận việc ở công ty=회사 일로 바빠요;bận chăm con=애 보느라 바빠요;hơi mệt=좀 피곤해요;ngủ không ngon=잠을 잘 못 자요;ít ra ngoài lắm=밖에 거의 안 나가요;rảnh lắm=아주 한가해요]|[1] [2].|44
+2|Cho tôi gửi lời hỏi thăm [vợ anh=아내분;chồng chị=남편분;bố mẹ em=부모님;chị Lan=란 씨;mọi người ở công ty=회사 분들;gia đình=가족분들] nhé.|[1]께 안부 전해 주세요.
+3|Nghe nói [anh=;chị=] [mới sinh con=아기를 낳으셨다;mới đổi việc=직장을 옮기셨다;sắp cưới=곧 결혼하신다;mới mở quán cà phê=카페를 여셨다;sắp về nước=곧 귀국하신다;mới mua nhà=집을 사셨다], [chúc mừng nhé=축하해요;tôi mừng cho anh chị lắm=정말 잘됐네요;hôm nào phải ăn mừng mới được=언제 축하 파티라도 해야겠어요]!|[2]면서요, [3]!|36

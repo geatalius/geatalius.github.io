@@ -1,0 +1,30 @@
+# 길 묻기
+1|Xin lỗi, cho tôi hỏi đường một chút.|실례합니다, 길 좀 물을게요.
+1|Tôi bị lạc đường rồi.|길을 잃었어요.
+1|Đi thẳng là tới.|쭉 가면 나와요.
+1|Rẽ trái ở ngã tư nhé.|사거리에서 왼쪽으로 가세요.
+1|Rẽ phải ở đèn đỏ.|신호등에서 오른쪽으로 가세요.
+1|Có xa không?|멀어요?
+1|Gần thôi, đi bộ năm phút.|가까워요, 걸어서 오 분이에요.
+1|Đi bộ được không?|걸어갈 수 있어요?
+1|Tôi đang ở đâu đây?|여기가 어디예요?
+1|Chỉ trên bản đồ giúp tôi với.|지도에서 짚어 주세요.
+1|Đi lối này đúng không?|이쪽으로 가는 게 맞아요?
+1|Anh đi quá rồi, quay lại đi.|지나치셨어요, 되돌아가세요.
+1|Ngay đối diện kìa.|바로 맞은편이에요.
+2|Tôi cũng không phải người ở đây nên không rành.|저도 여기 사람이 아니라 잘 몰라요.
+2|Tiện đường tôi dẫn anh đi luôn.|가는 길이니까 제가 데려다드릴게요.
+2|Hẻm này là hẻm cụt đấy.|이 골목은 막다른 길이에요.
+2|Bản đồ chỉ một đằng, đường đi một nẻo.|지도랑 실제 길이 영 딴판이에요.
+2|Đi đến cuối đường rồi hỏi lại người ta nhé.|길 끝까지 가서 다시 물어보세요.
+2|Anh cứ đi theo tôi.|저를 따라오세요.
+3|Đường này một chiều nên anh phải vòng ra phía sau.|이 길은 일방통행이라 뒤로 돌아가셔야 해요.
+3|Nhà trong hẻm khó tìm lắm, tới nơi thì gọi tôi ra đón.|골목 안에 있는 집이라 찾기 어려워요, 도착하면 전화해요, 마중 나갈게요.
+3|Đi theo chỉ đường trên điện thoại mà cứ vòng vòng một chỗ.|휴대폰 길 안내대로 가는데 자꾸 같은 자리만 맴돌아요.
+1|[@place] ở đâu ạ?|[1]{이} 어디예요?
+1|Gần đây có [nhà vệ sinh=화장실;ngân hàng=은행;hiệu thuốc=약국;siêu thị=마트;trạm xe buýt=버스 정류장;cửa hàng tiện lợi=편의점;máy rút tiền=현금 인출기;cây xăng=주유소;quán ăn ngon=맛있는 식당;tiệm giặt ủi=세탁소;chỗ gửi xe=주차할 곳;công viên=공원] không?|이 근처에 [1]{이} 있어요?
+1|Đi đến [bưu điện=우체국;bệnh viện=병원;chợ=시장;ga tàu=기차역;bến xe=버스 터미널;bãi biển=해변;bảo tàng=박물관;đại sứ quán Hàn Quốc=한국 대사관] như thế nào?|[1]까지 어떻게 가요?
+1|[Ngân hàng=은행은;Quán đó=그 식당은;Nhà tôi=우리 집은;Hiệu thuốc=약국은;Khách sạn=호텔은] ở [bên trái=왼쪽에;bên phải=오른쪽에;đối diện công viên=공원 맞은편에;cạnh trường học=학교 옆에;phía sau chợ=시장 뒤에;cuối đường=길 끝에;trong hẻm=골목 안에;ngay góc đường=길모퉁이에] đấy.|[1] [2] 있어요.|56
+2|[Đi thẳng hai trăm mét=이백 미터 쭉 가서;Đi qua cầu=다리를 건너서;Đến đèn xanh đèn đỏ=신호등까지 가서;Hết đường này=이 길이 끝나면;Qua khỏi trường học=학교를 지나서] rồi [rẽ trái=왼쪽으로 도세요;rẽ phải=오른쪽으로 도세요;đi thêm một chút=조금 더 가세요;sang đường=길을 건너세요;nhìn bên phải là thấy=오른쪽을 보면 보여요]|[1] [2].|44
+2|Từ đây đến [@go] [khoảng bao xa=얼마나 멀어요;đi bộ được không=걸어갈 수 있어요;đi xe gì tiện nhất=뭘 타는 게 제일 편해요;mất bao lâu=얼마나 걸려요]?|여기서 [1]까지 [2]?|56
+3|[Đường này lúc nào cũng tắc=이 길은 늘 막히니까;Đoạn đó đang sửa đường=거기는 공사 중이니까;Giờ này xe cộ đông lắm=지금은 차가 많으니까] nên [đi đường vòng nhanh hơn=돌아가는 게 더 빨라요;đi bộ cho nhanh=걸어가는 게 빨라요;gọi xe ôm thì tiện hơn=오토바이 택시를 부르는 게 편해요;nhớ đi sớm một chút=조금 일찍 나서세요]|[1] [2].

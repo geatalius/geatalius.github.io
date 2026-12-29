@@ -1,0 +1,19 @@
+# 사람 이야기
+1|Anh ấy là người thế nào?|그 사람 어떤 사람이에요?
+1|Cô ấy bao nhiêu tuổi?|그 여자 몇 살이에요?
+1|Người mặc áo xanh là ai?|파란 옷 입은 사람 누구예요?
+1|Anh ấy tốt lắm.|정말 좋은 사람이에요.
+1|Tôi không quen người đó.|모르는 사람이에요.
+1|Trông quen lắm!|낯이 익어요!
+2|Nhìn trẻ thế mà đã ba con rồi đấy.|저렇게 젊어 보여도 애가 셋이에요.
+2|Hai chị em mà tính tình trái ngược nhau.|자매인데 성격이 정반대예요.
+2|Ông ấy hay cằn nhằn nhưng tốt bụng.|그분은 잔소리가 많아도 마음은 좋으세요.
+2|Đừng nhìn mặt mà đoán tính người ta.|얼굴만 보고 사람 성격을 짐작하지 마요.
+3|Mới gặp thì thấy khó gần, nói chuyện rồi mới biết anh ấy ấm áp.|처음엔 다가가기 어려웠는데 얘기해 보니 따뜻한 사람이더라고요.
+3|Người nói ngọt chưa chắc đã tốt, người nói thẳng chưa chắc đã xấu.|말이 달콤하다고 좋은 사람은 아니고 직설적이라고 나쁜 사람도 아니에요.
+1|[Anh ấy=그 남자는;Cô ấy=그 여자는;Bạn tôi=제 친구는;Em họ tôi=제 사촌 동생은] [cao lắm=키가 아주 커요;hơi thấp=키가 좀 작아요;tóc dài=머리가 길어요;đeo kính=안경을 써요;trông trẻ lắm=아주 어려 보여요;cười rất đẹp=웃는 모습이 예뻐요;gầy đi nhiều=살이 많이 빠졌어요;tóc ngắn=머리가 짧아요;ăn mặc đẹp lắm=옷을 잘 입어요]|[1] [2].|48
+1|[Anh ấy=그 남자는;Cô ấy=그 여자는;Bạn tôi=제 친구는;Hàng xóm tôi=제 이웃은] [vui tính=재미있어요;hiền=착해요;thông minh=똑똑해요;chăm chỉ=부지런해요;hơi khó tính=좀 까다로워요;ít nói=말이 없어요;nóng tính=성격이 급해요;tốt bụng=마음씨가 좋아요;hơi nhút nhát=수줍음이 많아요;thật thà=솔직해요]|[1] [2].|54
+2|[Ai=누구나;Mọi người=다들] cũng [quý anh ấy=그 사람을 좋아해요;khen cô ấy=그 여자를 칭찬해요;ngại nói chuyện với ông ấy=그분하고 얘기하는 걸 어려워해요;tin anh ấy=그 사람을 믿어요]|[1] [2].
+2|[Hồi trẻ=젊었을 때;Hồi đi học=학교 다닐 때] [anh ấy=그 사람은;cô ấy=그 여자는] [gầy lắm=아주 말랐었어요;ít nói lắm=말이 별로 없었어요;nổi tiếng cả trường=학교에서 유명했어요;hay giúp tôi=저를 자주 도와줬어요;hát hay nhất lớp=반에서 노래를 제일 잘했어요]|[1] [2] [3].
+3|Người mà [tôi nể nhất=제가 제일 존경하는 사람은;tôi hay tâm sự=제가 속마음을 털어놓는 사람은;tôi muốn cảm ơn nhất=제가 가장 고마운 사람은;ảnh hưởng đến tôi nhiều nhất=저한테 가장 큰 영향을 준 사람은] là [mẹ tôi=우리 엄마예요;thầy giáo cũ=옛 선생님이에요;chị gái tôi=우리 누나예요;người bạn thân từ nhỏ=어릴 때부터 친한 친구예요;bà ngoại=외할머니예요]|[1] [2].
+1|[Anh ấy=그 남자는;Cô ấy=그 여자는] [đi vắng rồi=자리에 없어요;sắp đến rồi=곧 와요;không uống rượu=술을 안 마셔요;làm việc ở đây=여기서 일해요;chưa có gia đình=아직 결혼 안 했어요;mới về nhà=방금 집에 갔어요].|[1] [2].

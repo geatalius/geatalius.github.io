@@ -1,0 +1,33 @@
+# 병원에서
+1|Anh bị sao vậy?|어디가 아프세요?
+1|Đau từ khi nào?|언제부터 아프셨어요?
+1|Đau ở đây.|여기가 아파요.
+1|Tôi thấy không khỏe.|몸이 안 좋아요.
+1|Há miệng ra nào.|입을 벌려 보세요.
+1|Hít thở sâu vào.|숨을 깊이 들이마시세요.
+1|Có nặng không bác sĩ?|선생님, 심각한가요?
+1|Không sao, chỉ cảm nhẹ thôi.|괜찮아요, 가벼운 감기예요.
+1|Tôi phải nằm viện không?|입원해야 해요?
+1|Nhớ uống nhiều nước nhé.|물 많이 드세요.
+1|Nghỉ ngơi vài ngày là khỏi.|며칠 쉬면 나을 거예요.
+1|Anh có bị dị ứng thuốc không?|약 알레르기 있으세요?
+1|Tôi có bảo hiểm.|보험 있어요.
+1|Phòng khám mấy giờ mở cửa?|병원 몇 시에 문 열어요?
+2|Tôi bị trật chân lúc đá bóng.|축구하다가 발목을 삐었어요.
+2|Đứt tay rồi, lấy băng cá nhân giúp tôi.|손 베었어요, 반창고 좀 갖다줘요.
+2|Hôm qua ăn hải sản xong là nổi mẩn khắp người.|어제 해산물을 먹고 온몸에 두드러기가 났어요.
+2|Sốt ba mươi chín độ, phải đi viện ngay.|열이 삼십구 도예요, 당장 병원에 가야 해요.
+2|Răng này sâu rồi, phải trám.|이 이는 썩었어요, 때워야 해요.
+2|Kết quả xét nghiệm khi nào có ạ?|검사 결과는 언제 나와요?
+2|Tôi sợ tiêm lắm.|저는 주사가 정말 무서워요.
+3|Bệnh nhẹ mà cứ để đấy, đến lúc nặng thì chữa mệt lắm.|가벼울 때 그냥 두면 심해져서 고치기 힘들어요.
+3|Bác sĩ nói do ngồi nhiều quá nên đau lưng, dặn phải vận động thường xuyên.|의사 선생님이 너무 오래 앉아 있어서 허리가 아픈 거라며 자주 움직이라고 하셨어요.
+1|[Tôi=저는;Con tôi=우리 애가;Vợ tôi=아내가] [@pain]|[1] [2].
+1|Tôi bị [đau đầu=머리가 아픈;đau bụng=배가 아픈;sốt=열이 나는;ho=기침이 나는;mất ngủ=잠을 못 자는;chóng mặt=어지러운] [từ hôm qua=어제부터;từ sáng nay=오늘 아침부터;mấy hôm nay=며칠 전부터;cả tuần nay=일주일 전부터]|[2] [1] 증상이 있어요.
+1|Anh còn đau [đầu=머리가;bụng=배가;lưng=허리가;chân=다리가;tay=팔이;răng=이가;họng=목이;vai=어깨가] không?|아직 [1] 아파요?
+2|Tôi muốn [khám tổng quát=건강 검진을 받고;khám răng=치과 진료를 받고;gặp bác sĩ nói tiếng Hàn=한국어 하는 의사를 만나고;khám cho con=아이를 진료받게 하고;xét nghiệm máu=피 검사를 하고;đặt lịch khám=진료 예약을 하고;chụp phim=엑스레이를 찍고;khám mắt=눈 검사를 받고] ạ.|[1] 싶어요.
+2|[Đi lại=걸을 때;Nuốt nước bọt=침 삼킬 때;Cúi xuống=허리를 숙일 때;Leo cầu thang=계단 오를 때;Giơ tay lên=팔을 들 때;Ho=기침할 때] là [đau lắm=너무 아파요;thấy nhói một cái=찌릿해요]|[1] [2].
+2|Nằm xuống thì đỡ đau hơn một chút.|누우면 조금 덜 아파요.
+2|Anh [đừng uống rượu=술을 드시지 마세요;nên ngủ sớm=일찍 주무세요;ăn cháo cho dễ tiêu=소화 잘되게 죽을 드세요;kiêng đồ cay=매운 음식을 피하세요;nên tập thể dục nhẹ=가볍게 운동하세요;tái khám sau một tuần=일주일 뒤에 다시 오세요;giữ ấm cổ=목을 따뜻하게 하세요] [nhé=;trong vài ngày tới=며칠 동안]|[2] [1].|10
+3|[Uống thuốc ba hôm rồi=약을 사흘 먹었는데도;Nghỉ ngơi cả tuần=일주일을 쉬었는데도;Khám hai lần rồi=두 번이나 진료받았는데도] mà [vẫn chưa thấy đỡ=아직 나아지질 않아요;đêm nào cũng ho=밤마다 기침이 나요;người vẫn cứ mệt=몸이 계속 피곤해요;không tìm ra nguyên nhân=원인을 못 찾았어요]|[1] [2].
+1|Mấy hôm nay tôi [@pain].|요 며칠 [1].

@@ -1,0 +1,19 @@
+# 베트남 생활
+1|Anh quen với cuộc sống ở đây chưa?|여기 생활에 익숙해졌어요?
+1|Tôi quen rồi.|이제 익숙해요.
+1|Tôi vẫn chưa quen nóng.|아직 더위에 적응이 안 돼요.
+1|Ở đây ai cũng thân thiện.|여기 사람들은 다 친절해요.
+1|Anh nhớ Hàn Quốc không?|한국이 그리워요?
+1|Tôi thích cuộc sống ở đây.|여기 생활이 좋아요.
+2|Người Việt ngủ trưa, lúc đầu tôi thấy lạ lắm.|베트남 사람들은 낮잠을 자는데 처음엔 참 신기했어요.
+2|Sáu giờ sáng công viên đã đông người tập thể dục.|아침 여섯 시면 벌써 공원에 운동하는 사람이 많아요.
+2|Mùa mưa ra đường là phải có áo mưa trong cốp xe.|우기에는 오토바이 안에 비옷이 꼭 있어야 해요.
+2|Gia hạn visa mất khoảng một tuần.|비자 연장은 일주일쯤 걸려요.
+2|Ở đây nợ tiền cà phê, mai trả cũng được.|여기서는 커피값을 외상으로 하고 내일 내도 돼요.
+3|Sống ở đây rồi tôi mới học được cách sống chậm lại.|여기 살면서 비로소 느긋하게 사는 법을 배웠어요.
+3|Lúc đầu nghe hỏi "lương bao nhiêu" tôi hơi sốc, giờ thì cười trừ thôi.|처음엔 "월급이 얼마예요"라는 질문에 좀 당황했는데 이제는 그냥 웃어넘겨요.
+1|Ở Việt Nam [tôi thích đồ ăn nhất=저는 음식이 제일 좋아요;cái gì cũng rẻ=뭐든지 싸요;xe máy nhiều thật=오토바이가 정말 많아요;trái cây ngon lắm=과일이 정말 맛있어요;trời nóng quanh năm=일 년 내내 더워요;nhiều quán cà phê đẹp=예쁜 카페가 많아요;ai cũng dậy sớm=다들 일찍 일어나요]|베트남에서는 [1].
+1|Tôi chưa quen [ăn ngò=고수 먹는;đi xe máy=오토바이 타는;dậy sớm thế này=이렇게 일찍 일어나는;ngồi ghế thấp=낮은 의자에 앉는;ngủ trưa=낮잠 자는;sang đường ở đây=여기서 길 건너는;dùng tiền Việt=베트남 돈 쓰는] lắm.|[1] 게 아직 익숙하지 않아요.
+2|[Muốn sống thoải mái ở đây=여기서 편하게 살려면;Muốn làm quen với hàng xóm=이웃과 친해지려면;Muốn hiểu người Việt=베트남 사람을 이해하려면] thì [nên học vài câu tiếng Việt=베트남어 몇 마디는 배우는 게 좋아요;cứ cười và chào trước=먼저 웃으면서 인사하세요;đừng ngại nhờ vả=부탁하는 걸 어려워하지 마세요;phải biết uống cà phê vỉa hè=길거리 커피를 마실 줄 알아야죠]|[1] [2].
+2|[Người miền Bắc=북부 사람들은;Người miền Nam=남부 사람들은;Người miền Trung=중부 사람들은] [ăn khác lắm=입맛이 많이 달라요;nói giọng dễ thương=말투가 정겨워요;rất hiếu khách=손님 대접을 잘해요]|[1] [2].
+3|[Sống xa quê=고향을 떠나 살다 보면;Ở nước ngoài một mình=외국에 혼자 있다 보면] mới thấy [bữa cơm mẹ nấu quý thế nào=엄마 밥이 얼마나 소중한지 알게 돼요;mình mạnh mẽ hơn mình nghĩ=내가 생각보다 강하다는 걸 알게 돼요;bạn bè cũng như gia đình=친구도 가족 같다는 걸 느껴요;quê nhà ở trong lòng mình=고향은 마음속에 있다는 걸 느껴요]|[1] [2].

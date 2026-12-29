@@ -53,7 +53,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
     private final Handler ui = new Handler(Looper.getMainLooper());
 
     private int bg, surface, ink, muted, viBg, viMark, koBg, koMark, accent, line;
-    TextView level, count, percent, before, after, vi, ko, viTag, koTag, status, play, speed, bulk;
+    TextView level, topic, count, percent, before, after, vi, ko, viTag, koTag, status, play, speed, bulk;
     private final TextView[] tabs = new TextView[3];
     private LinearLayout viBox, koBox;
     private ScrollView scroll;
@@ -243,6 +243,9 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             lv.addView(tabs[k], lp(0, dp(48), 1, k == 0 ? 0 : 4, 0, k == 2 ? 0 : 4, 0));
         }
         page.addView(lv);
+        topic = text("", 17, ink, true);
+        topic.setGravity(Gravity.CENTER);
+        page.addView(topic, lp(MP, WC, 0, 0, 8, 0, 0));
 
         // 문장
         scroll = new ScrollView(this);
@@ -343,6 +346,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
     private void head(int i) {
         Sentence s = list.get(i);
         level.setText(s.level);
+        topic.setText("상황: " + s.topic);
         count.setText(String.format(Locale.KOREA, "%,d / %,d", i + 1, list.size()));
         percent.setText(String.format(Locale.KOREA, "%.1f%%", (i + 1) * 100f / list.size()));
         for (int k = 0; k < 3; k++) {
@@ -525,7 +529,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                 int i = shown.get(k);
                 Sentence s = list.get(i);
                 boolean now = service != null && service.index() == i;
-                ((TextView) r.getChildAt(0)).setText((now ? "▶ 현재 위치 · " : "") + (i + 1) + " · " + s.level);
+                ((TextView) r.getChildAt(0)).setText((now ? "▶ 현재 위치 · " : "") + (i + 1) + " · " + s.level + " · " + s.topic);
                 ((TextView) r.getChildAt(1)).setText(s.vi);
                 ((TextView) r.getChildAt(2)).setText(s.ko);
                 r.setBackgroundColor(now ? viBg : bg);
@@ -556,7 +560,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                 shown.clear();
                 for (int k = 0; k < list.size(); k++) {
                     Sentence s = list.get(k);
-                    if (q.isEmpty() || String.valueOf(k + 1).equals(q) || plain(s.vi).contains(q) || plain(s.ko).contains(q)) shown.add(k);
+                    if (q.isEmpty() || String.valueOf(k + 1).equals(q) || plain(s.vi).contains(q) || plain(s.ko).contains(q) || plain(s.topic).contains(q)) shown.add(k);
                 }
                 ad.notifyDataSetChanged();
                 rows.setSelection(0);

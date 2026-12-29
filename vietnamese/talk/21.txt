@@ -1,0 +1,28 @@
+# 공항과 비행기
+1|Cho tôi xem hộ chiếu ạ.|여권 보여 주세요.
+1|Anh đến đây làm gì?|무슨 일로 오셨어요?
+1|Tôi đi du lịch.|여행 왔어요.
+1|Tôi ở lại năm ngày.|닷새 있을 거예요.
+1|Cho tôi ghế cạnh cửa sổ.|창가 자리로 주세요.
+1|Cho tôi ghế cạnh lối đi.|통로 자리로 주세요.
+1|Hành lý của tôi chưa ra.|제 짐이 아직 안 나왔어요.
+1|Cửa số mấy ạ?|몇 번 게이트예요?
+1|Cho tôi xin một cái chăn.|담요 하나 주세요.
+1|Anh thắt dây an toàn vào ạ.|안전벨트를 매 주세요.
+1|Đổi tiền ở đâu?|환전은 어디서 해요?
+1|Tôi có người đến đón.|마중 나온 사람이 있어요.
+2|Vali của tôi quá ký rồi, phải bỏ bớt ra.|가방 무게가 초과돼서 좀 빼야 해요.
+2|Chuyến bay bị hoãn hai tiếng rồi.|비행기가 두 시간 지연됐어요.
+2|Vali tôi bị vỡ bánh xe, báo với ai được ạ?|가방 바퀴가 깨졌는데 어디에 말하면 돼요?
+2|Ra đến sân bay mới nhớ để quên hộ chiếu ở nhà.|공항에 와서야 여권을 집에 두고 온 게 생각났어요.
+2|Ghế này ngả ra được không em?|이 의자 뒤로 젖혀져요?
+2|Xuống máy bay nhớ bật điện thoại gọi cho tôi.|비행기에서 내리면 휴대폰 켜고 전화해요.
+3|Lần nào ra sân bay tiễn bạn tôi cũng rơm rớm nước mắt.|공항에서 친구를 배웅할 때마다 눈물이 핑 돌아요.
+3|Hàng kiểm tra an ninh dài quá, xin cho tôi lên trước vì sắp trễ chuyến bay.|보안 검색 줄이 너무 긴데 비행기를 놓칠 것 같아요, 먼저 좀 가게 해 주세요.
+1|[Quầy làm thủ tục=체크인 카운터는;Cửa ra máy bay=탑승구는;Chỗ lấy hành lý=짐 찾는 곳은;Quầy đổi tiền=환전소는;Phòng chờ=대기실은;Trạm taxi=택시 타는 곳은;Quầy bán sim=유심 파는 곳은;Nhà vệ sinh=화장실은] [ở đâu=어디예요;ở tầng mấy=몇 층에 있어요;có xa không=멀어요] ạ?|[1] [2]?
+1|Tôi [bay=비행기를 타요;đến nơi=도착해요;về nước=귀국해요;ra sân bay=공항에 가요] [lúc chín giờ sáng=아침 아홉 시에;lúc nửa đêm=자정에;vào ngày mai=내일;vào thứ Sáu=금요일에;vào cuối tháng=월말에]|저는 [2] [1].|32
+1|Chuyến bay đi [Hà Nội=하노이;Đà Nẵng=다낭;Seoul=서울;Phú Quốc=푸꾸옥;Busan=부산;Nha Trang=냐짱] [mấy giờ cất cánh=몇 시에 떠나요;có bị hoãn không=지연됐어요;ở cửa số mấy=몇 번 게이트예요;còn vé không=표 있어요]?|[1]행 비행기 [2]?
+2|[Trong vali này=이 가방에는] có [quần áo và quà=옷하고 선물이;đồ dễ vỡ=깨지기 쉬운 게;thuốc của tôi=제 약이;đồ ăn khô=마른 음식이;máy tính xách tay=노트북이;vài chai nước mắm=느억맘 몇 병이] ạ.|[1] [2] 들어 있어요.
+2|Tôi [làm mất=잃어버렸어요;để quên=두고 왔어요;tìm không thấy=못 찾겠어요] [hộ chiếu=여권을;vé máy bay=비행기 표를;ví=지갑을;ba lô=배낭을;thẻ lên máy bay=탑승권을;áo khoác=재킷을]|[2] [1].
+2|Khi nào [đến nơi=도착하면;xuống máy bay=비행기에서 내리면;lấy hành lý xong=짐을 찾으면;ra đến cổng=출구로 나오면] thì [gọi cho tôi=전화해요;nhắn tin cho em=문자 보내요;đứng chờ ở đó nhé=거기서 기다려요;ra quầy taxi nhé=택시 승강장으로 와요]|[1] [2].
+3|[Vì chuyến bay bị hoãn=비행기가 지연돼서;Vì bị hủy chuyến=비행기가 결항돼서;Vì lỡ chuyến nối=환승 편을 놓쳐서] nên [tôi phải ngủ lại sân bay=공항에서 자야 했어요;hãng bay cho ở khách sạn miễn phí=항공사가 호텔을 무료로 잡아 줬어요;cả lịch trình bị đảo lộn=일정이 다 꼬였어요;tôi được đền tiền ăn=식사비를 보상받았어요]|[1] [2].

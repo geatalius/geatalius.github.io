@@ -1,0 +1,28 @@
+# 약국과 건강
+1|Tôi cần mua thuốc cảm.|감기약 좀 사려고요.
+1|Thuốc này uống thế nào?|이 약은 어떻게 먹어요?
+1|Uống sau khi ăn nhé.|식후에 드세요.
+1|Ngày uống mấy lần?|하루에 몇 번 먹어요?
+1|Có tác dụng phụ không?|부작용 있어요?
+1|Uống thuốc chưa?|약 먹었어요?
+1|Mau khỏe nhé!|얼른 나으세요!
+1|Anh đỡ chưa?|좀 나아졌어요?
+1|Tôi đỡ nhiều rồi.|많이 좋아졌어요.
+1|Trông anh xanh xao quá.|얼굴이 너무 창백해요.
+1|Đừng thức khuya nữa.|이제 밤새우지 마요.
+1|Muỗi đốt ngứa quá!|모기 물려서 너무 가려워요!
+2|Thuốc này uống vào hơi buồn ngủ, đừng lái xe.|이 약은 먹으면 좀 졸리니까 운전하지 마세요.
+2|Tôi quên uống thuốc buổi trưa rồi.|점심 약을 깜빡했어요.
+2|Uống trà gừng mật ong cho ấm người.|꿀생강차 마시고 몸 좀 녹여요.
+2|Dạo này tôi tăng ba ký, quần chật hết rồi.|요즘 삼 킬로나 쪄서 바지가 다 껴요.
+2|Bỏ thuốc lá được nửa năm, thở dễ hơn hẳn.|담배 끊은 지 반년 됐는데 숨쉬기가 훨씬 편해요.
+2|Mắt mỏi quá, chắc nhìn màn hình nhiều.|눈이 너무 피로해요, 화면을 많이 봐서 그런가 봐요.
+3|Còn trẻ cứ tưởng khỏe mãi, đến lúc ốm mới biết quý sức khỏe.|젊을 땐 평생 건강할 줄 알다가 아파 봐야 건강이 소중한 걸 알아요.
+3|Ăn kiêng khổ sở cả tháng mà đi đám cưới một bữa là lên lại hết.|한 달을 힘들게 굶었는데 결혼식 한 번 다녀오니 도로 다 쪘어요.
+1|Có [thuốc đau đầu=두통약;thuốc cảm=감기약;thuốc ho=기침약;thuốc đau bụng=배탈약;thuốc dị ứng=알레르기약;thuốc say xe=멀미약;băng cá nhân=반창고;thuốc nhỏ mắt=안약;miếng dán giảm đau=파스;kem trị muỗi đốt=모기 물린 데 바르는 약;vitamin C=비타민 시;nhiệt kế=체온계;khẩu trang=마스크] không ạ?|[1] 있어요?
+1|Uống [một=한;hai=두] viên [sau khi ăn=식후에;trước khi ngủ=자기 전에;mỗi sáng=매일 아침;khi thấy đau=아플 때;cách nhau sáu tiếng=여섯 시간마다] nhé.|[2] [1] 알씩 드세요.
+2|Anh nên [ăn nhiều rau=채소를 많이 드시는;uống đủ nước=물을 충분히 마시는;ngủ đủ giấc=충분히 자는;bớt ăn mặn=덜 짜게 드시는;đi bộ mỗi ngày=매일 걷는;ăn sáng đều=아침을 꼭 챙겨 드시는;bỏ thuốc lá=담배를 끊는;khám sức khỏe mỗi năm=해마다 건강 검진을 받는;bớt uống nước ngọt=탄산음료를 줄이는;nghỉ ngơi nhiều hơn=더 많이 쉬는] thì tốt hơn.|[1] 게 좋아요.
+2|[Thức khuya nhiều=밤을 자주 새우면;Ăn cay quá=너무 맵게 먹으면;Ngồi lâu quá=너무 오래 앉아 있으면;Uống nhiều cà phê=커피를 많이 마시면;Ăn khuya=야식을 자주 먹으면;Ít vận động=운동을 안 하면] là hại sức khỏe lắm.|[1] 건강에 정말 안 좋아요.
+2|[Ăn khuya=야식을 먹으면;Ít vận động=운동을 안 하면;Uống nhiều nước ngọt=탄산음료를 많이 마시면] là dễ tăng cân lắm.|[1] 살찌기 쉬워요.
+2|Từ ngày [tập yoga=요가를 시작한;ăn ít lại=덜 먹기 시작한;đi bộ buổi tối=저녁마다 걷기 시작한;ngủ sớm=일찍 자기 시작한;bỏ rượu=술을 끊은] tôi [ngủ ngon hơn=뒤로 잠을 더 잘 자요;giảm được bốn ký=뒤로 사 킬로 빠졌어요;ít ốm hẳn=뒤로 거의 안 아파요;thấy người nhẹ nhõm=뒤로 몸이 가벼워요;hết đau lưng=뒤로 허리가 안 아파요]|[1] [2].
+3|[Sức khỏe là vàng=건강이 최고니까;Tuổi này rồi=이 나이가 됐으니까;Làm việc nhiều đến mấy=아무리 일이 많아도] [đừng cố quá=너무 무리하지 마세요;cũng phải ăn uống đàng hoàng=끼니는 제대로 챙겨야 해요;cũng nên đi khám định kỳ=정기 검진은 받아야죠;cũng phải biết nghỉ ngơi=쉴 줄도 알아야 해요]|[1] [2].

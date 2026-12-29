@@ -1,0 +1,21 @@
+# 한국 이야기
+1|Anh đến Hàn Quốc bao giờ chưa?|한국에 가 본 적 있어요?
+1|Hàn Quốc có lạnh không?|한국은 추워요?
+1|Kim chi có cay không?|김치 매워요?
+1|Tôi thích phim Hàn lắm!|한국 드라마 정말 좋아해요!
+1|Seoul có đắt đỏ không?|서울은 물가가 비싸요?
+1|Khi nào sang Hàn Quốc thì gọi tôi nhé.|한국에 오면 연락 주세요.
+1|Lần đầu tôi thấy tuyết!|눈을 처음 봐요!
+2|Người Hàn gặp nhau hay hỏi tuổi trước.|한국 사람들은 만나면 나이부터 물어봐요.
+2|Ở Hàn Quốc vào nhà là phải cởi giày.|한국에서는 집에 들어갈 때 신발을 벗어요.
+2|Quán ăn Hàn Quốc cho thêm món phụ miễn phí.|한국 식당은 반찬을 공짜로 더 줘요.
+2|Làm việc với người Hàn thì phải quen nhịp nhanh.|한국 사람과 일하려면 빠른 속도에 익숙해져야 해요.
+3|Người Hàn hay nói "nhanh lên", làm gì cũng muốn xong ngay.|한국 사람들은 "빨리빨리"라는 말을 자주 하고 뭐든 바로 끝내고 싶어 해요.
+3|Nhiều người Việt sang Hàn Quốc làm việc, ban đầu ai cũng khổ vì cái lạnh.|한국에 일하러 가는 베트남 사람이 많은데 처음엔 다들 추위 때문에 고생해요.
+1|Anh đã ăn thử [kim chi=김치;cơm trộn=비빔밥;thịt nướng Hàn Quốc=삼겹살;mì lạnh=냉면;gà rán Hàn Quốc=한국 치킨;bánh gạo cay=떡볶이;canh kim chi=김치찌개;kim bắp=김밥;canh gà hầm sâm=삼계탕] chưa?|[1] 먹어 봤어요?
+1|Tôi muốn sang Hàn Quốc để [du lịch=여행하러;học đại học=대학 다니러;làm việc=일하러;ngắm tuyết=눈 보러;gặp bạn=친구 만나러;xem ca nhạc=콘서트 보러;mua mỹ phẩm=화장품 사러;ngắm hoa anh đào=벚꽃 보러]|한국에 [1] 가고 싶어요.
+1|Ở Hàn Quốc [mùa đông lạnh lắm=겨울이 아주 추워요;mùa thu đẹp nhất=가을이 제일 예뻐요;tàu điện ngầm tiện lắm=지하철이 아주 편리해요;trái cây đắt=과일이 비싸요;quán mở đến khuya=가게들이 늦게까지 열어요;ai cũng đi nhanh=다들 빨리 걸어요;mạng nhanh lắm=인터넷이 아주 빨라요]|한국은 [1].
+2|[Đồ ăn Hàn=한국 음식을;Nhạc Hàn=한국 노래를;Phim Hàn=한국 드라마를;Mỹ phẩm Hàn=한국 화장품을] thì [con gái tôi mê lắm=우리 딸이 정말 좋아해요;ở đây nhiều người thích=여기 사람들이 많이 좋아해요;tôi mới thử gần đây=저는 최근에 처음 접해 봤어요]|[1] [2].
+3|[Điều khác nhất giữa hai nước=두 나라의 가장 큰 차이는;Điểm giống nhau giữa hai nước=두 나라의 비슷한 점은] là [cách xưng hô theo tuổi=나이에 따른 호칭이에요;tình cảm gia đình=가족 간의 정이에요;thói quen ăn uống=식습관이에요;nhịp sống=생활 속도예요;cách ăn Tết=설을 쇠는 방식이에요]|[1] [2].
+1|Tôi biết làm [kim chi=김치;cơm trộn=비빔밥;bánh gạo cay=떡볶이;kim bắp=김밥;canh kim chi=김치찌개;canh rong biển=미역국].|저 [1] 만들 줄 알아요.
+1|Món [kim chi=김치;cơm trộn=비빔밥;mì lạnh=냉면;bánh gạo cay=떡볶이;kim bắp=김밥;canh gà hầm sâm=삼계탕;thịt nướng Hàn Quốc=삼겹살] [làm thế nào=어떻게 만들어요;có cay không=매워요;bán ở đâu=어디서 팔아요]?|[1]{은} [2]?

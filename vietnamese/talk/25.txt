@@ -1,0 +1,31 @@
+# 약속 잡기
+1|Cuối tuần này anh rảnh không?|이번 주말에 시간 있어요?
+1|Mấy giờ gặp nhau?|몇 시에 만날까요?
+1|Gặp ở đâu?|어디서 만나요?
+1|Bảy giờ được không?|일곱 시 괜찮아요?
+1|Được, vậy nhé!|좋아요, 그렇게 해요!
+1|Tối nay tôi bận mất rồi.|오늘 저녁은 바빠요.
+1|Để hôm khác nhé.|다음에 해요.
+1|Tôi đến nơi rồi, anh đang ở đâu?|저 도착했는데 어디예요?
+1|Tôi đang đến đây!|지금 가고 있어요!
+1|Đợi tôi năm phút nhé!|오 분만 기다려요!
+1|Đừng đến muộn nhé!|늦지 마세요!
+1|Rủ cả Lan đi nữa nhé.|란도 같이 부르자.
+1|Tôi đi với được không?|저도 같이 가도 돼요?
+2|Tôi trễ mười lăm phút, cứ gọi món trước đi.|저 십오 분 늦어요, 먼저 주문해요.
+2|Có việc đột xuất nên tôi không đi được.|갑자기 일이 생겨서 못 가요.
+2|Hay mình dời sang thứ Bảy đi.|우리 토요일로 미룰까요?
+2|Hẹn bảy giờ mà tám giờ mới đến.|일곱 시에 보기로 했는데 여덟 시에 왔어요.
+2|Để tôi xem lại lịch rồi báo cho anh.|일정 확인하고 알려 줄게요.
+2|Lần này nhất định phải đi đấy, không được thất hứa.|이번엔 꼭 가야 해요, 약속 어기기 없기예요.
+2|Tôi sao cũng được, anh chọn đi.|저는 아무거나 좋아요, 골라 보세요.
+3|Hẹn hoài mà lần nào cũng có người bận, thôi chốt luôn chủ nhật này đi.|맨날 말만 하고 꼭 누가 바쁘네요, 그냥 이번 일요일로 확정해요.
+3|Ai đến trễ người đó trả tiền nước nhé, nói trước rồi đấy.|늦는 사람이 커피 사기예요, 미리 말했어요.
+1|[@when] mình [@invite] nhé!|우리 [1] [2]까요?|59
+1|[@when] anh [có rảnh không=시간 있어요;làm gì=뭐 해요;có bận không=바빠요;có đi làm không=출근해요]?|[1] [2]?
+1|Mình gặp nhau [ở quán cũ=늘 가던 데서;ở trước cổng=정문 앞에서;ở ga tàu=기차역에서;ở quán cà phê=카페에서;trước rạp phim=영화관 앞에서;ở nhà tôi=우리 집에서] lúc [sáu giờ=여섯 시에;bảy giờ rưỡi=일곱 시 반에;hai giờ chiều=오후 두 시에;mười giờ sáng=오전 열 시에] nhé.|[2] [1] 만나요.
+2|[Tiếc quá=아쉽지만;Xin lỗi=미안한데], [tối nay=오늘 저녁은;cuối tuần này=이번 주말은;thứ Bảy=토요일은] tôi [có hẹn rồi=선약이 있어요;phải làm thêm=야근해야 해요;phải về quê=고향에 가야 해요;phải trông con=애를 봐야 해요;hơi mệt=좀 피곤해요]|[1] [2] [3].|40
+2|[Nếu trời không mưa=비가 안 오면;Nếu xong việc sớm=일이 일찍 끝나면;Nếu mọi người đồng ý=다들 괜찮다고 하면;Nếu không kẹt xe=길이 안 막히면] thì [mình đi biển=바다에 가요;tôi sẽ đến=저도 갈게요;mình đi luôn chiều nay=오늘 오후에 바로 가요;tôi ghé đón anh=데리러 갈게요;bảy giờ tôi có mặt=일곱 시까지 갈게요] nhé.|[1] [2].
+3|Nói là năm phút nữa đến mà nửa tiếng sau mới thấy mặt.|오 분 후에 온다더니 삼십 분이 지나서야 나타났어요.
+3|Hẹn cả tuần nay mà phút cuối lại hủy.|일주일 전부터 약속해 놓고 막판에 취소했어요.
+3|Bảo đang trên đường mà thật ra còn chưa ra khỏi nhà.|가는 중이라더니 사실은 아직 집에서 나오지도 않았어요.

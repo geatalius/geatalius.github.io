@@ -1,0 +1,36 @@
+# 자기소개
+1|Anh tên là gì?|이름이 뭐예요?
+1|Tôi tên là Minh Ho.|제 이름은 민호예요.
+1|Cứ gọi tôi là Ho nhé.|그냥 호라고 불러 주세요.
+1|Em bao nhiêu tuổi?|몇 살이에요?
+1|Mình bằng tuổi nhau rồi!|우리 동갑이네요!
+1|Tôi lớn hơn em hai tuổi.|제가 두 살 많아요.
+1|Vậy tôi gọi anh bằng anh nhé.|그럼 형이라고 부를게요.
+1|Anh là người nước nào?|어느 나라 사람이에요?
+1|Tôi là người Hàn Quốc.|저는 한국 사람이에요.
+1|Anh làm nghề gì?|무슨 일 하세요?
+1|Anh sống ở đâu?|어디 사세요?
+1|Nhà tôi gần đây thôi.|저희 집은 여기서 가까워요.
+1|Tôi sống một mình.|저는 혼자 살아요.
+1|Anh có gia đình chưa?|결혼하셨어요?
+1|Tôi còn độc thân.|저는 아직 미혼이에요.
+1|Đây là danh thiếp của tôi.|제 명함이에요.
+1|Để tôi giới thiệu, đây là bạn tôi.|소개할게요, 이쪽은 제 친구예요.
+2|Tôi sang Việt Nam được nửa năm rồi.|베트남에 온 지 반년 됐어요.
+2|Trước đây tôi làm ở ngân hàng, giờ tôi buôn bán nhỏ.|예전에는 은행에서 일했는데 지금은 작은 장사를 해요.
+2|Tính tôi hơi nhút nhát nên lúc đầu ít nói.|제가 좀 소심해서 처음엔 말이 별로 없어요.
+2|Quê tôi ở gần biển nên tôi rất thích hải sản.|고향이 바닷가라서 해산물을 아주 좋아해요.
+2|Tôi mới đến nên chưa quen ai cả.|온 지 얼마 안 돼서 아직 아는 사람이 없어요.
+2|Anh quen anh Nam như thế nào?|남 씨하고는 어떻게 아는 사이예요?
+2|Bọn tôi học cùng lớp hồi cấp ba.|저희는 고등학교 때 같은 반이었어요.
+3|Lúc đầu tôi chỉ định ở một năm, nhưng thích quá nên ở lại luôn.|처음엔 일 년만 있을 생각이었는데 너무 좋아서 아예 눌러앉았어요.
+3|Tôi hơi khó nhớ tên, nếu tôi quên thì anh nhắc tôi nhé.|제가 이름을 잘 못 외워서, 혹시 잊어버리면 다시 알려 주세요.
+3|Mọi người hay nói nhìn tôi lạnh lùng, nhưng quen rồi mới thấy tôi vui tính.|다들 저보고 차가워 보인다는데, 친해지면 재미있는 사람이래요.
+1|Tôi là [giáo viên=선생님;nhân viên văn phòng=회사원;kỹ sư=엔지니어;sinh viên=대학생;đầu bếp=요리사;y tá=간호사;tài xế=운전기사;lập trình viên=프로그래머;nội trợ=전업주부;nhân viên bán hàng=판매원;chủ quán cà phê=카페 사장;thợ làm tóc=미용사]|저는 [1]{이에요}.
+1|[Tôi=저는;Vợ tôi=제 아내는;Bạn tôi=제 친구는;Đồng nghiệp tôi=제 동료는] [đến từ Seoul=서울에서 왔어요;là người Hà Nội=하노이 사람이에요;quê ở Đà Nẵng=고향이 다낭이에요;sống ở Sài Gòn=사이공에 살아요;mới đến đây=여기 온 지 얼마 안 됐어요;biết nói tiếng Việt=베트남어를 할 줄 알아요;biết nói tiếng Hàn=한국어를 할 줄 알아요]|[1] [2].|40
+1|Năm nay [tôi=저는;em=저는;con tôi=우리 애는;em gái tôi=제 여동생은] [hai mươi=스무 살;hai mươi lăm=스물다섯 살;ba mươi=서른 살;mười tám=열여덟 살;ba mươi hai=서른두 살] tuổi.|올해 [1] [2]이에요.|10
+1|Anh thích [nghe nhạc=음악 듣는;nấu ăn=요리하는;đi du lịch=여행하는;chụp ảnh=사진 찍는;xem phim=영화 보는;đọc sách=책 읽는;chơi thể thao=운동하는;câu cá=낚시하는] không?|[1] 거 좋아하세요?
+2|Tôi [sống=산;làm việc=일한;học=공부한] ở [đây=여기서;Việt Nam=베트남에서;Hà Nội=하노이에서;Đà Nẵng=다낭에서] được [một=일;hai=이;ba=삼;năm=오] năm rồi.|[2] [1] 지 [3] 년 됐어요.|36
+2|[Trước khi sang Việt Nam=베트남에 오기 전에는;Hồi còn ở Hàn Quốc=한국에 있을 때는;Hồi trẻ=젊었을 때는;Trước khi lấy vợ=결혼하기 전에는], tôi [làm ở nhà hàng=식당에서 일했어요;dạy tiếng Anh=영어를 가르쳤어요;làm cho công ty điện tử=전자 회사에 다녔어요;chạy xe tải=트럭을 몰았어요;bán quần áo=옷 장사를 했어요;hay đi phượt=자주 배낭여행을 다녔어요]|[1] [2].|36
+2|Tính tôi hơi [nóng=급한;hướng nội=내성적인;cẩn thận quá=지나치게 꼼꼼한;hay quên=잘 잊어버리는;hay lo=걱정이 많은;lười=게으른] nên [bạn bè hay trêu=친구들이 자주 놀려요;tôi đang cố sửa=고치려고 노력 중이에요;mong mọi người thông cảm=다들 이해해 주세요]|제가 좀 [1] 편이라 [2].|28
+3|[Lý do tôi học tiếng Việt là vì=제가 베트남어를 배우는 이유는;Tôi sang đây là vì=제가 여기 온 건] [vợ tôi là người Việt=아내가 베트남 사람이라서;tôi muốn mở quán ở đây=여기서 가게를 열고 싶어서;công ty cử tôi sang=회사에서 파견을 보내서;tôi mê đồ ăn Việt Nam=베트남 음식에 푹 빠져서;bạn thân tôi sống ở đây=친한 친구가 여기 살아서;tôi muốn thử một cuộc sống mới=새로운 삶을 살아 보고 싶어서]|[1] [2]예요.

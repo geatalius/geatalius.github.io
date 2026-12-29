@@ -1,0 +1,13 @@
+# 돈과 숫자 말하기
+1|Cho tôi số tài khoản.|계좌 번호 알려 주세요.
+1|Còn thiếu mười nghìn.|만 동 모자라요.
+1|Tiền thối đây ạ.|거스름돈 여기 있습니다.
+1|Anh đưa dư rồi.|돈을 더 주셨어요.
+1|Tôi chỉ có tờ năm trăm nghìn thôi.|오십만 동짜리밖에 없어요.
+2|Tiền Việt nhiều số không quá, tôi hay nhầm.|베트남 돈은 영이 너무 많아서 자주 헷갈려요.
+2|Hai mươi nghìn với năm trăm nghìn màu giống nhau, coi chừng nhầm.|이만 동하고 오십만 동은 색이 비슷하니까 조심해요.
+3|Tính sơ sơ thôi, mỗi người góp hai trăm nghìn là dư sức.|대충 계산해도 한 사람당 이십만 동이면 충분해요.
+1|Tôi chỉ có [@price] thôi.|저 [1]밖에 없어요.
+1|Anh nợ tôi [@price] đấy.|저한테 [1] 줘야 해요.
+2|Tôi mua [cái áo này=이 셔츠;đôi giày này=이 신발;cái túi này=이 가방;cái mũ này=이 모자] có [một trăm nghìn=십만 동;hai trăm nghìn=이십만 동;ba trăm nghìn=삼십만 동;năm trăm nghìn=오십만 동] thôi.|[1] [2]밖에 안 줬어요.
+2|Mỗi người góp [một trăm nghìn=십만 동씩;hai trăm nghìn=이십만 동씩;năm mươi nghìn=오만 동씩] [mua quà cho Lan=란 선물 사요;đặt bánh kem=케이크 주문해요;thuê xe đi biển=바다 갈 차 빌려요;mua đồ nướng=바비큐거리 사요] nhé.|한 사람이 [1] 모아서 [2].

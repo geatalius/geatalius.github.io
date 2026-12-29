@@ -1,0 +1,26 @@
+# 음식 취향
+1|Anh thích ăn món gì?|무슨 음식 좋아해요?
+1|Tôi ăn gì cũng được.|저는 아무거나 잘 먹어요.
+1|Tôi không ăn được ngò.|저는 고수를 못 먹어요.
+1|Món nào cũng ngon!|다 맛있어요!
+1|Cay chảy nước mắt luôn!|매워서 눈물이 나요!
+2|Lúc đầu ăn không quen, giờ thì nghiện luôn.|처음엔 입에 안 맞았는데 이제는 중독됐어요.
+2|Tôi kén ăn lắm, mẹ tôi khổ vì tôi hoài.|저는 편식이 심해서 엄마가 늘 고생하세요.
+2|Đói thì ăn gì cũng ngon.|배고프면 뭐든 맛있죠.
+3|Mỗi vùng nấu một kiểu, ngoài Bắc thanh nhẹ còn trong Nam thì ngọt hơn.|지역마다 조리법이 달라서 북부는 담백하고 남부는 더 달아요.
+3|Món ăn ngon nhất là món gắn với kỷ niệm của mình.|제일 맛있는 음식은 추억이 담긴 음식이에요.
+1|Tôi thích ăn [@dish] lắm.|저는 [1]{을} 정말 좋아해요.
+1|Hôm nay mình ăn [@dish] nhé.|우리 오늘 [1] 먹어요.
+1|Ở đâu bán [@dish] ngon?|[1] 맛있는 집이 어디예요?
+1|Tôi chưa ăn [@dish] bao giờ.|저는 [1]{을} 한 번도 안 먹어 봤어요.
+1|Tôi thèm [@dish] quá!|[1]{이} 너무 먹고 싶어요!
+2|Quán [@dish] này lúc nào cũng đông khách.|이 [1] 집은 늘 손님이 많아요.
+2|Từ ngày sang đây, tuần nào tôi cũng ăn [@dish].|여기 온 뒤로 매주 [1]{을} 먹어요.
+2|Trời mưa mà ăn [@dish] thì còn gì bằng.|비 오는 날에는 [1]만 한 게 없죠.
+1|Anh thích ăn [@fruit] không?|[1] 좋아해요?
+1|Trái [xoài=망고;ổi=구아바;bưởi=포멜로;thanh long=용과;sầu riêng=두리안;măng cụt=망고스틴;dứa=파인애플;dưa hấu=수박;cam=오렌지] này [ngọt lắm=아주 달아요;chua quá=너무 셔요;chín rồi=익었어요;chưa chín=아직 안 익었어요;thơm quá=향이 좋아요]|이 [1]{은} [2].|51
+2|[Mùi sầu riêng=두리안 냄새는;Nước mắm=느억맘은;Mắm tôm=새우젓 소스는;Ngò=고수는;Trứng vịt lộn=부화 직전 오리알은] [lúc đầu tôi sợ lắm=처음엔 정말 무서웠어요;tôi chịu, không ăn nổi=도저히 못 먹겠어요;ăn quen rồi mê luôn=익숙해지니까 푹 빠졌어요;người thích người ghét=좋아하는 사람도 있고 싫어하는 사람도 있어요]|[1] [2].|16
+2|Mẹ dạy tôi nấu [phở=쌀국수;bún chả=분짜;lẩu=전골;bánh xèo=반쎄오;gà rán=치킨;bún bò Huế=후에식 소고기 국수;canh chua=신 국;thịt kho=고기조림;món chay=채식 요리;kim chi=김치] đấy.|엄마가 [1] 만드는 법을 가르쳐 주셨어요.
+1|Tối qua tôi ăn [@dish], ngon ơi là ngon!|어제저녁에 [1]{을} 먹었는데 정말 맛있었어요!
+1|Mua ít [@fruit] về ăn nhé.|[1] 좀 사다 먹어요.
+2|Mùa này [@fruit] vừa ngon vừa rẻ.|요즘 [1]{이} 제철이라 맛있고 싸요.

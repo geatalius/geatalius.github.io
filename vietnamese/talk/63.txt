@@ -1,0 +1,15 @@
+# 허락 구하기와 금지
+1|Được chứ, cứ tự nhiên.|그럼요, 편하게 하세요.
+1|Không được đâu.|안 돼요.
+1|Tôi vào được không?|들어가도 돼요?
+1|Ở đây cấm hút thuốc.|여기는 금연이에요.
+1|Cấm vào!|출입 금지!
+1|Chỗ này không được đậu xe.|여기는 주차하면 안 돼요.
+2|Tôi phải hỏi lại mới trả lời được.|물어봐야 대답할 수 있어요.
+2|Lần này thôi nhé, lần sau không được đâu.|이번만이에요, 다음엔 안 돼요.
+3|Nếu ai cũng xin ngoại lệ thì còn gì là quy định nữa.|다들 예외를 부탁하면 규칙이 무슨 소용이에요.
+1|Tôi [@may] được không?|[1]도 돼요?
+2|Xin lỗi, tôi có thể [@may] không ạ?|죄송하지만 [1]도 될까요?
+1|[Ở đây=여기서는;Trong bệnh viện=병원에서는;Trên xe buýt=버스에서는] không được [hút thuốc=담배를 피우;nói to=크게 말하;ăn uống=음식을 먹으;chụp ảnh=사진을 찍으]|[1] [2]면 안 돼요.
+2|Vào [chùa=절에;bệnh viện=병원에;bảo tàng=박물관에;nhà người ta=남의 집에] thì nhớ [tắt chuông điện thoại=휴대폰을 무음으로 하세요;ăn mặc lịch sự=옷을 단정하게 입으세요;nói nhỏ thôi=조용히 말하세요;đừng chạm lung tung=아무거나 만지지 마세요] nhé.|[1] 들어가면 [2].
+2|[Trẻ em=아이들은;Người lạ=외부인은;Ai uống rượu=술을 마신 사람은] không được [vào đây=여기 들어오면 안 돼요;lái xe=운전하면 안 돼요;bơi chỗ sâu=깊은 데서 수영하면 안 돼요]|[1] [2].|4

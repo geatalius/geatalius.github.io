@@ -1,0 +1,16 @@
+# 되묻고 확인하기
+1|Anh nói gì cơ ạ?|뭐라고 하셨어요?
+1|Thật không?|진짜예요?
+1|Chắc chưa?|확실해요?
+1|Đúng không?|맞죠?
+1|Anh nghe tôi nói không?|제 말 들려요?
+1|Ý tôi không phải vậy.|제 말은 그게 아니에요.
+2|Để tôi nhắc lại xem có đúng không nhé.|맞는지 제가 다시 말해 볼게요.
+2|Tức là mai mình không phải đến à?|그러니까 내일은 안 와도 된다는 거죠?
+2|Chắc tôi nghe nhầm.|제가 잘못 들었나 봐요.
+3|Khoan, nói vậy nghĩa là từ đầu anh đã biết hết rồi sao?|잠깐, 그 말은 처음부터 다 알고 있었다는 거예요?
+1|[Mai=내일;Tối nay=오늘 저녁에;Chủ nhật=일요일에] anh [đến=오시죠;đi làm=출근하시죠;ở nhà=집에 계시죠;đi với tôi=저랑 같이 가시죠;gặp chị Lan=란 씨 만나시죠;rảnh=시간 있으시죠], đúng không?|[1] [2]?
+1|[Đây=여기;Kia=저기] là [nhà anh=당신 집;quán anh hay đến=자주 가는 가게;trường cũ của em=네가 다니던 학교;khách sạn mình đặt=우리가 예약한 호텔;xe của anh=당신 차;bạn gái anh=여자 친구;chỗ gửi xe=주차하는 곳], phải không?|[1]{이} [2] 맞죠?|7
+2|Tôi nghe nói [quán này sắp đóng cửa=이 가게가 곧 문을 닫는다던데;anh sắp về nước=곧 귀국하신다던데;ngày mai cúp điện=내일 정전이라던데;chị ấy mới sinh=그분이 얼마 전에 아기를 낳았다던데;vé hết rồi=표가 다 팔렸다던데;đường này sắp cấm xe=이 길에 곧 차가 못 다닌다던데;anh biết nói tiếng Hàn=한국어를 할 줄 아신다던데;giá xăng lại tăng=기름값이 또 오른다던데;Lan sắp cưới=란이 곧 결혼한다던데], [có đúng không=맞아요;thật à=정말이에요]?|[1], [2]?
+2|Anh có chắc là [đã khóa cửa=문을 잠근;tắt bếp rồi=가스 불을 끈;đúng đường này=이 길이 맞는;xe chạy lúc bảy giờ=차가 일곱 시에 떠나는;để ví ở nhà=지갑을 집에 두고 온;hôm nay họ mở cửa=오늘 문을 여는;đủ tiền=돈이 충분한;gửi đúng địa chỉ=주소를 맞게 보낸] không?|[1] 게 확실해요?
+2|Tôi không chắc [họ có nhận thẻ không=카드를 받는지;mấy giờ quán đóng cửa=가게가 몇 시에 닫는지;anh ấy có đến không=그 사람이 오는지;món này có cay không=이 음식이 매운지;mai có mưa không=내일 비가 오는지;đường này đi được không=이 길로 갈 수 있는지;còn chỗ không=자리가 있는지;tên cô ấy viết thế nào=그분 이름을 어떻게 쓰는지;phải trả bao nhiêu=얼마를 내야 하는지;xe buýt số mấy=몇 번 버스인지].|[1] 잘 모르겠어요.

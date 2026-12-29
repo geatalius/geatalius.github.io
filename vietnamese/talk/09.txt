@@ -1,0 +1,27 @@
+# 집안일
+1|Nhà bừa bộn quá!|집이 너무 어질러졌어요!
+1|Để tôi rửa bát cho.|설거지는 제가 할게요.
+1|Hôm nay đến lượt ai rửa bát?|오늘 설거지 당번 누구예요?
+1|Đồ giặt xong rồi.|빨래 다 됐어요.
+1|Thùng rác đầy rồi.|쓰레기통이 꽉 찼어요.
+1|Hết giấy vệ sinh rồi.|휴지가 다 떨어졌어요.
+1|Cái này để ở đâu?|이거 어디에 둬요?
+1|Cứ để đó cho tôi.|거기 그냥 두세요.
+1|Coi chừng, sàn đang ướt!|조심해요, 바닥이 젖었어요!
+1|Nhớ tắt đèn nhé.|불 꺼 주세요.
+2|Mới dọn hôm qua mà nay lại bừa ra rồi.|어제 치웠는데 오늘 또 어질러졌네요.
+2|Áo trắng phải giặt riêng, không là lem màu đấy.|흰옷은 따로 빨아야 해요, 안 그러면 물들어요.
+2|Trời sắp mưa, mau rút quần áo vào!|비 오겠어요, 얼른 빨래 걷어요!
+2|Tôi nấu thì anh rửa bát nhé.|내가 요리할 테니까 당신이 설거지해요.
+2|Bụi nhiều quá, chắc lâu lắm rồi chưa lau.|먼지가 많네요, 오랫동안 안 닦았나 봐요.
+2|Cuối năm phải tổng vệ sinh nhà cửa mới được.|연말이니까 대청소를 해야겠어요.
+3|Việc nhà nhìn thì ít mà làm hoài không hết.|집안일은 별거 아닌 것 같아도 해도 해도 끝이 없어요.
+3|Hai vợ chồng chia việc ra làm thì sẽ đỡ mệt hơn nhiều.|부부가 일을 나눠서 하면 훨씬 덜 힘들어요.
+3|Đồ không dùng đến thì đem cho người khác, để chật nhà ra.|안 쓰는 물건은 남 주세요, 괜히 집만 좁아져요.
+1|[Anh=;Em=] [rửa bát=설거지 좀 해;quét nhà=바닥 좀 쓸어;lau bàn=식탁 좀 닦아;đổ rác=쓰레기 좀 버려;gấp quần áo=빨래 좀 개;phơi đồ=빨래 좀 널어;tưới cây=화분에 물 좀;dọn bàn=상 좀 치워;hút bụi=청소기 좀 돌려;ủi áo=셔츠 좀 다려;thay ga giường=침대 시트 좀 갈아;lau cửa sổ=창문 좀 닦아] giúp tôi nhé.|[2] 줄래요?|60
+1|[Ai=누가;Anh=당신이] [làm vỡ cái ly này=이 컵 깼어요;để đồ ở đây=여기에 물건 뒀어요;tắt máy giặt=세탁기 껐어요;ăn hết bánh rồi=빵 다 먹었어요;để cửa mở=문 열어 뒀어요;lấy cái kéo rồi=가위 가져갔어요] à?|[1] [2]?|32
+1|Hết [nước rửa bát=주방 세제;bột giặt=세탁 세제;xà phòng=비누;kem đánh răng=치약;gạo=쌀;nước mắm=느억맘;trứng=달걀;dầu ăn=식용유;túi rác=쓰레기봉투;dầu gội=샴푸;sữa=우유;muối=소금] rồi, [mua thêm nhé=더 사 와요;để tôi đi mua=제가 사 올게요]|[1]{이} 떨어졌어요, [2].
+2|[Cái áo này=이 셔츠는;Cái váy này=이 치마는;Áo len=스웨터는;Áo sơ mi trắng=흰 셔츠는;Cái chăn này=이 이불은] [phải giặt tay=손빨래해야 해요;không giặt máy được=세탁기에 돌리면 안 돼요;phải mang ra tiệm giặt=세탁소에 맡겨야 해요;chưa khô=아직 안 말랐어요;vẫn còn vết bẩn=아직 얼룩이 남아 있어요]|[1] [2].
+2|[Anh đã=;Em đã=] [tắt bếp=가스 불 껐;khóa cửa=문 잠갔;cho mèo ăn=고양이 밥 줬;đổ rác=쓰레기 버렸;trả tiền điện=전기 요금 냈;rút quần áo=빨래 걷었;cắm cơm=밥 안쳤;tắt máy lạnh=에어컨 껐;đóng cửa sổ=창문 닫았] chưa đấy?|[2]어요?|36
+3|[Mỗi lần dọn nhà=집을 치울 때마다;Cứ đến cuối tuần=주말만 되면;Hễ có khách đến=손님이 오기만 하면] là [cả nhà lại cãi nhau=온 가족이 또 다퉈요;tôi lại mất cả buổi=반나절이 날아가요;chồng tôi lại trốn đi đâu mất=남편은 꼭 어디로 사라져요;ai cũng kêu mệt=다들 힘들다고 난리예요;tôi lại đau lưng=저는 또 허리가 아파요]|[1] [2].
+1|Nhớ tắt [đèn=불;quạt=선풍기;máy lạnh=에어컨;tivi=텔레비전;bếp ga=가스레인지;máy tính=컴퓨터] trước khi ra khỏi nhà.|나가기 전에 [1] 꼭 끄세요.

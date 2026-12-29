@@ -1,0 +1,36 @@
+# 옷과 신발 사기
+1|Tôi mặc thử được không?|입어 봐도 돼요?
+1|Phòng thử đồ ở đâu?|탈의실이 어디예요?
+1|Có cỡ lớn hơn không?|더 큰 사이즈 있어요?
+1|Có cỡ nhỏ hơn không?|더 작은 사이즈 있어요?
+1|Còn màu khác không?|다른 색 있어요?
+1|Vừa lắm!|딱 맞아요!
+1|Chật quá.|너무 껴요.
+1|Rộng quá.|너무 커요.
+1|Hợp với anh lắm!|정말 잘 어울려요!
+1|Trông tôi thế nào?|저 어때 보여요?
+1|Anh mặc cỡ mấy?|사이즈가 어떻게 되세요?
+1|Tôi đi giày cỡ bốn mươi hai.|신발은 사십이 사이즈 신어요.
+1|Cái này đang giảm giá.|이거 세일 중이에요.
+1|Tôi muốn đổi cái này.|이거 교환하고 싶어요.
+1|Để tôi xem thêm đã.|좀 더 둘러볼게요.
+2|Mua về rồi không vừa thì đổi được không?|사 갔다가 안 맞으면 바꿀 수 있어요?
+2|Giặt máy có bị co lại không?|세탁기에 돌리면 줄어들어요?
+2|Kiểu này năm nay đang mốt.|이 스타일이 올해 유행이에요.
+2|Quần dài quá, cắt ngắn giúp tôi được không?|바지가 너무 긴데 줄여 주실 수 있어요?
+2|Đi thử vài bước xem có đau chân không.|몇 걸음 걸어 보고 발이 아픈지 보세요.
+2|Mặc áo này trông gầy hẳn đi.|이 옷 입으니까 훨씬 날씬해 보여요.
+3|Tủ quần áo đầy ắp mà sáng nào cũng than không có gì để mặc.|옷장은 꽉 찼는데 아침마다 입을 게 없다고 투덜대요.
+3|Nhìn trên mạng thì đẹp, mua về mới thấy vải mỏng dính.|인터넷에서 볼 때는 예뻤는데 받아 보니 천이 너무 얇아요.
+3|Thà mua một cái tốt mặc lâu còn hơn mua nhiều đồ rẻ.|싼 거 여러 개보다 좋은 거 하나 사서 오래 입는 게 나아요.
+1|[@wear] bao nhiêu tiền?|[1] 얼마예요?
+1|Có [cái áo=셔츠;cái váy=치마;cái quần=바지;đôi giày=신발;cái túi=가방;cái mũ=모자;cái áo khoác=재킷] này màu [@color] không?|이 [1] [2]으로 있어요?|52
+1|[@wear] [đẹp quá=정말 예뻐요;hợp với chị lắm=정말 잘 어울려요;đắt quá=너무 비싸요;hơi rộng=좀 커요;hơi chật=좀 껴요]|[1] [2].|60
+2|Tôi đang tìm [áo sơ mi=셔츠;váy=치마;giày thể thao=운동화;áo khoác=재킷;quần jean=청바지;đồ bơi=수영복;áo dài=아오자이;túi xách=핸드백] [giá vừa phải=적당한 가격의;kiểu đơn giản=심플한;để đi làm=회사 갈 때 쓸;để đi tiệc=파티에 갈 때 쓸]|[2] [1]{을} 찾고 있어요.|36
+2|[Màu này=이 색은;Kiểu này=이 스타일은] [hợp với da anh=피부색에 잘 맞아요;làm trông trẻ hơn=더 젊어 보여요;hơi già so với tôi=저한테는 좀 나이 들어 보여요;không hợp với tôi=저한테 안 어울려요;dễ phối đồ=맞춰 입기 쉬워요;đang bán chạy nhất=제일 잘 팔려요]|[1] [2].
+2|[Tôi mua tuần trước=지난주에 샀는데;Tôi mới mặc một lần=한 번밖에 안 입었는데;Tôi về nhà mới thấy=집에 가서 봤는데] mà [bị rách rồi=찢어졌어요;bị phai màu=색이 빠졌어요;bị đứt nút=단추가 떨어졌어요;khóa kéo bị hỏng=지퍼가 고장 났어요;có vết bẩn=얼룩이 있어요]|[1] [2].|12
+3|[Nếu còn giữ hóa đơn=영수증이 있으면;Nếu chưa cắt mác=택을 안 뗐으면;Trong vòng bảy ngày=칠 일 안에는] thì [được đổi cỡ khác=다른 사이즈로 바꿀 수 있어요;được trả lại tiền=환불받을 수 있어요;đổi sang mẫu khác cũng được=다른 디자인으로 바꿔도 돼요]|[1] [2].
+1|Tôi lấy [@wear] nhé.|[1]{로} 할게요.
+1|[@wear] có giảm giá không?|[1] 할인돼요?
+1|Tôi thích màu [@color] nhất.|저는 [1]{을} 제일 좋아해요.
+2|Anh mặc màu [@color] hợp lắm.|[1]{이} 정말 잘 어울리시네요.

@@ -1,0 +1,35 @@
+# 시장에서 흥정하기
+1|Cái này bao nhiêu tiền?|이거 얼마예요?
+1|Đắt quá!|너무 비싸요!
+1|Bớt chút đi cô.|좀 깎아 주세요.
+1|Có bớt không ạ?|깎아 줄 수 있어요?
+1|Giảm giá cho tôi nhé.|할인해 주세요.
+1|Giá đó là rẻ lắm rồi.|그 가격이면 아주 싼 거예요.
+1|Thôi, tôi không mua nữa.|됐어요, 안 살래요.
+1|Tôi chỉ xem thôi.|그냥 구경하는 거예요.
+1|Tôi lấy cái này.|이걸로 할게요.
+1|Tươi lắm, mua đi em!|아주 싱싱해요, 사 가요!
+1|Cân cho tôi một ký.|일 킬로 달아 주세요.
+1|Cho tôi nếm thử được không?|맛 좀 봐도 돼요?
+1|Lựa giúp tôi trái chín nhé.|잘 익은 걸로 골라 주세요.
+1|Bỏ vào túi giúp tôi.|봉지에 담아 주세요.
+1|Mở hàng lấy may nhé!|첫 손님이니까 잘해 주세요!
+2|Mua hai cái thì tính bao nhiêu?|두 개 사면 얼마예요?
+2|Chỗ kia bán rẻ hơn mà.|저기는 더 싸게 팔던데요.
+2|Bớt cho tôi thì tôi giới thiệu bạn đến mua.|깎아 주면 친구들한테 소개할게요.
+2|Cô nói giá đúng đi, tôi mua liền.|제값을 말씀하세요, 바로 살게요.
+2|Tôi là khách quen mà, bớt cho tôi chút đi.|저 단골이잖아요, 조금만 깎아 주세요.
+2|Trái cây mùa này vừa ngon vừa rẻ.|제철 과일은 맛있고 싸요.
+2|Đi chợ sớm mới có cá tươi.|시장은 일찍 가야 싱싱한 생선이 있어요.
+3|Đi chợ mà không trả giá thì dễ bị mua hớ lắm.|시장에서 흥정을 안 하면 바가지 쓰기 쉬워요.
+3|Nghe giọng nước ngoài là họ nói giá cao liền.|외국인 억양이 들리면 바로 값을 비싸게 불러요.
+3|Tôi trả nửa giá, cô ấy lắc đầu, vừa quay đi thì gọi lại bán.|반값을 불렀더니 고개를 젓다가, 돌아서니까 다시 불러서 팔더라고요.
+1|[Xoài=망고;Dưa hấu=수박;Cam=오렌지;Thanh long=용과;Sầu riêng=두리안;Măng cụt=망고스틴;Ổi=구아바;Nho=포도;Chôm chôm=람부탄;Bưởi=포멜로] bao nhiêu một ký?|[1]{은} 일 킬로에 얼마예요?
+1|Cho tôi [một ký=일 킬로;hai ký=이 킬로;nửa ký=반 킬로] [@fruit].|[2] [1] 주세요.|52
+1|Bán cho tôi [một bó rau muống=공심채 한 단;mười quả trứng=달걀 열 개;nửa ký thịt heo=돼지고기 반 킬로;hai con cá=생선 두 마리;một nải chuối=바나나 한 송이;ba củ hành tây=양파 세 개;một ít ớt=고추 조금;một miếng đậu hũ=두부 한 모;nửa ký tôm=새우 반 킬로;hai bó hoa=꽃 두 다발;một bó hành lá=파 한 단;một con gà=닭 한 마리]|[1] 주세요.
+1|[@price] được không?|[1]에 안 돼요?
+1|[Cá=생선;Tôm=새우;Rau=채소;Thịt=고기;Trái cây=과일] hôm nay [có tươi không=오늘 싱싱해요;đắt hơn hôm qua à=어제보다 비싸요;bao nhiêu tiền=오늘 얼마예요]?|[1] [2]?
+2|[Trái này=이 과일은;Loại này=이 종류는] [ngọt lắm=아주 달아요;phải để vài hôm mới chín=며칠 둬야 익어요;ăn được luôn=바로 먹어도 돼요;không có hột=씨가 없어요;chỉ có vào mùa hè=여름에만 나와요;đang vào mùa nên rẻ=제철이라 싸요]|[1] [2].
+2|Nếu [mua nhiều=많이 사면;mua hai ký=이 킬로 사면;trả tiền mặt=현금으로 내면;lấy hết chỗ này=이거 다 사면] thì [có bớt không=깎아 주세요;tính bao nhiêu=얼마에 주세요;tặng thêm gì không=덤으로 뭐 주세요]?|[1] [2]?
+2|[Hôm qua=어제;Tuần trước=지난주에] tôi mua có [@price] thôi mà.|[1] [2]에 샀는데요.|28
+3|[Muốn mua được giá tốt=좋은 값에 사려면;Muốn không bị nói thách=바가지를 안 쓰려면] thì [phải hỏi giá vài chỗ trước=먼저 몇 군데 값을 물어봐야 해요;đi cùng người địa phương là tốt nhất=현지인하고 같이 가는 게 제일 좋아요;cứ cười rồi trả giá=웃으면서 흥정하세요;đừng tỏ ra thích quá=너무 마음에 드는 티를 내지 마세요;nên đi vào cuối buổi=문 닫을 무렵에 가는 게 좋아요]|[1] [2].

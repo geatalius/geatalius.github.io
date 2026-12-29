@@ -1,0 +1,24 @@
+# 의견과 조언
+1|Anh nghĩ sao?|어떻게 생각해요?
+1|Tôi nên làm gì đây?|저 어떻게 해야 할까요?
+1|Theo tôi thì cái này tốt hơn.|제 생각엔 이게 더 나아요.
+1|Cứ thử đi!|한번 해 봐요!
+1|Đừng vội quyết định.|서둘러 결정하지 마요.
+1|Suy nghĩ kỹ đi nhé.|잘 생각해 봐요.
+1|Ý hay đấy!|좋은 생각이네요!
+1|Tôi không nghĩ vậy.|저는 그렇게 생각 안 해요.
+1|Anh nói đúng.|맞는 말이에요.
+1|Tôi tin anh.|저는 당신을 믿어요.
+2|Nếu là tôi thì tôi sẽ nói thẳng.|저라면 솔직하게 말할 거예요.
+2|Chuyện này nên hỏi người có kinh nghiệm.|이런 건 경험 있는 사람한테 물어보는 게 좋아요.
+2|Hai cái đều được, nhưng tôi nghiêng về cái này.|둘 다 괜찮은데 저는 이쪽이 더 끌려요.
+2|Đừng nghe người ta nói rồi vội tin.|남의 말만 듣고 바로 믿지 마세요.
+2|Lỡ rồi thì thôi, rút kinh nghiệm lần sau.|이미 벌어진 일이니 다음엔 조심하면 돼요.
+3|Không ai quyết định thay anh được, nhưng chọn gì tôi cũng ủng hộ.|아무도 대신 결정해 줄 순 없지만, 뭘 고르든 저는 응원할게요.
+3|Đặt mình vào vị trí người khác thì sẽ dễ thông cảm hơn.|상대방 입장이 되어 보면 이해하기가 더 쉬워요.
+3|Nói gì thì nói, sức khỏe vẫn phải đặt lên hàng đầu.|뭐니 뭐니 해도 건강이 제일 먼저예요.
+1|Anh nên [nghỉ một chút=좀 쉬는;hỏi lại cho chắc=다시 확실히 물어보는;đi khám=병원에 가 보는;ngủ sớm=일찍 자는;xin lỗi cô ấy=그 여자한테 사과하는;mang áo ấm=따뜻한 옷을 가져가는;đặt trước=미리 예약하는;đi sớm hơn=더 일찍 가는;ăn sáng=아침을 먹는;gọi cho bố mẹ=부모님께 전화하는;tiết kiệm tiền=돈을 아끼는;mua cái rẻ hơn=더 싼 걸 사는;nói thật=사실대로 말하는;tập thể dục=운동하는].|[1] 게 좋겠어요.
+1|Anh thấy [cái này=이거;nhà hàng đó=그 식당;phim này=이 영화;màu này=이 색;ý này=이 의견;chỗ này=여기;quán cà phê mới=새 카페;anh ấy=그 사람] [thế nào=어때요;có được không=괜찮아요]?|[1] [2]?
+2|[Theo tôi=제 생각엔;Tôi thấy=제가 보기엔] [mình nên chờ thêm=좀 더 기다리는 게 좋겠어요;cách này nhanh hơn=이 방법이 더 빨라요;giá đó hợp lý=그 가격이면 적당해요;anh ấy nói thật=그 사람 말은 진짜 같아요;chuyện này không đơn giản=이 일은 간단하지 않아요;hai người nên nói chuyện=두 사람이 얘기를 해 봐야 해요;mình lo hơi xa rồi=우리가 너무 걱정하는 것 같아요;nên hỏi lại cho rõ=확실히 다시 물어봐야 할 것 같아요]|[1] [2].
+2|Đừng [bỏ cuộc=포기하;tự trách mình=자책하;so sánh mình với người khác=남과 자신을 비교하;cãi nhau vì chuyện nhỏ=사소한 일로 싸우;tin quảng cáo quá=광고를 너무 믿;ôm hết việc vào mình=일을 혼자 다 떠안;để ý người ta nói gì=남이 뭐라 하든 신경 쓰;thức khuya quá=너무 늦게 자;vay tiền mua xe=차 사려고 돈 빌리;quyết định lúc đang giận=화났을 때 결정하] nhé.|[1]지 마세요.
+3|[Chuyện gì cũng vậy=무슨 일이든;Làm gì cũng thế=뭘 하든] [phải kiên trì mới thành=끈기가 있어야 이루어져요;có mặt tốt và mặt xấu=좋은 점과 나쁜 점이 있어요;nên biết điểm dừng=그칠 줄 알아야 해요;bắt đầu là khó nhất=시작이 제일 어려워요;đừng để nước đến chân mới nhảy=발등에 불 떨어질 때까지 미루지 마세요]|[1] [2].

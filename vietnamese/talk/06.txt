@@ -1,0 +1,29 @@
+# 시간과 날짜
+1|Bây giờ là mấy giờ?|지금 몇 시예요?
+1|Hôm nay là thứ mấy?|오늘 무슨 요일이에요?
+1|Hôm nay là ngày mấy?|오늘 며칠이에요?
+1|Mấy giờ thì bắt đầu?|몇 시에 시작해요?
+1|Sắp đến giờ rồi.|시간 다 됐어요.
+1|Muộn rồi, mình về thôi.|늦었으니까 이제 가요.
+1|Còn sớm mà!|아직 이르잖아요!
+1|Nhanh lên, không kịp mất!|서둘러요, 늦겠어요!
+1|Cứ từ từ thôi.|천천히 하세요.
+1|Mất bao lâu?|얼마나 걸려요?
+1|Khoảng mười phút thôi.|십 분 정도면 돼요.
+1|Sinh nhật anh là ngày nào?|생일이 언제예요?
+1|Thời gian trôi nhanh quá!|시간 정말 빨리 가네요!
+1|Đồng hồ của tôi chạy chậm.|제 시계가 느려요.
+2|Tôi quên mất hôm nay là ngày nghỉ.|오늘 쉬는 날인 걸 깜빡했어요.
+2|Đến trước mười phút cho chắc nhé.|여유 있게 십 분 일찍 와요.
+2|Tôi không ngờ đã trễ thế này rồi.|벌써 이렇게 늦은 줄 몰랐어요.
+2|Tuần này trôi qua nhanh thật.|이번 주는 정말 빨리 지나갔네요.
+2|Mình còn kịp không?|우리 아직 안 늦었죠?
+3|Thứ Hai nào tôi cũng thấy oải, chỉ mong đến cuối tuần.|월요일만 되면 축 처져서 주말만 기다려져요.
+3|Bận rộn quá nên tôi chẳng nhớ hôm nay là thứ mấy nữa.|너무 바빠서 오늘이 무슨 요일인지도 모르겠어요.
+1|Bây giờ là [sáu=여섯;bảy=일곱;tám=여덟;chín=아홉;mười=열;mười một=열한;hai=두;ba=세;bốn=네;năm=다섯] giờ [kém mười=십 분 전;đúng=정각;mười phút=십 분;rưỡi=반;mười lăm phút=십오 분;hai mươi phút=이십 분]|지금 [1] 시 [2]이에요.|48
+1|Hôm nay là thứ [Hai=월;Ba=화;Tư=수;Năm=목;Sáu=금;Bảy=토]|오늘은 [1]요일이에요.
+1|[Cửa hàng=가게는;Ngân hàng=은행은;Siêu thị=마트는;Quán này=이 식당은;Chợ=시장은;Bưu điện=우체국은] [mở=열어요;đóng=닫아요] cửa lúc mấy giờ?|[1] 몇 시에 [2]?|12
+1|[Lớp học=수업은;Bộ phim=영화는;Trận đấu=경기는;Cuộc họp=회의는;Bữa tiệc=파티는;Buổi diễn=공연은] bắt đầu lúc [bảy giờ tối=저녁 일곱 시에;hai giờ chiều=오후 두 시에;chín giờ sáng=아침 아홉 시에;tám giờ rưỡi=여덟 시 반에]|[1] [2] 시작해요.|32
+1|Sinh nhật tôi là [mùng năm=오 일;ngày mười hai=십이 일;ngày hai mươi=이십 일;mùng một=일 일] tháng [Ba=삼;Năm=오;Tám=팔;Mười=시;Mười hai=십이]|제 생일은 [2]월 [1]이에요.|9
+2|[Từ đây đến sân bay=여기서 공항까지;Từ nhà đến công ty=집에서 회사까지;Từ đây ra bến xe=여기서 터미널까지;Từ khách sạn đến chợ=호텔에서 시장까지] mất [khoảng ba mươi phút=삼십 분쯤;gần một tiếng=거의 한 시간;chừng mười lăm phút=십오 분쯤;hơn hai mươi phút=이십 분 넘게] [đi xe máy=오토바이로;đi taxi=택시로;đi xe buýt=버스로]|[1] [3] [2] 걸려요.|44
+2|[Tôi phải=저는;Bọn tôi phải=저희는] [về nhà=집에 가야;xong việc này=이 일을 끝내야;ra sân bay=공항에 가야;nộp hồ sơ=서류를 내야;đón con=아이를 데리러 가야] trước [năm giờ=다섯 시 전에;mười giờ=열 시 전에;buổi trưa=점심 전에;khi trời tối=어두워지기 전에]|[1] [3] [2] 해요.|44

@@ -1,0 +1,31 @@
+# 감사와 사과
+1|Cảm ơn anh nhiều!|정말 고마워요!
+1|Cảm ơn chị đã giúp tôi.|도와주셔서 감사합니다.
+1|Không có gì đâu.|별말씀을요.
+1|Đừng khách sáo.|천만에요, 부담 갖지 마세요.
+1|Xin lỗi, tôi đến muộn.|늦어서 죄송해요.
+1|Xin lỗi anh, tôi không cố ý.|미안해요, 일부러 그런 게 아니에요.
+1|Không sao đâu.|괜찮아요.
+1|Lỗi của tôi.|제 잘못이에요.
+1|Bỏ qua cho tôi nhé.|한 번만 봐주세요.
+1|Đừng bận tâm.|신경 쓰지 마세요.
+1|Anh tốt bụng quá!|정말 친절하시네요!
+1|Làm phiền anh quá.|번거롭게 해 드렸네요.
+1|Xin lỗi, cho tôi đi nhờ một chút.|실례합니다, 잠깐 지나갈게요.
+1|Phiền chị giúp tôi một tay.|좀 도와주시겠어요?
+2|May mà có anh, không thì tôi chẳng biết làm sao.|당신 덕분에 살았어요, 아니었으면 어쩔 뻔했어요.
+2|Để tôi mời anh một bữa coi như cảm ơn nhé.|감사의 뜻으로 제가 밥 한번 살게요.
+2|Tôi lỡ lời, đừng giận nhé.|제가 말실수했어요, 화내지 마세요.
+2|Lần sau tôi sẽ cẩn thận hơn.|다음부터는 더 조심할게요.
+2|Xin lỗi vì trả lời tin nhắn muộn.|답장이 늦어서 미안해요.
+2|Quà đẹp quá, anh chu đáo thật!|선물 너무 예뻐요, 정말 세심하시네요!
+2|Anh giúp tôi nhiều quá, tôi ngại lắm.|이렇게 많이 도와주셔서 제가 다 죄송하네요.
+3|Tôi biết nói xin lỗi cũng muộn rồi, nhưng tôi thật lòng hối hận.|이제 와서 사과해도 늦은 건 알지만 진심으로 후회하고 있어요.
+3|Hôm qua tôi nóng quá nên nói hơi nặng lời, anh bỏ qua cho nhé.|어제는 제가 화가 나서 말이 좀 심했어요, 이해해 주세요.
+3|Ơn này tôi không bao giờ quên đâu.|이 은혜는 평생 잊지 않을게요.
+3|Thôi chuyện cũ bỏ qua đi, mình làm hòa nhé.|지난 일은 다 잊고 우리 화해해요.
+1|Cảm ơn [anh=;chị=;em=] đã [chờ=기다려 줘서;mời tôi=초대해 줘서;gọi điện=전화해 줘서;chỉ đường=길을 알려 줘서;đưa tôi về=집까지 데려다줘서;lo cho tôi=걱정해 줘서;nhắc tôi=알려 줘서;cho tôi mượn ô=우산을 빌려줘서;chụp ảnh giúp=사진을 찍어 줘서;đến chơi=놀러 와 줘서]|[2] 고마워요.|48
+1|Xin lỗi, tôi [quên mất=깜빡했어요;nhầm người=사람을 잘못 봤어요;không để ý=못 봤어요;bận quá=너무 바빴어요;nghe không rõ=잘 못 들었어요;đến nhầm phòng=방을 잘못 찾아왔어요;gọi nhầm số=전화를 잘못 걸었어요;làm đổ nước rồi=물을 쏟았어요;hết pin điện thoại=휴대폰 배터리가 나갔어요]|미안해요, [1].
+2|Xin lỗi vì [đã làm anh đợi=기다리게 해서;đã làm anh giận=화나게 해서;đã nói dối=거짓말해서;quên sinh nhật anh=생일을 잊어버려서;làm hỏng đồ của anh=물건을 망가뜨려서;làm ồn=시끄럽게 해서;không đến được=못 가서;hủy hẹn đột ngột=갑자기 약속을 취소해서], [tôi sẽ đền bù=꼭 만회할게요;mong anh thông cảm=이해해 주세요;lần sau sẽ không thế nữa=다음엔 안 그럴게요]|[1] 미안해요, [2].|44
+2|Nhờ [anh=당신;chị=언니;mọi người=여러분;bạn bè=친구들] mà [mọi việc suôn sẻ=모든 일이 잘 풀렸어요;tôi tìm được việc=일자리를 구했어요;tôi đỡ lo hẳn=걱정이 확 줄었어요;tôi bớt cô đơn=덜 외로웠어요;tôi học được nhiều điều=많은 걸 배웠어요;chuyến đi rất vui=여행이 아주 즐거웠어요]|[1] 덕분에 [2].|36
+3|[Tôi thật sự cảm kích vì=정말 감사하게 생각해요;Tôi không biết cảm ơn sao cho hết vì=어떻게 다 감사해야 할지 모르겠어요] anh đã [ở bên tôi lúc khó khăn=제가 힘들 때 곁에 있어 주셔서;lắng nghe tôi=제 얘기를 들어 주셔서;tin tưởng tôi=저를 믿어 주셔서;cho tôi thêm một cơ hội=기회를 한 번 더 주셔서;giúp tôi lúc mới sang đây=처음 여기 왔을 때 도와주셔서]|[2] [1].

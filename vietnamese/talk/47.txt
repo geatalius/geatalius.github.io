@@ -1,0 +1,25 @@
+# 휴대폰과 인터넷
+1|Mạng chậm quá!|인터넷이 너무 느려요!
+1|Ở đây không có sóng.|여기 신호가 안 잡혀요.
+1|Cho tôi mượn cục sạc.|충전기 좀 빌려주세요.
+1|Điện thoại rơi vỡ màn hình rồi.|휴대폰을 떨어뜨려서 액정이 깨졌어요.
+1|Tôi muốn mua sim.|유심 사고 싶어요.
+1|Sim này dùng được mấy ngày?|이 유심은 며칠 쓸 수 있어요?
+1|Nạp tiền điện thoại giúp tôi.|휴대폰 요금 충전해 주세요.
+1|Mật khẩu sai rồi.|비밀번호가 틀렸어요.
+1|Gửi ảnh cho tôi nhé.|사진 보내 줘요.
+1|Tôi xóa nhầm mất rồi.|실수로 지워 버렸어요.
+1|Ứng dụng này dùng thế nào?|이 앱 어떻게 써요?
+2|Cả ngày dán mắt vào điện thoại thế không mỏi à?|하루 종일 휴대폰만 들여다보면 눈 안 아파요?
+2|Đầy bộ nhớ rồi, phải xóa bớt ảnh.|저장 공간이 꽉 차서 사진을 좀 지워야 해요.
+2|Đừng bấm vào đường link lạ.|모르는 링크는 누르지 마세요.
+2|Tôi đăng ảnh hôm qua, bao nhiêu người bấm thích luôn.|어제 사진 올렸는데 좋아요가 엄청 많이 달렸어요.
+2|Pin tụt nhanh quá, chưa đến trưa đã hết.|배터리가 너무 빨리 닳아서 점심 전에 다 떨어져요.
+2|Mẹ tôi mới biết dùng Zalo, ngày nào cũng gửi ảnh hoa.|엄마가 잘로를 배우시더니 매일 꽃 사진을 보내세요.
+3|Ngồi ăn với nhau mà ai cũng cắm mặt vào điện thoại thì buồn lắm.|같이 밥 먹으면서 다들 휴대폰만 보고 있으면 참 서글퍼요.
+3|Quên điện thoại ở nhà một hôm mới thấy đầu óc nhẹ nhõm.|하루 휴대폰을 집에 두고 나왔더니 오히려 머리가 가볍더라고요.
+1|[Điện thoại=휴대폰이;Máy tính=컴퓨터가;Máy tính bảng=태블릿이] của tôi [bị hỏng rồi=고장 났어요;không lên nguồn=안 켜져요;chậm quá=너무 느려요;tự tắt=저절로 꺼져요;không vào mạng được=인터넷이 안 돼요;nóng quá=너무 뜨거워요;hết pin rồi=배터리가 다 됐어요;bị đơ rồi=멈췄어요]|제 [1] [2].
+1|Tôi muốn mua [sim có mạng=데이터 유심;ốp lưng=휴대폰 케이스;tai nghe=이어폰;sạc dự phòng=보조 배터리;cục sạc=충전기;thẻ nhớ=메모리 카드;miếng dán màn hình=액정 필름;loa nhỏ=작은 스피커;điện thoại cũ=중고 휴대폰]|[1]{을} 사고 싶어요.
+2|Chỉ tôi cách [cài ứng dụng này=이 앱 설치하는;đổi sang tiếng Việt=베트남어로 바꾸는;gửi vị trí=위치 보내는;kết nối wifi=와이파이 연결하는;sao lưu ảnh=사진 백업하는;gọi hình=영상 통화 하는;tắt quảng cáo=광고 끄는;lưu video=동영상 저장하는;đổi mật khẩu=비밀번호 바꾸는;đặt xe trên ứng dụng=앱으로 차 부르는;gõ tiếng Việt có dấu=성조 붙여 베트남어 치는] với.|[1] 방법 좀 알려 주세요.
+2|[Mấy đứa nhỏ=애들은;Bạn trẻ bây giờ=요즘 젊은 사람들은;Chồng tôi=남편은] [xem điện thoại suốt=휴대폰만 봐요;thức khuya chơi game=늦게까지 게임을 해요;mua gì cũng qua mạng=뭐든 인터넷으로 사요;cái gì cũng hỏi trên mạng=뭐든 인터넷에 물어봐요;nhắn tin nhanh như gió=문자를 번개같이 쳐요;ít đọc sách lắm=책을 거의 안 읽어요]|[1] [2].
+3|[Tin trên mạng=인터넷 소식은;Mấy chuyện lan truyền trên mạng=인터넷에 도는 얘기는] [phải kiểm tra lại mới tin được=확인해 보고 믿어야 해요;nhiều khi chỉ đúng một nửa=반만 맞을 때가 많아요;đừng vội chia sẻ=성급하게 퍼뜨리지 마세요;xem cho vui thôi=그냥 재미로만 보세요]|[1] [2].

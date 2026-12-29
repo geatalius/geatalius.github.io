@@ -1,0 +1,23 @@
+# 불만과 항의
+1|Tôi không đồng ý.|저는 동의 못 해요.
+1|Thế này là sao?|이게 어떻게 된 거예요?
+1|Tôi đợi lâu lắm rồi!|한참 기다렸어요!
+1|Cho tôi gặp quản lý.|매니저 불러 주세요.
+1|Trả lại tiền cho tôi.|환불해 주세요.
+1|Đừng chen hàng!|새치기하지 마세요!
+1|Im lặng chút đi!|좀 조용히 해요!
+1|Đủ rồi đấy!|그만 좀 해요!
+1|Không công bằng!|불공평해요!
+1|Phiền phức quá!|너무 귀찮아요!
+2|Tôi nói bao nhiêu lần rồi mà anh không nghe.|몇 번을 말했는데 안 듣네요.
+2|Đã hứa rồi mà không làm thì tôi biết tin ai?|약속해 놓고 안 지키면 누굴 믿어요?
+2|Lần nào cũng xin lỗi rồi đâu lại vào đấy.|매번 미안하다고 하고는 또 똑같잖아요.
+2|Giá ghi một đằng, tính tiền một nẻo.|적힌 가격이랑 계산한 가격이 달라요.
+2|Người gì đâu mà bất lịch sự!|뭐 저렇게 예의 없는 사람이 다 있어!
+3|Tôi không muốn làm lớn chuyện, nhưng ít nhất cũng phải có một lời giải thích.|일을 크게 만들고 싶진 않지만 적어도 해명은 해 주셔야죠.
+3|Cứ đổ lỗi cho nhau thì đến bao giờ mới giải quyết xong?|서로 탓만 하면 언제 해결이 되겠어요?
+1|[Ở đây=여기는;Phòng này=이 방은;Quán này=이 가게는] [ồn quá=너무 시끄러워요;bẩn quá=너무 더러워요;nóng quá=너무 더워요;đông quá=사람이 너무 많아요;đắt quá=너무 비싸요;nhiều muỗi quá=모기가 너무 많아요;tối quá=너무 어두워요;có mùi hôi=안 좋은 냄새가 나요]|[1] [2].
+2|Tôi [bực mình=짜증 나요;không hài lòng=불만이에요] vì [nhân viên thái độ quá=직원 태도가 너무 안 좋아서;phải chờ quá lâu=너무 오래 기다려서;hàng xóm ồn cả đêm=이웃이 밤새 시끄러워서;bị tính tiền sai=계산이 틀려서;không ai báo trước=아무도 미리 말해 주지 않아서;hàng giao sai=물건이 잘못 와서]|[2] [1].
+2|Anh đừng [nói to thế=그렇게 크게 말하;hút thuốc ở đây=여기서 담배 피우;chen hàng=새치기하;đổ lỗi cho tôi=제 탓을 하;nói xấu người khác=남 흉보;đến muộn nữa=또 늦;làm phiền tôi=저를 귀찮게 하;xả rác ra đường=길에 쓰레기 버리;xem điện thoại lúc ăn=밥 먹을 때 휴대폰 보;bấm còi mãi thế=그렇게 자꾸 경적 울리;ngắt lời tôi=제 말을 끊;hứa suông=말로만 약속하].|[1]지 마세요.
+2|Sao anh [không nói trước=미리 말 안 했어요;đến muộn thế=이렇게 늦었어요;quên hoài vậy=자꾸 잊어버려요;không nghe tôi nói=제 말을 안 들어요;nói dối tôi=저한테 거짓말했어요;không trả lời=대답을 안 해요;làm ồn vậy=이렇게 시끄럽게 해요;lấy đồ của tôi=제 물건을 가져갔어요;giấu tôi=저한테 숨겼어요;tính đắt thế=이렇게 비싸게 받아요]?|왜 [1]?
+3|[Nếu không giải quyết được=해결이 안 되면;Nếu còn như vậy nữa=또 이러시면;Nếu hôm nay không có câu trả lời=오늘 답을 안 주시면] thì [tôi sẽ không quay lại đây nữa=다시는 여기 안 올 거예요;tôi muốn nói chuyện với quản lý=매니저와 얘기하겠습니다;tôi sẽ viết đánh giá trên mạng=인터넷에 후기를 남기겠어요;tôi đành phải hủy đơn=주문을 취소할 수밖에 없어요]|[1] [2].

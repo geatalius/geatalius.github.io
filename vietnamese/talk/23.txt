@@ -1,0 +1,29 @@
+# 관광과 여행
+1|Chụp ảnh giúp tôi với!|사진 좀 찍어 주세요!
+1|Một, hai, ba, cười lên nào!|하나, 둘, 셋, 웃어요!
+1|Chụp lại một tấm nữa nhé.|한 장만 더 찍어 주세요.
+1|Vé vào cổng bao nhiêu?|입장료가 얼마예요?
+1|Ở đây được chụp ảnh không?|여기서 사진 찍어도 돼요?
+1|Cảnh đẹp quá!|경치가 정말 좋네요!
+1|Đi mỏi chân quá, nghỉ chút đi.|다리 아파요, 좀 쉬어요.
+1|Mấy giờ đóng cửa?|몇 시에 문 닫아요?
+1|Có hướng dẫn viên tiếng Hàn không?|한국어 가이드 있어요?
+1|Lần đầu anh đến Việt Nam à?|베트남은 처음이세요?
+1|Tôi đến đây lần thứ hai rồi.|여기 두 번째 왔어요.
+1|Biển ở đây sạch thật!|여기 바다 정말 깨끗하네요!
+2|Có chỗ nào nhất định phải ghé không?|꼭 가 봐야 할 곳이 어디예요?
+2|Đi sớm cho đỡ đông người.|사람 적을 때 일찍 가요.
+2|Mùa này đi Đà Lạt là đẹp nhất.|지금 철에는 달랏이 제일 예뻐요.
+2|Đi du lịch tự túc vui hơn đi tour.|패키지보다 자유 여행이 더 재미있어요.
+2|Quên mang kem chống nắng nên cháy nắng hết rồi.|선크림을 깜빡해서 다 탔어요.
+2|Mua chút quà lưu niệm cho mọi người ở nhà đi.|집에 있는 사람들 줄 기념품 좀 사요.
+3|Đi rồi mới thấy ảnh trên mạng không lột tả được hết vẻ đẹp ở đây.|직접 와 보니까 인터넷 사진은 이곳의 아름다움을 다 담지 못하네요.
+3|Kế hoạch chặt quá thì mệt, cứ để vài buổi trống mà đi lang thang.|일정이 너무 빡빡하면 지치니까 반나절쯤 비워 두고 발길 닿는 대로 다녀요.
+3|Cứ tưởng ba ngày là đủ, ai ngờ một tuần vẫn chưa đi hết.|사흘이면 될 줄 알았는데 일주일이 지나도 다 못 봤어요.
+1|Tôi muốn đi [Vịnh Hạ Long=하롱베이;Hội An=호이안;Sa Pa=사파;Phú Quốc=푸꾸옥;Đà Lạt=달랏;Huế=후에;chợ nổi=수상 시장;bảo tàng=박물관;chùa Một Cột=한기둥 사원;Mũi Né=무이네] [một lần=한번;với gia đình=가족하고;vào mùa hè=여름에]|[2] [1]에 가고 싶어요.
+1|Anh đã đi [Vịnh Hạ Long=하롱베이;Hội An=호이안;Sa Pa=사파;Phú Quốc=푸꾸옥;Đà Lạt=달랏;Huế=후에;Đà Nẵng=다낭;Ninh Bình=닌빈;Cần Thơ=껀터] chưa?|[1]에 가 봤어요?
+1|Ở [đây=여기;Hội An=호이안;Đà Nẵng=다낭;Hà Nội=하노이;Đà Lạt=달랏] có [gì ngon=맛있는 거 뭐 있어요;gì vui=재미있는 거 뭐 있어요;chỗ nào đẹp=예쁜 데가 어디예요;chợ đêm không=야시장 있어요]?|[1]에 [2]?
+1|Cho tôi thuê [một chiếc xe máy=오토바이 한 대;hai chiếc xe đạp=자전거 두 대;một chiếc áo dài=아오자이 한 벌;áo phao=구명조끼;một cái dù trên bãi biển=해변 파라솔 하나;một chiếc thuyền=배 한 척;ván lướt sóng=서핑 보드] [một ngày=하루;hai tiếng=두 시간;đến chiều=오후까지]|[1] [2] 빌려주세요.
+2|[Chuyến đi này=이번 여행은;Kỳ nghỉ này=이번 휴가는;Tour hôm nay=오늘 투어는] [vui quá=너무 즐거웠어요;mệt mà đáng=힘들었지만 보람 있었어요;ngắn quá=너무 짧아요;tốn hơn tôi nghĩ=생각보다 돈이 많이 들었어요;tôi sẽ nhớ mãi=평생 못 잊을 거예요;tiếc là trời mưa suốt=비가 계속 와서 아쉬웠어요]|[1] [2].
+2|Đi [biển=바다에;núi=산에;Sa Pa=사파에;du lịch một mình=혼자 여행을;chơi xa=멀리 놀러] thì nhớ mang [áo khoác=겉옷;thuốc=약;sạc dự phòng=보조 배터리;kem chống nắng=선크림;giày đi bộ=편한 신발;tiền mặt=현금] nhé.|[1] 갈 때는 [2]{을} 꼭 챙겨요.|48
+3|[Điều tôi thích nhất ở đây=여기서 제일 마음에 드는 건;Ấn tượng nhất với tôi=저한테 가장 인상적이었던 건] là [nhịp sống chậm rãi=느긋한 생활이에요;con người thân thiện=사람들이 친절하다는 거예요;đồ ăn vừa ngon vừa rẻ=음식이 맛있고 싸다는 거예요;cảnh hoàng hôn trên biển=바다 위로 지는 노을이에요;những con hẻm nhỏ=작은 골목길들이에요;tiếng rao buổi sớm=이른 아침 행상들의 외침이에요]|[1] [2].

@@ -1,0 +1,29 @@
+# 베트남어 배우기
+1|Anh nói tiếng Việt giỏi quá!|베트남어 정말 잘하시네요!
+1|Tôi chỉ biết nói một chút thôi.|조금밖에 못 해요.
+1|Cái này tiếng Việt gọi là gì?|이거 베트남어로 뭐라고 해요?
+1|Từ này nghĩa là gì?|이 단어는 무슨 뜻이에요?
+1|Phát âm thế nào?|발음을 어떻게 해요?
+1|Tôi nói vậy đúng không?|이렇게 말하면 맞아요?
+1|Sai thì sửa giúp tôi nhé.|틀리면 고쳐 주세요.
+1|Anh nói gì cơ?|뭐라고요?
+1|Tôi hiểu rồi.|이해했어요.
+1|Tôi không hiểu lắm.|잘 이해가 안 돼요.
+1|Anh nói tiếng Hàn được không?|한국어 할 줄 알아요?
+1|Viết ra đây giúp tôi với.|여기에 써 주세요.
+2|Sáu thanh điệu tiếng Việt làm tôi rối hết cả lên.|베트남어 여섯 성조 때문에 머리가 복잡해요.
+2|Giọng miền Nam với miền Bắc khác nhau nhiều không?|남부 말씨랑 북부 말씨가 많이 달라요?
+2|Người ta nói nhanh là tôi chịu, chẳng nghe được gì.|빨리 말하면 저는 두 손 들어요, 하나도 못 알아들어요.
+2|Mỗi ngày học năm câu thôi mà đều đặn là được.|하루에 다섯 문장이라도 꾸준히 하면 돼요.
+2|Gọi anh hay gọi chú, tôi vẫn hay nhầm.|형이라고 불러야 할지 아저씨라고 불러야 할지 아직도 헷갈려요.
+2|Nói sai cũng đừng ngại, cứ nói đi.|틀려도 창피해하지 말고 그냥 말해요.
+3|Nói sai dấu một cái là nghĩa khác hẳn, có lần ai cũng cười tôi.|성조 하나만 틀려도 뜻이 완전히 달라져서 다들 웃은 적이 있어요.
+3|Xem phim, nghe nhạc rồi bắt chước theo là cách tôi học nhanh nhất.|영화 보고 노래 들으면서 따라 하는 게 저한텐 제일 빨라요.
+3|Ngày nào nói được một câu trọn vẹn với cô bán hàng là tôi vui cả ngày.|가게 아주머니와 한 문장이라도 제대로 말한 날은 하루 종일 기분이 좋아요.
+1|Tiếng Việt [khó quá=너무 어려워요;hay thật=참 아름다워요;khó phát âm lắm=발음이 정말 어려워요;dễ hơn tôi tưởng=생각보다 쉬워요;thú vị lắm=정말 재미있어요;nghe như hát vậy=노래처럼 들려요]|베트남어는 [1].
+1|Anh [nói chậm lại=천천히 말해;nói lại lần nữa=다시 한번 말해;giải thích từ này=이 단어를 설명해;viết ra giấy=종이에 써;dạy tôi phát âm=발음을 가르쳐;đọc giúp tôi=읽어;nói tiếng Anh=영어로 말해] được không?|[1] 주실 수 있어요?
+2|Tôi học tiếng Việt [qua phim=영화로;với cô giáo người Việt=베트남 선생님한테;ở trung tâm=학원에서;trên điện thoại=휴대폰으로;với bạn bè=친구들한테;một mình=혼자;mỗi tối=매일 저녁;trên đường đi làm=출근길에]|저는 [1] 베트남어를 배워요.
+2|Tôi [đọc được nhưng nói còn kém=읽을 줄은 아는데 말은 아직 서툴러요;nghe hiểu nhưng trả lời chậm=알아듣긴 하는데 대답이 느려요;nhớ từ mới rất chậm=새 단어를 잘 못 외워요;hay quên dấu=성조를 자주 빼먹어요;muốn nói tự nhiên như người Việt=베트남 사람처럼 자연스럽게 말하고 싶어요;đang chuẩn bị thi năng lực tiếng Việt=베트남어 능력 시험을 준비하고 있어요]|저는 [1].
+3|[Từ ngày biết tiếng Việt=베트남어를 알게 된 뒤로;Nhờ nói được tiếng Việt=베트남어를 할 줄 아는 덕분에] tôi [đi chợ không bị nói thách nữa=시장에서 바가지를 안 써요;nói chuyện được với bố mẹ vợ=장인 장모님과 얘기할 수 있어요;có thêm nhiều bạn=친구가 많이 늘었어요;tự tin đi khắp nơi=자신 있게 여기저기 다녀요;xem phim không cần phụ đề=자막 없이 영화를 봐요]|[1] [2].
+2|[Từ này=이 단어는;Câu này=이 문장은;Cách nói này=이 표현은] [người trẻ hay dùng=젊은 사람들이 자주 써요;chỉ dùng ở miền Nam=남부에서만 써요;dùng với người lớn tuổi=어른들께 써요;chỉ dùng với bạn thân=친한 친구한테만 써요;hơi khó nhớ=외우기 좀 어려워요;ngày nào cũng nghe=매일 들어요]|[1] [2].
+2|[Từ này=이 단어는;Câu này=이 문장은;Cách nói này=이 표현은] [dùng khi nào=언제 써요;có lịch sự không=공손한 말이에요;đọc thế nào=어떻게 읽어요;khác từ kia chỗ nào=저 말하고 뭐가 달라요]?|[1] [2]?

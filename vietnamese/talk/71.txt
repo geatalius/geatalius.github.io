@@ -1,0 +1,18 @@
+# 장소와 위치
+1|Tôi ở đây này!|저 여기 있어요!
+1|Mình đang ở đâu vậy?|우리 지금 어디예요?
+1|Chỗ đó có gần đây không?|거기 여기서 가까워요?
+1|Ngay kia thôi.|바로 저기예요.
+2|Chỗ này cuối tuần đông nghịt người.|여기는 주말이면 사람이 바글바글해요.
+2|Hồi trước ở đây có một rạp phim cũ.|예전에 여기 오래된 영화관이 있었어요.
+3|Đi mãi mới tìm được chỗ này, đúng là quán ngon hay nằm trong hẻm.|한참 헤매다 찾았어요, 역시 맛집은 골목 안에 있네요.
+1|Tôi đang ở [@go].|저 지금 [1]에 있어요.
+1|[Ngày mai=내일;Lát nữa=이따가;Cuối tuần này=이번 주말에] tôi đi [@go].|[1] [2]에 가요.
+1|Mình gặp nhau ở [@go] nhé.|[1]에서 만나요.
+1|Anh đến [@go] chưa?|[1]에 도착했어요?
+2|Tiện đường ghé [@place] một chút nhé.|가는 길에 [1]에 잠깐 들러요.
+2|[@place] gần nhất cách đây [bao xa=얼마나 멀어요;mấy phút đi bộ=걸어서 몇 분이에요]?|제일 가까운 [1]{은} 여기서 [2]?|35
+2|Từ [nhà tôi=우리 집;khách sạn=호텔;công ty=회사;đây=여기] đi bộ ra [chợ=시장;biển=바다;hồ=호수;ga tàu=기차역;bến xe=버스 터미널;công viên=공원] chỉ mất [năm phút=오 분;mười phút=십 분].|[1]에서 [2]까지 걸어서 [3]밖에 안 걸려요.
+2|Đi [@go] bằng gì nhanh nhất?|[1]까지 뭐 타고 가는 게 제일 빨라요?
+1|Tôi vừa ở [@go] về.|방금 [1]에서 왔어요.
+1|Tôi cần ghé [@place] một chút.|잠깐 [1]에 들러야 해요.

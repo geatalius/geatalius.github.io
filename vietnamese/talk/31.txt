@@ -1,0 +1,31 @@
+# 결혼과 육아
+1|Bao giờ hai người cưới?|두 사람 언제 결혼해요?
+1|Tháng sau chúng tôi cưới.|저희 다음 달에 결혼해요.
+1|Chúc hai bạn trăm năm hạnh phúc!|두 분 백년해로하세요!
+1|Cô dâu đẹp quá!|신부가 정말 예뻐요!
+1|Tôi có bầu rồi!|저 임신했어요!
+1|Con trai hay con gái?|아들이에요, 딸이에요?
+1|Bé mấy tháng rồi?|아기 몇 개월이에요?
+1|Bé ngủ rồi, nói khẽ thôi.|아기 자요, 조용히 말해요.
+1|Bé đói rồi, pha sữa đi anh.|아기 배고파요, 분유 좀 타요.
+1|Thay tã cho con đi.|기저귀 좀 갈아 줘요.
+1|Con ngoan quá!|우리 아기 착하지!
+1|Đừng chạy, té bây giờ!|뛰지 마, 넘어져!
+1|Nín đi con, mẹ đây rồi.|뚝, 엄마 여기 있어.
+1|Con giống ai thế?|누구 닮았어요?
+2|Cả đêm bé khóc nên vợ chồng tôi thức trắng.|아기가 밤새 울어서 저희 부부는 한숨도 못 잤어요.
+2|Bé mới biết đi nên phải canh suốt ngày.|이제 막 걷기 시작해서 하루 종일 지켜봐야 해요.
+2|Đám cưới Việt Nam mời đông khách thật.|베트남 결혼식은 손님을 정말 많이 부르네요.
+2|Con không chịu ăn, dỗ mãi mới được hai muỗng.|애가 안 먹으려고 해서 한참 달래서 겨우 두 숟갈 먹였어요.
+2|Chiều nay anh đón con giúp em nhé.|오늘 오후에 당신이 애 좀 데려와 줘요.
+2|Cho con chơi thêm mười phút nữa thôi nhé mẹ!|엄마, 십 분만 더 놀게요!
+3|Nuôi con mới biết, đêm nào được ngủ đủ giấc là hạnh phúc rồi.|애를 키워 보니 하룻밤 푹 자는 것만으로도 행복이더라고요.
+3|Bố mẹ hay cãi nhau trước mặt con thì tội nghiệp đứa nhỏ lắm.|부모가 아이 앞에서 자주 싸우면 애가 너무 안쓰러워요.
+3|Con nhà người ta lúc nào cũng giỏi hơn, so sánh hoài chỉ làm con buồn.|남의 집 애는 늘 더 잘나 보이죠, 자꾸 비교하면 애만 속상해요.
+1|[Con=;Bé=] [ngủ=자;ăn cháo=죽 먹;uống sữa=우유 마시;đi tắm=목욕하;đánh răng=이 닦;chơi xếp hình=블록 놀이 하;vẽ tranh=그림 그리;đi công viên=공원에 가] đi nào!|[2]자!
+1|[Bé nhà tôi=우리 아기는;Con tôi=우리 애는] [biết đi rồi=이제 걸어요;mọc răng rồi=이가 났어요;biết gọi mẹ rồi=엄마라고 불러요;ngủ ngoan lắm=잠을 잘 자요;hay khóc đêm=밤에 자주 울어요;thích nghe hát=노래 듣는 걸 좋아해요;bị sốt=열이 나요;sắp tròn một tuổi=곧 돌이에요;thích chơi nước=물놀이를 좋아해요]|[1] [2].
+1|Con đừng [nghịch dao=칼 가지고 놀지;leo lên bàn=식탁에 올라가지;xem tivi nữa=텔레비전 그만 보지;ăn kẹo nhiều quá=사탕 너무 많이 먹지;đánh em=동생 때리지;chạy ra đường=찻길로 뛰어가지;nói dối=거짓말하지;vẽ lên tường=벽에 낙서하지;cho tay vào miệng=손가락 빨지;la to thế=그렇게 소리 지르지] nhé.|[1] 마.
+2|[Từ ngày có con=아이가 생긴 뒤로;Từ ngày lấy vợ=결혼한 뒤로;Từ ngày làm bố=아빠가 된 뒤로] tôi [ít đi nhậu hẳn=술자리를 확 줄였어요;bỏ thuốc lá luôn=담배를 끊었어요;về nhà đúng giờ=제시간에 집에 와요;biết tiết kiệm hơn=돈을 더 아껴 써요;chẳng còn thời gian riêng=제 시간이 없어요;lúc nào cũng thiếu ngủ=늘 잠이 부족해요;trầm tính hơn=더 차분해졌어요]|[1] [2].
+2|[Đám cưới=결혼식은;Tiệc thôi nôi=돌잔치는;Lễ ăn hỏi=약혼식은] tổ chức [ở nhà hàng=식당에서;ở khách sạn=호텔에서;tại nhà=집에서;ở quê=고향에서] [vào tháng sau=다음 달에;vào cuối tuần=주말에;vào cuối năm=연말에]|[1] [3] [2] 해요.
+2|[Con=;Nếu con=] [ăn hết cơm=밥 다 먹으면;học bài xong=공부 다 하면;ngủ trưa ngoan=낮잠 잘 자면;dọn đồ chơi=장난감 치우면] thì [mẹ cho ăn kem=엄마가 아이스크림 줄게;được xem hoạt hình=만화 봐도 돼;bố chở đi chơi=아빠가 놀러 데려갈게;mẹ kể chuyện cho nghe=엄마가 옛날얘기 해 줄게]|[2] [3].|16
+3|[Làm mẹ rồi=엄마가 되고 나니;Nuôi hai đứa con=아이 둘을 키우다 보니;Chăm con một mình=혼자 애를 보다 보니] tôi mới [hiểu mẹ mình ngày xưa vất vả thế nào=옛날에 우리 엄마가 얼마나 힘드셨는지 알겠어요;thấy thời gian quý thế nào=시간이 얼마나 귀한지 알겠어요;biết mình kiên nhẫn đến vậy=제가 이렇게 참을성이 있는 줄 처음 알았어요;thấy cần có người đỡ đần=도와줄 사람이 필요하다는 걸 느껴요]|[1] [2].

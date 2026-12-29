@@ -1,0 +1,32 @@
+# 하루 일과
+1|Sáng nay anh dậy lúc mấy giờ?|오늘 아침 몇 시에 일어났어요?
+1|Tôi vừa mới ngủ dậy.|방금 일어났어요.
+1|Buồn ngủ quá!|너무 졸려요!
+1|Tôi ngủ quên mất!|늦잠을 자 버렸어요!
+1|Tối qua anh ngủ ngon không?|어젯밤에 잘 잤어요?
+1|Tôi đi tắm đây.|저 씻으러 갈게요.
+1|Tôi về đến nhà rồi.|집에 도착했어요.
+1|Mệt quá đi mất!|피곤해 죽겠어요!
+1|Hôm nay anh làm gì?|오늘 뭐 해요?
+1|Hôm nay tôi được nghỉ.|오늘은 쉬는 날이에요.
+1|Tôi đang nghỉ một chút.|잠깐 쉬고 있어요.
+1|Đi ngủ sớm đi.|일찍 자요.
+1|Chuông báo thức kêu rồi kìa.|알람 울려요.
+2|Cho tôi ngủ thêm năm phút nữa thôi.|오 분만 더 잘게요.
+2|Tôi không uống cà phê là không tỉnh được.|저는 커피를 안 마시면 잠이 안 깨요.
+2|Hôm nay tôi chẳng làm được gì cả.|오늘은 아무것도 못 했어요.
+2|Đi làm về là tôi nằm luôn.|퇴근하면 바로 드러누워요.
+2|Tối qua tôi thức khuya xem bóng đá.|어젯밤에 축구 보느라 늦게 잤어요.
+2|Tôi quên khóa cửa, phải quay lại nhà.|문 잠그는 걸 깜빡해서 집에 돌아가야 해요.
+2|Trưa nào tôi cũng chợp mắt một lúc.|점심때마다 잠깐 눈을 붙여요.
+3|Dậy sớm được mấy hôm rồi lại đâu vào đấy.|며칠 일찍 일어나나 싶더니 또 도로 아미타불이에요.
+3|Cả tuần đi làm vất vả nên chủ nhật tôi chỉ muốn nằm dài ở nhà.|일주일 내내 고생했더니 일요일엔 집에서 뒹굴고만 싶어요.
+3|Từ ngày đi bộ buổi sáng, tôi thấy người khỏe hẳn ra.|아침에 걷기 시작한 뒤로 몸이 확실히 좋아졌어요.
+1|Tôi dậy lúc [năm=다섯;sáu=여섯;bảy=일곱;tám=여덟] giờ.|저는 [1] 시에 일어나요.
+1|Tôi [ăn tối=저녁을 먹어요;tan làm=퇴근해요;về nhà=집에 와요] lúc [sáu=여섯;bảy=일곱] giờ.|저는 [2] 시에 [1].
+1|[Sáng=아침마다;Tối=저녁마다;Trưa=점심때마다] nào tôi cũng [uống cà phê=커피를 마셔요;đi bộ=산책해요;gọi cho mẹ=엄마한테 전화해요;học tiếng Việt=베트남어를 공부해요;nghe nhạc=음악을 들어요;đọc tin tức=뉴스를 읽어요]|[1] [2].|32
+1|Tôi đang [nấu cơm=밥하고;giặt đồ=빨래하고;ăn trưa=점심 먹고;xem tivi=텔레비전 보고;đi về=집에 가고;chuẩn bị đi làm=출근 준비하고;đợi bạn=친구 기다리고;lái xe=운전하고;học bài=공부하고;đánh răng=이 닦고] đây.|지금 [1] 있어요.
+1|Anh [ăn sáng=아침 먹었어요;dậy=일어났어요;về nhà=집에 왔어요;tan làm=퇴근했어요;tắm=씻었어요;ngủ=자요;khóa cửa=문 잠갔어요;tắt đèn=불 껐어요] chưa?|[1]?
+2|[Sau khi ăn tối=저녁 먹고 나서;Trước khi ngủ=자기 전에;Đi làm về=퇴근하면;Ngày nghỉ=쉬는 날에는;Lúc rảnh=한가할 때는] tôi thường [xem phim=영화를 봐요;đi dạo quanh hồ=호숫가를 산책해요;chơi với con=아이하고 놀아요;dọn nhà=집을 청소해요;đọc sách một lúc=잠깐 책을 읽어요;lướt điện thoại=휴대폰을 봐요;gọi điện về Hàn Quốc=한국에 전화해요]|[1] 보통 [2].|52
+2|Hôm nay tôi phải [dậy sớm=일찍 일어나야;làm thêm giờ=야근해야;đón con ở trường=학교에 아이를 데리러 가야;đi khám răng=치과에 가야;ra ngân hàng=은행에 가야;dọn tủ lạnh=냉장고를 정리해야;gửi bưu kiện=소포를 부쳐야;đổ xăng=기름을 넣어야] nên [không rảnh=시간이 없어요;hơi bận=좀 바빠요;chắc về muộn=늦게 올 것 같아요]|오늘 [1] 해서 [2].|40
+3|[Định dậy sớm tập thể dục=일찍 일어나 운동하려고 했는데;Định dọn nhà=집을 치우려고 했는데;Định học bài=공부하려고 했는데;Định đi ngủ sớm=일찍 자려고 했는데] mà [cuối cùng nằm lướt điện thoại cả buổi=결국 내내 누워서 휴대폰만 봤어요;bạn rủ đi nhậu nên thôi=친구가 술 마시자고 해서 관뒀어요;mệt quá nên ngủ quên mất=너무 피곤해서 그냥 잠들어 버렸어요]|[1] [2].|10

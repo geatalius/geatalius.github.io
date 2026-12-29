@@ -1,0 +1,38 @@
+# 가족
+1|Nhà anh có mấy người?|가족이 몇 명이에요?
+1|Nhà tôi có bốn người.|저희 가족은 네 명이에요.
+1|Anh có anh chị em không?|형제자매가 있어요?
+1|Tôi là con một.|저는 외동이에요.
+1|Tôi là con út.|저는 막내예요.
+1|Chị có mấy cháu rồi?|아이가 몇 명이에요?
+1|Tôi có hai con, một trai một gái.|애가 둘이에요, 아들 하나 딸 하나요.
+1|Con anh mấy tuổi rồi?|아이가 몇 살이에요?
+1|Cháu dễ thương quá!|아이가 정말 귀여워요!
+1|Bố ơi, con về rồi!|아빠, 저 왔어요!
+1|Mẹ ơi, con đói bụng.|엄마, 배고파요.
+1|Con rửa tay đi rồi ăn cơm.|손 씻고 밥 먹어.
+1|Con làm bài tập xong chưa?|숙제 다 했니?
+1|Dậy đi con, muộn học rồi!|일어나, 학교 늦겠다!
+1|Tắt tivi đi con.|텔레비전 꺼라.
+1|Bố mẹ tôi sống ở quê.|저희 부모님은 고향에 사세요.
+1|Hai chị em giống nhau quá!|자매가 정말 닮았네요!
+2|Con trai tôi giống bố như đúc.|아들이 아빠를 쏙 빼닮았어요.
+2|Cuối tuần nào tôi cũng về thăm bố mẹ.|주말마다 부모님 뵈러 가요.
+2|Bà ngoại nấu ăn ngon nhất nhà.|외할머니가 집에서 요리를 제일 잘하세요.
+2|Hồi nhỏ hai anh em tôi cãi nhau suốt.|어릴 때 형제끼리 맨날 싸웠어요.
+2|Vợ chồng tôi đều đi làm nên nhờ bà trông cháu.|저희는 맞벌이라서 할머니께 아이를 맡겨요.
+2|Mẹ gọi điện bảo tôi về ăn cơm.|엄마가 전화해서 밥 먹으러 오래요.
+2|Con bé dạo này biếng ăn quá.|딸애가 요즘 밥을 통 안 먹어요.
+2|Đừng để bố mẹ lo nhé.|부모님 걱정하시게 하지 마.
+3|Có con rồi tôi mới hiểu lòng bố mẹ.|아이를 낳고 나서야 부모님 마음을 알겠더라고요.
+3|Càng lớn tuổi tôi càng thấy gia đình là quan trọng nhất.|나이가 들수록 가족이 제일 소중하다는 걸 느껴요.
+3|Bố tôi ít nói nhưng lúc nào cũng âm thầm lo cho cả nhà.|아버지는 말수는 적지만 늘 묵묵히 온 가족을 챙기세요.
+3|Hai mẹ con hay cãi nhau, nhưng quay lưng đi là lại làm lành ngay.|모녀가 자주 다투긴 하는데 돌아서면 금방 또 풀어져요.
+1|[Bố=아버지;Mẹ=어머니;Ông=할아버지;Bà=할머니] tôi [năm nay sáu mươi tuổi=올해 예순이세요;nấu ăn rất ngon=요리를 정말 잘하세요;về hưu rồi=은퇴하셨어요;đang ở nhà=집에 계세요;thích trồng cây=화초 가꾸는 걸 좋아하세요;dậy sớm lắm=아주 일찍 일어나세요;vẫn còn khỏe=아직 건강하세요]|저희 [1]{은} [2].|44
+1|[Anh trai=형은;Chị gái=누나는;Em trai=남동생은;Em gái=여동생은] tôi [kết hôn rồi=결혼했어요;sống ở Hàn Quốc=한국에 살아요;đang học đại học=대학에 다녀요;làm ở ngân hàng=은행에서 일해요;cao hơn tôi=저보다 키가 커요;hát rất hay=노래를 아주 잘해요;đang tìm việc=일자리를 찾고 있어요]|[1] [2].|44
+1|Con [đánh răng=이 닦아;mặc áo khoác vào=겉옷 입어;dọn phòng=방 치워;chào bà=할머니께 인사해;ăn rau=채소 먹어;uống sữa=우유 마셔;đi tắm=목욕해;đi ngủ=자러 가;ngồi yên=가만히 앉아 있어;học bài=공부해] đi!|[1]!
+2|[Con trai tôi=우리 아들은;Con gái tôi=우리 딸은;Thằng bé=걔는;Cháu tôi=조카는] [mê chơi game quá=게임에 너무 빠졌어요;sắp vào lớp Một=곧 초등학교에 들어가요;suốt ngày xem điện thoại=하루 종일 휴대폰만 봐요;thích vẽ lắm=그림 그리는 걸 아주 좋아해요;học giỏi toán=수학을 잘해요;sợ chó lắm=개를 무척 무서워해요;lớn nhanh thật=정말 빨리 커요;không chịu ngủ sớm=일찍 자려고 하지를 않아요]|[1] [2].|48
+2|[Cuối tuần=주말에;Tối nay=오늘 저녁에;Chủ nhật này=이번 일요일에;Dịp lễ này=이번 연휴에] cả nhà tôi [đi ăn ngoài=외식하러 가요;về quê thăm ông bà=시골에 할머니 할아버지 뵈러 가요;tổ chức sinh nhật cho mẹ=어머니 생신 잔치를 해요;đi siêu thị=마트에 가요;làm bánh=빵을 만들어요;đi công viên chơi=공원에 놀러 가요]|[1] 온 가족이 [2].|36
+3|Dù bận đến mấy, gia đình tôi vẫn ăn tối cùng nhau.|아무리 바빠도 저희 가족은 저녁은 꼭 같이 먹어요.
+3|Dù ở xa, tuần nào tôi cũng gọi về nhà.|멀리 살아도 매주 집에 전화해요.
+3|Dù hay cãi nhau, anh em tôi vẫn luôn giúp đỡ nhau.|자주 다퉈도 저희 형제는 늘 서로 도와요.

@@ -1,0 +1,27 @@
+# 길거리 음식과 술자리
+1|Một, hai, ba, dô!|하나, 둘, 셋, 건배!
+1|Cạn ly nào!|원샷!
+1|Tôi uống kém lắm.|저는 술이 약해요.
+1|Anh uống được mấy chai?|몇 병까지 마실 수 있어요?
+1|Tôi say rồi.|저 취했어요.
+1|Uống rượu rồi thì đừng lái xe.|술 마셨으면 운전하지 마세요.
+1|Cho tôi hai cái.|두 개 주세요.
+1|Cho một phần nhỏ thôi.|작은 걸로 하나만 주세요.
+1|Cô ơi, bán cho con với!|아주머니, 여기 하나 주세요!
+1|Ngon thì quay lại nhé con!|맛있으면 또 와요!
+1|Bia lạnh không em?|맥주 시원해요?
+2|Đồ ăn vỉa hè mới đúng là hương vị Việt Nam.|길거리 음식이 진짜 베트남 맛이죠.
+2|Ngồi ghế nhựa ven đường nhậu mới đã.|길가 플라스틱 의자에 앉아 마셔야 제맛이에요.
+2|Không say không về nhé!|오늘은 취할 때까지 마시는 거예요!
+2|Tối qua uống nhiều quá nên giờ đau đầu.|어제 너무 많이 마셔서 지금 머리가 아파요.
+2|Mai còn đi làm nên tôi uống một chai thôi.|내일 출근해야 해서 한 병만 마실게요.
+2|Quán nào đông khách địa phương thì cứ vào, không sợ dở.|현지인이 많은 집이면 그냥 들어가요, 맛없을 일 없어요.
+3|Anh ấy cứ rượu vào là kể chuyện ngày xưa, nghe mãi thuộc luôn.|그 사람은 술만 들어가면 옛날얘기를 해서 이제 다 외웠어요.
+3|Ăn vỉa hè thì phải chọn quán sạch, không khéo đau bụng cả tuần.|길거리 음식은 깨끗한 집을 골라야지, 잘못하면 일주일 내내 배탈 나요.
+1|[Bán cho tôi=;Cho tôi mua=;Lấy cho tôi=] [một ổ bánh mì trứng=달걀 반미 하나;hai xiên thịt nướng=고기 꼬치 두 개;một ly chè=쩨 한 컵;một trái bắp nướng=군옥수수 하나;một phần xôi=찹쌀밥 하나;ba cái bánh rán=도넛 세 개;một ly nước mía=사탕수수 주스 한 잔;một phần bánh tráng trộn=라이스페이퍼 무침 하나;hai cái bánh bao=찐빵 두 개;một phần bột chiên=볶은 쌀떡 하나;một túi trái cây cắt sẵn=썬 과일 한 봉지;một que kem=아이스크림 하나]|[2] 주세요.|64
+1|[Anh=;Em=;Bạn=] ăn thử [@dish] chưa?|[2] 먹어 봤어요?|56
+1|[Bún chả=분짜;Bánh mì=반미;Chè=쩨;Bánh tráng nướng=라이스페이퍼 구이;Ốc=고둥 요리;Nem nướng=넴느엉;Cháo lòng=내장 죽;Xôi=찹쌀밥] này bao nhiêu một phần?|이 [1]{은} 하나에 얼마예요?
+2|[Tan làm=퇴근하고;Tối nay=오늘 저녁에;Cuối tuần=주말에] mình đi [nhậu một bữa=술 한잔하러 갈래요;ăn ốc=고둥 먹으러 갈래요;ăn hàng rong=길거리 음식 먹으러 갈래요;uống bia hơi=생맥주 마시러 갈래요;ăn đồ nướng=고기 구워 먹으러 갈래요;ăn khuya=야식 먹으러 갈래요] không?|[1] [2]?|36
+2|[Món này=이건;Mực nướng này=이 오징어구이는;Đậu phộng này=이 땅콩은;Gà nướng này=이 닭구이는;Khô bò này=이 육포는] mà [nhắm với bia=맥주 안주로 먹;chấm muối ớt=고추소금에 찍어 먹;ăn lúc còn nóng=뜨거울 때 먹] thì [ngon hết ý=최고예요;còn gì bằng=그만한 게 없죠]|[1] [2]으면 [3].|40
+2|[Hôm nay=오늘은;Lần này=이번에는] tôi [không uống được=못 마셔요;chỉ uống một ly thôi=한 잔만 할게요;uống nước ngọt=음료수 마실게요], [mai phải dậy sớm=내일 일찍 일어나야 해요;tôi đang uống thuốc=약을 먹고 있어요;tôi còn phải lái xe=운전해야 해요;bác sĩ dặn vậy=의사가 그러라고 했어요]|[1] [2], [3].|40
+3|[Uống rượu với người hợp tính=마음 맞는 사람하고 마시면;Lâu lâu tụ tập một bữa=가끔 이렇게 모이면;Ngồi vỉa hè nhâm nhi ly bia=길가에 앉아 맥주를 홀짝이다 보면] thì [bao nhiêu mệt mỏi tan hết=피로가 싹 풀려요;chuyện gì cũng kể ra được=무슨 얘기든 다 하게 돼요;thời gian trôi nhanh lắm=시간이 금방 가요;chẳng ai muốn về=아무도 집에 가기 싫어해요]|[1] [2].

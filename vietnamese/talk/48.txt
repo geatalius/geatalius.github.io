@@ -1,0 +1,24 @@
+# 반려동물
+1|Con chó này tên gì?|이 강아지 이름이 뭐예요?
+1|Nó có cắn không?|물어요?
+1|Nó hiền lắm.|아주 순해요.
+1|Cho tôi vuốt nó được không?|만져 봐도 돼요?
+1|Con mèo ngủ suốt ngày.|고양이가 하루 종일 자요.
+1|Ngồi xuống! Giỏi lắm!|앉아! 옳지, 잘했어!
+1|Mèo nhà tôi bị lạc rồi.|우리 고양이가 없어졌어요.
+1|Nó mấy tuổi rồi?|몇 살이에요?
+2|Đi làm về thấy nó vẫy đuôi là hết mệt.|퇴근하고 와서 꼬리 흔드는 걸 보면 피로가 싹 가셔요.
+2|Con mèo cào rách hết cả ghế sofa.|고양이가 소파를 다 긁어 놨어요.
+2|Đi du lịch thì gửi chó ở đâu?|여행 가면 강아지는 어디에 맡겨요?
+2|Con chó nhà bên sủa cả đêm.|옆집 개가 밤새 짖었어요.
+3|Nuôi thú cưng là phải có trách nhiệm, không phải thích thì nuôi, chán thì bỏ.|반려동물을 키우려면 책임감이 있어야 해요, 좋을 땐 키우고 싫증 나면 버리는 게 아니에요.
+3|Con mèo hoang tôi cho ăn vài hôm, giờ coi nhà tôi là nhà nó luôn.|길고양이한테 며칠 밥을 줬더니 이제 우리 집을 제집으로 알아요.
+1|[Con chó=강아지가;Con mèo=고양이가] nhà tôi [dễ thương lắm=정말 귀여워요;ăn nhiều lắm=엄청 많이 먹어요;hay quậy=말썽을 자주 부려요;bị ốm=아파요;sợ người lạ=낯을 가려요;mới sinh con=새끼를 낳았어요;thích ngủ trên giường=침대에서 자는 걸 좋아해요;không chịu tắm=목욕을 싫어해요;hiểu tiếng Việt=베트남어를 알아들어요;sợ sấm=천둥을 무서워해요]|우리 집 [1] [2].
+1|Nhớ [cho chó ăn=강아지 밥 주;cho mèo uống nước=고양이 물 주;dắt chó đi dạo=강아지 산책시키;tắm cho chó=강아지 목욕시키;đưa mèo đi tiêm=고양이 주사 맞히;thay cát cho mèo=고양이 모래 갈아 주] nhé.|[1]는 거 잊지 마세요.
+2|[Trước khi nuôi chó=개를 키우기 전에;Trước khi nuôi mèo=고양이를 키우기 전에] [phải hỏi chủ nhà đã=집주인한테 먼저 물어봐야 해요;nghĩ kỹ chuyện tiền bạc=돈 문제를 잘 생각해 봐요;cả nhà phải đồng ý=온 가족이 찬성해야 해요;xem mình có thời gian không=시간이 있는지 생각해 봐요]|[1] [2].
+1|[Con chó này=이 강아지는;Con mèo này=이 고양이는] [mấy tuổi rồi=몇 살이에요;giống gì=무슨 종이에요;tên gì=이름이 뭐예요;ăn gì=뭐 먹어요;có hiền không=순해요]?|[1] [2]?
+1|Chó nhà anh đẹp quá!|강아지가 정말 예쁘네요!
+1|Đừng cho nó ăn sô cô la nhé.|초콜릿은 주지 마세요.
+1|Nó đói rồi kìa.|배고픈가 봐요.
+2|Tối nào nó cũng nằm cạnh chân tôi ngủ.|밤마다 제 발치에서 자요.
+2|Phòng khám thú y gần nhất ở đâu?|제일 가까운 동물 병원이 어디예요?

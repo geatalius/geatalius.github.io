@@ -1,0 +1,19 @@
+# 하고 싶은 것 말하기
+1|Tôi muốn [@v].|[1]고 싶어요.
+1|Tôi không muốn [@v].|[1]고 싶지 않아요.
+1|Anh có muốn [@v] không?|[1]고 싶어요?
+1|[Hôm nay=오늘은;Cuối tuần=주말에는;Bây giờ=지금은] tôi chỉ muốn [@easy] thôi.|[1] 그냥 [2]고 싶어요.|60
+2|Lâu lắm rồi tôi chưa được [@easy].|[1]지 못한 지 오래됐어요.|29
+2|Tôi mong được [gặp lại anh=다시 만나;đi Việt Nam lần nữa=베트남에 또 가;ở gần gia đình=가족 가까이에 살;nghỉ dài ngày=길게 쉬;làm việc ở đây lâu dài=여기서 오래 일하;nói tiếng Việt thật giỏi=베트남어를 아주 잘하;mở quán của riêng mình=내 가게를 열].|꼭 [1]고 싶어요.
+1|Tôi thích [@easy] lắm.|[1]는 걸 정말 좋아해요.|32
+2|Tôi thà [ở nhà ngủ=집에서 자는 게;đi bộ=걸어가는 게;tự làm=직접 하는 게;chờ thêm=더 기다리는 게;đi một mình=혼자 가는 게;trả thêm tiền=돈을 더 내는 게] còn hơn [phải xếp hàng dài=길게 줄 서느니;cãi nhau với anh ta=그 사람이랑 다투느니;chen chúc trên xe=차에서 부대끼느니]|[2] 차라리 [1] 나아요.
+3|Nếu có [nhiều tiền=돈이 많으면;nhiều thời gian=시간이 많으면;cơ hội=기회가 되면] tôi sẽ [đi vòng quanh thế giới=세계 일주를 할 거예요;mua nhà cho bố mẹ=부모님께 집을 사 드릴 거예요;mở một quán nhỏ bên bờ biển=바닷가에 작은 가게를 열 거예요;học lại đàn piano=피아노를 다시 배울 거예요;nghỉ việc một năm=일 년 동안 쉴 거예요;dọn về quê sống=시골로 내려가 살 거예요;học thêm một ngôn ngữ nữa=외국어를 하나 더 배울 거예요]|[1] [2].
+1|Tôi không thích [@easy] lắm.|[1]는 건 별로 안 좋아해요.
+2|[@easy] là cách tôi xả stress.|저는 [1]는 걸로 스트레스를 풀어요.|14
+1|Muốn đi đâu thì đi.|가고 싶은 데 가요.
+1|Tôi chưa biết mình muốn gì.|뭘 하고 싶은지 아직 모르겠어요.
+2|Ước gì ngày nào cũng là chủ nhật.|매일매일 일요일이면 좋겠어요.
+2|Thèm một tô mì cay nóng hổi quá.|뜨끈하고 매운 라면 한 그릇이 너무 당겨요.
+3|Muốn thì nhiều nhưng thời gian và tiền bạc có hạn.|하고 싶은 건 많은데 시간도 돈도 한정돼 있죠.
+2|Hay là mình [@easy] đi?|우리 [1]는 건 어때요?
+2|Được [@easy] xong thấy thoải mái hẳn.|[1]고 나니까 기분이 한결 좋아졌어요.

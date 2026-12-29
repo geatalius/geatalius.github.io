@@ -1,0 +1,15 @@
+# 외출과 여행 준비
+1|Chuẩn bị xong chưa?|준비 다 됐어요?
+1|Đi thôi!|가요!
+1|Khoan đã, tôi quên đồ rồi!|잠깐만요, 뭘 두고 왔어요!
+1|Mang giày vào đi.|신발 신어요.
+1|Mấy giờ mình xuất phát?|우리 몇 시에 출발해요?
+1|Vali nặng quá!|가방이 너무 무거워요!
+2|Đi có hai ngày mà mang gì lắm thế?|이틀 가면서 뭘 그렇게 많이 챙겨요?
+2|Kiểm tra lại lần nữa xem có quên gì không.|빠뜨린 거 없는지 한 번 더 확인해요.
+2|Ra khỏi nhà rồi tôi cứ phân vân không biết khóa cửa chưa.|집을 나오면 문을 잠갔는지 자꾸 신경 쓰여요.
+3|Lần nào đi chơi vợ tôi cũng mất cả tiếng chọn đồ.|놀러 갈 때마다 아내는 옷 고르는 데 한 시간씩 걸려요.
+1|Nhớ mang [@bring] nhé.|[1] 꼭 챙겨요.
+1|Anh mang [@bring] chưa?|[1] 챙겼어요?
+2|Tôi bỏ [@bring] vào [túi=가방에;ba lô=배낭에;cốp xe=오토바이 트렁크에] rồi.|[1]{을} [2] 넣었어요.
+2|[Trước khi đi=가기 전에;Tối nay=오늘 밤에] phải [soạn hành lý=짐을 싸야 해요;đặt khách sạn=호텔을 예약해야 해요;xem dự báo thời tiết=일기 예보를 봐야 해요;sạc đầy điện thoại=휴대폰을 가득 충전해야 해요;đổi tiền=환전해야 해요;gửi chó cho bạn=강아지를 친구한테 맡겨야 해요;in vé ra=표를 인쇄해야 해요]|[1] [2].

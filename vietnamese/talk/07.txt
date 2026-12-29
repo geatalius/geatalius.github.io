@@ -1,0 +1,31 @@
+# 날씨
+1|Hôm nay trời đẹp quá!|오늘 날씨 정말 좋네요!
+1|Trời nóng quá!|너무 더워요!
+1|Trời sắp mưa rồi.|곧 비가 오겠어요.
+1|Trời mưa to quá!|비가 엄청 와요!
+1|Nhớ mang ô nhé.|우산 꼭 챙겨요.
+1|Tôi quên mang áo mưa rồi.|비옷을 깜빡했어요.
+1|Trời lạnh, mặc ấm vào nhé.|추우니까 따뜻하게 입어요.
+1|Ngày mai trời có mưa không?|내일 비 와요?
+1|Hôm nay bao nhiêu độ?|오늘 몇 도예요?
+1|Nắng gắt quá, đội mũ vào đi.|햇볕이 너무 세요, 모자 써요.
+1|Bật quạt lên đi.|선풍기 좀 틀어요.
+1|Mát quá, dễ chịu ghê!|시원해서 정말 좋네요!
+1|Gió to quá!|바람이 너무 세요!
+2|Mưa chút là tạnh thôi, đợi tí đi.|금방 그칠 거예요, 조금만 기다려요.
+2|Ở Hàn Quốc giờ này đang có tuyết.|한국은 지금 눈이 오고 있어요.
+2|Trời oi bức thế này chắc sắp có mưa.|이렇게 후덥지근한 걸 보니 비가 오려나 봐요.
+2|Sài Gòn chỉ có hai mùa, mùa mưa và mùa khô.|사이공은 우기와 건기, 두 계절밖에 없어요.
+2|Đường ngập rồi, đi đường khác thôi.|길이 물에 잠겼어요, 다른 길로 가요.
+2|Tôi bị ướt hết rồi.|저 다 젖었어요.
+2|Quần áo phơi mãi không khô.|빨래가 아무리 널어도 안 말라요.
+3|Mùa đông Hà Nội tuy không có tuyết nhưng lạnh buốt vì ẩm.|하노이 겨울은 눈은 안 오지만 습해서 뼛속까지 추워요.
+3|Sáng nắng chiều mưa, thời tiết này dễ ốm lắm.|아침엔 맑고 오후엔 비 오고, 이런 날씨엔 병나기 쉬워요.
+3|Dự báo nói nắng mà ra khỏi nhà là mưa như trút nước.|예보에선 맑다더니 집을 나서자마자 비가 억수같이 쏟아졌어요.
+3|Nghe nói cuối tuần có bão, chắc phải hoãn chuyến đi thôi.|주말에 태풍이 온다니까 여행을 미뤄야겠어요.
+1|[Hôm nay=오늘은;Sáng nay=오늘 아침은;Tối nay=오늘 밤은;Dạo này=요즘은] trời [nóng=덥네요;lạnh=춥네요;mát=시원하네요;âm u=흐리네요;nắng to=햇볕이 강하네요;ẩm=습하네요;nhiều gió=바람이 많이 부네요]|[1] [2].|44
+1|[Ngày mai=내일;Cuối tuần này=이번 주말에;Chiều nay=오늘 오후에;Tuần sau=다음 주에] trời sẽ [mưa=비가 올;nắng=맑을;lạnh hơn=더 추워질;nóng lắm=아주 더울;mát=시원할;có bão=태풍이 올] đấy.|[1] [2] 거예요.|36
+2|Trời [mưa=비가 오;nóng=더우;lạnh=추우] thế này thì [ở nhà ngủ là nhất=집에서 자는 게 최고예요;chẳng muốn đi đâu=아무 데도 가기 싫어요;nằm nhà xem phim thôi=집에서 영화나 봐요;đi cà phê thôi=카페나 가요]|이렇게 [1]니까 [2].|28
+2|[Mùa hè=여름;Mùa đông=겨울;Mùa xuân=봄;Mùa thu=가을] ở [Hà Nội=하노이;Hàn Quốc=한국;Đà Lạt=달랏;miền Trung=중부 지방] [thế nào=어때요;có đẹp không=예뻐요;kéo dài bao lâu=얼마나 길어요]?|[2]의 [1]{은} [3]?|36
+2|[Vì trời mưa=비가 와서;Vì trời nóng quá=너무 더워서;Vì có bão=태풍 때문에;Vì trời lạnh=추워서] nên [tôi ở nhà cả ngày=하루 종일 집에 있었어요;chúng tôi không đi dã ngoại được=소풍을 못 갔어요;tôi hủy hẹn rồi=약속을 취소했어요;tôi đến muộn một chút=조금 늦었어요;quán vắng khách=가게에 손님이 없어요]|[1] [2].|32
+3|[Nếu mai trời vẫn mưa=내일도 비가 오면;Nếu trời nóng quá=너무 더우면;Nếu bão vào thật=태풍이 진짜 오면] thì [mình dời lịch sang tuần sau=일정을 다음 주로 미뤄요;tìm chỗ nào trong nhà mà chơi=실내에서 놀 만한 곳을 찾아봐요;gọi đồ ăn về nhà cho tiện=편하게 집으로 음식을 시켜요;tôi sẽ báo lại cho mọi người=제가 다들께 다시 알릴게요]|[1] [2].

@@ -1,0 +1,34 @@
+# 식당에서 요청과 계산
+1|Tính tiền giúp tôi.|계산해 주세요.
+1|Tất cả bao nhiêu tiền?|전부 얼마예요?
+1|Có nhận thẻ không?|카드 돼요?
+1|Tôi trả tiền mặt.|현금으로 낼게요.
+1|Cho tôi hóa đơn nhé.|영수증 주세요.
+1|Khỏi thối lại nhé.|잔돈은 됐어요.
+1|Hôm nay tôi mời.|오늘은 제가 살게요.
+1|Mình chia tiền nhé.|우리 나눠서 내요.
+1|Gói phần này mang về giúp tôi.|이거 포장해 주세요.
+1|Món của tôi chưa ra.|제 음식이 아직 안 나왔어요.
+1|Tôi không gọi món này.|이거 안 시켰는데요.
+1|Món này nguội rồi.|음식이 식었어요.
+1|Cho tôi thêm nước chấm.|소스 좀 더 주세요.
+1|Dọn bàn giúp tôi với.|테이블 좀 치워 주세요.
+1|Nhà vệ sinh ở đâu ạ?|화장실이 어디예요?
+1|Ăn ngon lắm, cảm ơn em!|잘 먹었습니다!
+2|Hình như tính nhầm rồi thì phải.|계산이 잘못된 것 같은데요.
+2|Khăn lạnh này có tính tiền không?|이 물수건은 돈 받아요?
+2|Chúng tôi đợi gần một tiếng rồi.|거의 한 시간째 기다리고 있어요.
+2|Trong canh có sợi tóc này.|국에 머리카락이 들어 있어요.
+2|Lần này để tôi trả, lần sau anh mời.|이번엔 제가 낼 테니 다음에 사세요.
+2|Quét mã trả tiền được không?|큐알 코드로 결제할 수 있어요?
+2|Thịt này chưa chín, nấu lại giúp tôi.|고기가 덜 익었어요, 다시 익혀 주세요.
+3|Phục vụ hơi chậm nhưng đồ ăn ngon nên tôi bỏ qua.|서비스는 좀 느렸지만 음식이 맛있어서 봐줬어요.
+3|Bàn bên cạnh đến sau mà có đồ ăn trước, em kiểm tra lại giúp anh nhé.|옆 테이블은 늦게 왔는데 음식이 먼저 나왔네요, 확인 좀 해 주세요.
+3|Trong hóa đơn có hai chai bia mà chúng tôi không hề gọi.|계산서에 시키지도 않은 맥주 두 병이 있어요.
+1|Cho tôi [xin=;thêm=더] [cái chén=그릇;cái ly=컵;đôi đũa=젓가락;khăn giấy=냅킨;ít đá=얼음;chút nước mắm=느억맘;ớt=고추;chanh=라임;cơm=밥;rau sống=생채소;tăm=이쑤시개;cái muỗng=숟가락] với.|[2] 좀 [1] 주세요.|48
+1|[Món này=이거;Đồ ăn ở đây=여기 음식;Nước chấm này=이 소스;Canh này=이 국] [ngon quá=너무 맛있어요;hơi mặn=좀 짜요;cay thật=진짜 매워요;lạ miệng=독특한 맛이에요;hợp khẩu vị tôi=제 입에 맞아요;ngon hơn tôi nghĩ=생각보다 맛있어요]|[1] [2].|44
+1|Của anh hết [@price] ạ.|전부 [1]입니다.
+2|Món này [sống=덜 익었어;mặn quá=너무 짜;có mùi lạ=냄새가 이상해;nguội ngắt rồi=다 식었어;cháy rồi=탔어], [đổi giúp tôi=바꿔 주세요;làm lại giúp tôi=다시 해 주세요;tôi không ăn được=못 먹겠어요]|이거 [1]요, [2].
+2|[Mình=우리;Cuối tuần mình=주말에;Lần sau mình=다음에] [quay lại quán này=이 집 또 와요;thử quán khác=다른 집에도 가 봐요;dẫn bạn bè đến đây=친구들도 데려와요;đặt bàn trước=미리 예약해요;gọi món khác thử=다른 것도 시켜 봐요] nhé.|[1] [2].
+2|[Chai nước này=이 물은;Trà đá=아이스티는;Bánh mì này=이 빵은;Đĩa đậu phộng này=이 땅콩은;Trái cây tráng miệng=후식 과일은] [có tính tiền không=돈 받아요;miễn phí hả em=공짜예요]?|[1] [2]?
+3|[Tuy hơi đắt=좀 비싸긴 해도;Tuy phải xếp hàng=줄을 서야 하긴 해도;Tuy quán nhỏ=가게는 작아도] nhưng [đáng đồng tiền=돈이 안 아까워요;lần nào tôi cũng muốn quay lại=늘 또 오고 싶어요;đồ ăn thì khỏi chê=음식은 흠잡을 데가 없어요;nhân viên rất dễ thương=직원들이 정말 친절해요]|[1] [2].

@@ -1,0 +1,18 @@
+# 부부 대화
+1|Em ơi, anh về rồi!|여보, 나 왔어!
+1|Hôm nay anh có mệt không?|오늘 피곤했어요?
+1|Tối nay ăn gì, em?|오늘 저녁 뭐 먹어?
+1|Anh đi đón con chưa?|애 데리러 갔어요?
+1|Tắt đèn ngủ thôi.|불 끄고 자자.
+1|Anh lại quên rồi!|또 까먹었네요!
+1|Em để ý giúp anh nhé.|당신이 신경 좀 써 줘.
+2|Anh nói là phụ em mà giờ nằm đó xem tivi.|도와준다더니 누워서 텔레비전만 보고 있네요.
+2|Mình đi đâu đó chỉ hai vợ chồng thôi nhé.|우리 둘이서만 어디 좀 다녀오자.
+2|Tháng này mình tiêu lố rồi đấy.|우리 이번 달 돈 너무 많이 썼어요.
+2|Anh ngáy to quá, em không ngủ được.|코를 너무 골아서 잠을 못 자겠어요.
+2|Em nấu món gì cũng ngon hết.|당신이 해 주는 건 다 맛있어.
+3|Cưới nhau mười năm rồi mà anh vẫn chưa nhớ em không ăn hành.|결혼한 지 십 년인데 아직도 내가 파 안 먹는 걸 몰라요.
+3|Có giận nhau thế nào thì cũng phải ăn cơm chung một mâm nhé.|아무리 화가 나도 밥은 꼭 한 상에서 같이 먹자.
+1|Anh [đi mua sữa=우유 좀 사다;trông con=애 좀 봐;xoa lưng cho em=등 좀 주물러;sửa cái ghế này=이 의자 좀 고쳐;đóng cửa sổ=창문 좀 닫아;nói chuyện với con=애하고 얘기 좀 해;gọi cho mẹ em=우리 엄마한테 전화 좀 해;mang đồ vào=짐 좀 들여;pha trà=차 좀 타;thay bóng đèn=전구 좀 갈아] nhé.|여보, [1] 줘요.
+1|[Tối nay=오늘 저녁에;Mai=내일;Cuối tuần=주말에] [em về muộn nhé=나 늦게 들어와요;mẹ anh sang chơi=어머님이 오세요;mình ăn ngoài đi=우리 외식해요;con có buổi họp phụ huynh=학부모 회의가 있어요;anh trông con nhé=당신이 애 좀 봐요;em đi với bạn=나 친구 만나러 가요]|[1] [2].
+2|[Từ nay=이제부터;Tháng sau=다음 달부터] [việc nhà mình chia đôi nhé=집안일은 반반씩 해요;mình tiết kiệm hơn nhé=우리 더 아껴 써요;anh bỏ thuốc đi=담배 끊어요;tối nào cũng đi bộ nhé=매일 저녁 같이 걸어요;đừng mang việc về nhà nữa=집에 일거리 가져오지 마요;mình cho con học bơi nhé=애한테 수영을 가르쳐요]|[1] [2].

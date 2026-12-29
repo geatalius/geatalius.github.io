@@ -1,0 +1,39 @@
+# 식당에서 주문하기
+1|Em ơi!|여기요!
+1|Cho tôi xem thực đơn.|메뉴판 좀 보여 주세요.
+1|Anh đi mấy người ạ?|몇 분이세요?
+1|Tôi đã đặt bàn rồi.|예약했어요.
+1|Còn bàn trống không?|자리 있어요?
+1|Phải đợi bao lâu?|얼마나 기다려야 해요?
+1|Tôi gọi món nhé.|주문할게요.
+1|Món nào ngon nhất ở đây?|여기서 뭐가 제일 맛있어요?
+1|Món này là món gì?|이건 무슨 요리예요?
+1|Món này có cay không?|이거 매워요?
+1|Cho tôi món giống bàn kia.|저 테이블하고 같은 걸로 주세요.
+1|Tôi chưa chọn xong.|아직 못 골랐어요.
+1|Trước mắt vậy thôi.|일단 그렇게만 주세요.
+1|Chúng tôi gọi thêm sau nhé.|나중에 더 시킬게요.
+1|Có thực đơn tiếng Hàn không?|한국어 메뉴판 있어요?
+1|Có món gì cho trẻ em không?|아이가 먹을 만한 거 있어요?
+2|Em gợi ý giúp anh vài món được không?|몇 가지 추천해 줄래요?
+2|Hai người thì gọi mấy món là vừa?|둘이서 몇 가지 시키면 적당해요?
+2|Phần này đủ cho mấy người ăn?|이건 몇 인분이에요?
+2|Món này hôm nay hết rồi ạ.|이 메뉴는 오늘 다 떨어졌어요.
+2|Vậy đổi sang món khác giúp tôi.|그럼 다른 걸로 바꿔 주세요.
+2|Quán này nổi tiếng nhất là món gì?|이 집은 뭐가 제일 유명해요?
+3|Lần đầu tôi ăn món này, ăn thế nào mới đúng cách?|이 음식은 처음인데 어떻게 먹어야 제대로 먹는 거예요?
+3|Tôi ăn được cay nhưng đừng cay quá, vừa vừa thôi nhé.|매운 거 먹긴 하는데 너무 맵게는 말고 적당히 해 주세요.
+1|Cho tôi [@order].|[1] 주세요.
+1|Cho tôi thêm [@drink].|[1] 더 주세요.
+1|Quán mình có [@dish] không?|여기 [1] 있어요?
+1|Cho tôi bàn [cho hai người=두 명;cho bốn người=네 명;cho sáu người=여섯 명;gần cửa sổ=창가;ngoài trời=야외;yên tĩnh=조용한;không hút thuốc=금연;trong phòng máy lạnh=에어컨 있는 방] nhé.|[1] 자리로 주세요.
+1|[Đừng cho=;Không cho=] [hành=파;ngò=고수;ớt=고추;đường=설탕;đá=얼음;bột ngọt=조미료;tỏi=마늘;đậu phộng=땅콩] nhé.|[2]{은} 넣지 마세요.
+1|Cho [ít đường=설탕 조금만;ít đá=얼음 조금만;nhiều rau=채소 많이;nhiều ớt=고추 많이;thêm trứng=달걀 추가로;nước lèo riêng=국물 따로] giúp tôi.|[1] 넣어 주세요.|5
+2|[Tôi=저는;Vợ tôi=제 아내는;Con tôi=우리 애는;Bạn tôi=제 친구는] [bị dị ứng tôm=새우 알레르기가 있어요;không ăn được cay=매운 걸 못 먹어요;không ăn thịt bò=소고기를 안 먹어요;đang ăn chay=채식을 하고 있어요;bị dị ứng đậu phộng=땅콩 알레르기가 있어요;không ăn ngò=고수를 안 먹어요;không uống rượu=술을 안 마셔요;không ăn hải sản=해산물을 안 먹어요]|[1] [2].|56
+2|Tôi muốn đặt bàn cho [@num] người [tối nay=오늘 저녁;trưa mai=내일 점심;tối thứ Bảy=토요일 저녁;bảy giờ tối mai=내일 저녁 일곱 시]|[2] [1] 명 예약하고 싶어요.|44
+2|Bạn tôi khen [@dish] ở đây [ngon lắm=아주 맛있다;rẻ mà ngon=싸고 맛있다;ngon nhất khu này=이 동네에서 제일 맛있다]|친구가 여기 [1]{이} [2]고 했어요.|40
+3|Nếu món này nấu lâu thì đổi giúp tôi món nào nhanh hơn.|이게 오래 걸리면 더 빨리 되는 걸로 바꿔 주세요.
+3|Nếu phần này lớn quá thì cho tôi nửa phần thôi.|이게 양이 너무 많으면 반만 주세요.
+3|Nếu hết món này thì em tư vấn món khác giúp nhé.|이게 다 떨어졌으면 다른 메뉴를 추천해 주세요.
+1|Cho tôi một phần [@dish] mang về.|[1] 하나 포장해 주세요.
+1|Cho bàn này [@drink] nhé.|이 테이블에 [1] 주세요.

@@ -1,0 +1,14 @@
+# 지금 하고 있는 일
+1|Anh đang làm gì đấy?|지금 뭐 하고 있어요?
+1|Không làm gì cả.|아무것도 안 해요.
+1|Tôi sắp xong rồi.|거의 다 했어요.
+1|Đang bận à?|바빠요?
+1|Có làm phiền anh không?|방해되는 거 아니에요?
+2|Đợi tôi làm nốt cái này đã.|이것만 마저 하고요.
+2|Đang làm dở, chưa dừng được.|하던 중이라 멈출 수가 없어요.
+3|Đang dở tay mà ai cũng gọi, chẳng tập trung được gì.|한창 하는 중인데 다들 불러서 집중을 못 하겠어요.
+1|Tôi đang [@ing].|저는 [1]고 있어요.
+1|[Vợ tôi=아내는;Mẹ tôi=엄마는;Anh ấy=그 사람은;Chị Lan=란 언니는;Bố tôi=아빠는;Bạn tôi=친구는] đang [nấu cơm=밥하고;ngủ=자고;xem tivi=텔레비전 보고;làm việc=일하고;tắm=씻고;đi chợ=장 보고;nói chuyện điện thoại=통화하고;tưới cây=화분에 물 주고;đọc báo=신문 읽고;rửa xe=세차하고]|[1] [2] 있어요.
+2|Lúc anh gọi, tôi đang [@ing].|전화했을 때 저는 [1]고 있었어요.
+2|Mải [@ing] nên tôi không nghe máy.|[1]느라 전화를 못 받았어요.
+2|Tôi đang [@ing], lát nữa nói chuyện nhé.|지금 [1]고 있으니까 이따 얘기해요.

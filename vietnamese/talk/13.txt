@@ -1,0 +1,29 @@
+# 카페에서
+1|Anh uống gì ạ?|뭐 드시겠어요?
+1|Uống ở đây hay mang về ạ?|드시고 가세요, 가져가세요?
+1|Tôi mang về.|가져갈게요.
+1|Tôi uống ở đây.|마시고 갈게요.
+1|Cỡ lớn hay cỡ nhỏ ạ?|큰 걸로 드려요, 작은 걸로 드려요?
+1|Cho tôi cỡ vừa.|중간 크기로 주세요.
+1|Mật khẩu wifi là gì?|와이파이 비밀번호가 뭐예요?
+1|Chỗ này có ai ngồi chưa?|여기 자리 있어요?
+1|Quán này yên tĩnh thật.|이 카페 참 조용하네요.
+1|Ở đây có ổ cắm điện không?|여기 콘센트 있어요?
+1|Cà phê đậm quá!|커피가 너무 진해요!
+1|Tôi không uống được cà phê.|저는 커피를 못 마셔요.
+2|Cà phê sữa đá Việt Nam uống một lần là nghiện.|베트남 연유커피는 한번 마시면 중독돼요.
+2|Uống cà phê buổi tối là tôi mất ngủ ngay.|저녁에 커피를 마시면 바로 잠을 못 자요.
+2|Đổi giúp tôi sang loại không đá nhé.|얼음 없는 걸로 바꿔 주세요.
+2|Ngồi ngoài ban công ngắm phố thích thật.|발코니에 앉아 거리를 구경하니까 참 좋네요.
+2|Mình ngồi đây làm việc cả buổi cũng được.|여기서는 한참 앉아 일해도 돼요.
+3|Người Việt đi cà phê không chỉ để uống mà chủ yếu là để trò chuyện.|베트남 사람들은 커피를 마시러만 가는 게 아니라 주로 얘기하러 카페에 가요.
+3|Quán này mới mở mà lúc nào cũng đông, chắc nhờ mấy bạn trẻ chụp ảnh đăng lên mạng.|새로 연 카페인데 늘 붐비네요, 젊은 사람들이 사진 찍어 올려서 그런가 봐요.
+1|[Cho tôi=;Làm cho tôi=;Bán cho tôi=] [@drink] nhé.|[2] 주세요.|56
+1|[Cho em=저는;Bạn tôi thì cho=친구는;Tôi thì lấy=저는] [cà phê sữa=연유커피;trà chanh=레몬차;trà sữa=밀크티;nước ép dưa hấu=수박 주스;sô cô la nóng=핫초코;trà gừng=생강차;sữa chua=요구르트;bạc xỉu=박씨우]|[1] [2]{로} 할게요.|44
+1|Cho tôi thêm [một miếng bánh kem=케이크 한 조각;một cái bánh sừng bò=크루아상 하나;ống hút=빨대;sữa đặc=연유;đá=얼음;đường=설탕;một ly nước lọc=물 한 잔]|[1] 더 주세요.
+2|[Cà phê ở đây=여기 커피는;Trà ở đây=여기 차는;Bánh ở đây=여기 빵은;Nước ép ở đây=여기 주스는] [ngon mà rẻ=맛있고 싸요;hơi ngọt với tôi=저한테 좀 달아요;ngon hơn quán hôm trước=저번 가게보다 맛있어요;không ngon như lời đồn=소문만큼 맛있지는 않아요;được nhiều người khen=칭찬하는 사람이 많아요;đắt quá=너무 비싸요]|[1] [2].|48
+2|Tôi hay đến quán này để [làm việc=일하러;học bài=공부하러;gặp khách=손님을 만나러;đọc sách=책 읽으러;tán gẫu với bạn=친구랑 수다 떨러;nghe nhạc=음악 들으러]|저는 이 카페에 [1] 자주 와요.
+2|[Ở đây nóng quá=여기 너무 더운데;Ở đây ồn quá=여기 너무 시끄러운데;Chỗ này chật quá=여기 너무 좁은데], mình [lên tầng hai=이 층으로 올라갈;ngồi gần cửa sổ=창가에 앉을;đổi bàn khác=다른 자리로 옮길;sang quán khác=다른 카페로 갈] nhé?|[1] [2]까요?
+3|Ngày nào không có cà phê là tôi thấy thiếu thiếu gì đó.|커피 없는 날이면 뭔가 허전해요.
+3|Uống ly cà phê đầu tiên xong tôi mới bắt đầu làm việc được.|첫 커피를 마시고 나야 일을 시작할 수 있어요.
+3|Ngồi cà phê một mình là tôi lại nhớ nhà.|혼자 카페에 앉아 있으면 고향 생각이 나요.

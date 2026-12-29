@@ -1,0 +1,29 @@
+# 친구와 수다
+1|Có chuyện gì vui thế?|무슨 좋은 일 있어요?
+1|Kể tôi nghe với!|나한테도 얘기해 줘요!
+1|Bí mật nhé!|비밀이에요!
+1|Đừng nói với ai nhé.|아무한테도 말하지 마요.
+1|Buồn cười quá!|너무 웃겨요!
+1|Mày đùa à?|너 지금 장난해?
+1|Biết gì chưa?|그 얘기 들었어?
+1|Chán quá, làm gì bây giờ?|심심한데 뭐 하지?
+1|Tao cũng thế!|나도 그래!
+1|Kệ nó đi.|그냥 내버려 둬.
+1|Đừng có xạo!|거짓말하지 마!
+1|Thôi đi ông!|됐거든!
+1|Mày rảnh quá ha!|너 진짜 할 일 없구나!
+1|Cho mượn điện thoại chút.|휴대폰 좀 빌려줘.
+2|Nghe đồn hai người đó đang quen nhau.|소문에 그 둘이 사귄대.
+2|Lâu lắm rồi mới cười nhiều như vậy.|이렇게 많이 웃은 거 정말 오랜만이야.
+2|Mày nói câu đó lần thứ mấy rồi?|너 그 말 몇 번째야?
+2|Có gì thì cứ nói thẳng ra, đừng vòng vo.|할 말 있으면 빙빙 돌리지 말고 바로 말해.
+2|Hồi đi học hai đứa mình quậy nhất lớp.|학교 다닐 때 우리 둘이 반에서 제일 말썽이었지.
+2|Hôm qua gặp chuyện quê muốn chết.|어제 창피해 죽을 뻔했어.
+3|Bạn bè lâu năm là vậy, ít gặp nhưng gặp là nói không hết chuyện.|오랜 친구란 게 그래, 자주 못 봐도 만나면 할 얘기가 끝이 없어.
+3|Lúc vui thì đông đủ, lúc khó mới biết ai là bạn thật.|좋을 땐 다들 모이지만 힘들 때 비로소 진짜 친구를 알게 돼.
+3|Mày cứ lo xa, chuyện chưa tới mà đã mất ngủ rồi.|넌 걱정이 너무 많아, 일어나지도 않은 일로 벌써 잠을 설치고.
+1|Mày [ăn gì chưa=밥 먹었어;đang ở đâu=어디야;làm gì đấy=뭐 해;về chưa=집에 갔어;sao thế=왜 그래;mua cái này ở đâu=이거 어디서 샀어;ngủ chưa=자;đi với tao không=나랑 같이 갈래;có tiền lẻ không=잔돈 있어]?|너 [1]?
+1|[Con Lan=란은;Thằng Nam=남은;Bạn cùng phòng tao=내 룸메이트는] [vui tính lắm=진짜 재밌어;ngủ suốt ngày=하루 종일 잠만 자;nói nhiều lắm=말이 엄청 많아;mới cắt tóc=머리 잘랐어;sắp cưới rồi=곧 결혼해;dạo này lạ lắm=요즘 좀 이상해;học giỏi nhất lớp=반에서 공부를 제일 잘해]|[1] [2].
+2|[Hôm qua=어제;Sáng nay=오늘 아침에;Tuần trước=지난주에] tao [gặp lại bạn cũ=옛 친구를 만났어;suýt bị xe đụng=차에 치일 뻔했어;mơ thấy mày=네 꿈 꿨어;làm rơi điện thoại=휴대폰을 떨어뜨렸어;gặp chuyện buồn cười lắm=진짜 웃긴 일이 있었어;gặp thầy giáo cũ=옛날 선생님을 만났어;bị mẹ mắng một trận=엄마한테 한바탕 혼났어]|[1] [2].
+2|Tao [nói thật=진짜로 하는 말인데;nói nghe nè=있잖아], [mày nên nghỉ ngơi đi=너 좀 쉬어야 돼;thằng đó không tốt đâu=그 자식 별로야;tao hết tiền rồi=나 돈 다 떨어졌어;tao thích một người rồi=나 좋아하는 사람 생겼어;tao sắp đổi việc=나 곧 직장 옮겨;quán đó dở lắm=그 집 진짜 맛없어]|[1], [2].
+3|[Đã là bạn=친구 사이에;Chơi với nhau bao năm=몇 년을 알고 지냈는데] thì [đừng tính toán chuyện nhỏ=사소한 걸로 따지지 마;có gì cứ nói thẳng=할 말 있으면 바로 해;ngại ngùng làm gì=뭘 그렇게 어색해해;tao còn lạ gì tính mày=내가 네 성격을 모르겠냐]|[1] [2].

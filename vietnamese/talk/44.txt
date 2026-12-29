@@ -1,0 +1,28 @@
+# 생일과 명절
+1|Chúc mừng sinh nhật!|생일 축하해요!
+1|Chúc mừng năm mới!|새해 복 많이 받으세요!
+1|Thổi nến đi!|촛불 꺼요!
+1|Ước gì đi!|소원 빌어요!
+1|Tặng em món quà nhỏ này.|작은 선물이에요, 받아요.
+1|Mở ra xem đi!|열어 봐요!
+1|Đẹp quá, cảm ơn anh!|정말 예쁘다, 고마워요!
+1|Lì xì cho con nè!|자, 세뱃돈이다!
+1|Tết này anh có về quê không?|이번 설에 고향 가요?
+1|Giáng sinh vui vẻ!|메리 크리스마스!
+1|Chúc mừng đám cưới hai bạn!|두 분 결혼 축하해요!
+1|Xin chia buồn cùng gia đình.|삼가 조의를 표합니다.
+2|Tết mà không có bánh chưng thì thiếu thiếu.|설에 바인쯩이 없으면 뭔가 허전해요.
+2|Đường phố Sài Gòn ngày Tết vắng tanh.|설날의 사이공 거리는 텅 비어 있어요.
+2|Mấy hôm Tết ăn nhiều quá, lên ba ký rồi.|설 연휴에 너무 많이 먹어서 삼 킬로 쪘어요.
+2|Đi đám cưới thì mừng bao nhiêu là vừa?|결혼식 축의금은 얼마가 적당해요?
+2|Cả nhà giấu làm tiệc bất ngờ, tôi cảm động quá.|온 가족이 몰래 깜짝 파티를 해 줘서 감동했어요.
+2|Trung thu ở Việt Nam là ngày của trẻ con.|베트남에서 추석은 아이들의 날이에요.
+3|Tết đến, hỏi gì thì hỏi chứ đừng hỏi lương với chuyện lấy chồng.|설에 뭘 물어봐도 좋은데 월급이랑 결혼 얘기만은 묻지 마세요.
+3|Đi làm xa cả năm, chỉ mong đến Tết về ăn bữa cơm với bố mẹ.|일 년 내내 타지에서 일하면서 설에 부모님과 밥 한 끼 먹는 날만 기다려요.
+1|Chúc [anh=;chị=;ông bà=할아버지 할머니;cả nhà=온 가족] [nhiều sức khỏe=건강하세요;luôn hạnh phúc=늘 행복하세요;vạn sự như ý=모든 일이 뜻대로 되길 바라요;làm ăn phát đạt=사업 번창하세요;thêm tuổi mới nhiều niềm vui=새로운 한 살도 즐거운 일 가득하세요;gặp nhiều may mắn=행운이 가득하길 바라요]!|[1] [2]!
+1|Chúc mừng [anh lên chức=승진을;em tốt nghiệp=졸업을;chị sinh em bé=출산을;hai bạn đính hôn=약혼을;em thi đậu=합격을;anh mở quán mới=개업을;nhà mới=새집 입주를;anh chị kỷ niệm ngày cưới=결혼기념일을]!|[1] 축하해요!
+1|Tôi mua [hoa=꽃;bánh kem=케이크;rượu vang=와인;nước hoa=향수;áo len=스웨터;đồ chơi=장난감;trái cây=과일;sô cô la=초콜릿] [tặng mẹ=엄마 드리려고;tặng bạn=친구 주려고;tặng vợ=아내 주려고;mang đến bữa tiệc=파티에 가져가려고]|[2] [1]{을} 샀어요.|37
+2|[Sinh nhật=생일에;Tết=설에;Trung thu=추석에;Giáng sinh=크리스마스에] năm nay [anh định làm gì=뭐 할 거예요;mình đi đâu=어디 갈까요;anh có về nhà không=집에 가요;tặng gì cho bố mẹ=부모님께 뭘 드릴까요]?|올해 [1] [2]?
+2|[Trước Tết=설 전에;Mấy ngày cuối năm=연말 며칠 동안] người Việt hay [dọn dẹp nhà cửa=집을 청소해요;gói bánh chưng=바인쯩을 만들어요;mua hoa đào hoa mai=복숭아꽃이나 매화를 사요;sắm quần áo mới=새 옷을 장만해요]|베트남 사람들은 [1] [2].
+2|[Ngày Tết=설날에;Mùng một Tết=설 첫날에] người Việt hay [đi chúc Tết họ hàng=친척들에게 인사하러 다녀요;đi chùa cầu may=절에 가서 복을 빌어요;mừng tuổi trẻ con=아이들에게 세뱃돈을 줘요]|베트남 사람들은 [1] [2].
+3|[Tết ở Hàn Quốc=한국에서는 설에;Tết ở Việt Nam=베트남에서는 설에] [cả nhà sum họp=온 가족이 모여요;đường về quê kẹt xe kinh khủng=고향 가는 길이 엄청 막혀요;không khí rộn ràng lắm=분위기가 아주 들떠요;trẻ con mong nhất là tiền lì xì=아이들은 세뱃돈을 제일 기다려요;nhiều quán đóng cửa=문 닫는 가게가 많아요]|[1] [2].

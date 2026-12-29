@@ -1,0 +1,26 @@
+# 배송과 인터넷 쇼핑
+1|Có hàng của anh đây ạ!|택배 왔습니다!
+1|Tôi ra lấy ngay.|바로 받으러 나갈게요.
+1|Để ở trước cửa giúp tôi.|문 앞에 놔 주세요.
+1|Bao giờ hàng đến?|물건 언제 와요?
+1|Tôi đặt trên mạng đấy.|인터넷에서 주문한 거예요.
+1|Miễn phí vận chuyển à?|무료 배송이에요?
+1|Họ giao nhầm hàng rồi.|물건이 잘못 왔어요.
+1|Tôi muốn trả hàng.|반품하고 싶어요.
+1|Gửi cái này đi Hàn Quốc giúp tôi.|이거 한국으로 보내 주세요.
+1|Mất mấy ngày thì tới?|도착하는 데 며칠 걸려요?
+1|Tôi trả tiền khi nhận hàng nhé.|물건 받을 때 돈 낼게요.
+2|Tôi không có nhà, gửi bảo vệ giúp tôi nhé.|집에 없으니까 경비실에 맡겨 주세요.
+2|Hàng nhận được khác hẳn trong hình.|받은 물건이 사진이랑 완전히 달라요.
+2|Kiểm tra hàng rồi hãy trả tiền.|물건을 확인하고 돈을 내세요.
+2|Đọc đánh giá của người mua trước rồi hãy đặt.|먼저 산 사람들 후기를 읽고 주문하세요.
+2|Shipper gọi mà tôi không nghe máy kịp.|배달 기사가 전화했는데 못 받았어요.
+2|Săn được mã giảm giá năm mươi phần trăm luôn!|오십 퍼센트 할인 쿠폰을 건졌어요!
+3|Mới lướt điện thoại có mười phút mà đã chốt ba đơn hàng.|휴대폰을 십 분밖에 안 봤는데 벌써 세 개나 주문했어요.
+3|Người bán bảo do bên vận chuyển, bên vận chuyển lại bảo do người bán.|판매자는 택배사 탓이라고 하고 택배사는 또 판매자 탓이라고 해요.
+1|Tôi mới đặt [một đôi giày=신발 한 켤레;một cái áo=셔츠 하나;mấy quyển sách=책 몇 권;một cái nồi=냄비 하나;quà cho mẹ=엄마 선물;đồ chơi cho con=아이 장난감;một cái quạt=선풍기 한 대;ốp điện thoại=휴대폰 케이스;mỹ phẩm=화장품;một cái ghế=의자 하나] [trên mạng=인터넷에서;hôm qua=어제;với giá rẻ=싸게]|[2] [1] 주문했어요.
+1|Hàng [đến rồi=왔어요;chưa đến=아직 안 왔어요;bị vỡ rồi=깨졌어요;bị thiếu một món=하나가 빠졌어요;đang trên đường giao=배송 중이에요;bị trả lại rồi=반송됐어요;giao nhanh thật=정말 빨리 왔어요;đóng gói kỹ lắm=포장이 아주 꼼꼼해요]|물건이 [1].
+2|Tôi muốn gửi [bưu kiện này=이 소포를;tài liệu này=이 서류를;thùng đồ này=이 상자를;tấm thiệp này=이 엽서를;ít quà=선물을 좀] [đi Hàn Quốc=한국으로;đi Hà Nội=하노이로;bằng đường hàng không=항공편으로;gửi nhanh=빠른우편으로;cho gia đình=가족한테]|[2] [1] 보내고 싶어요.|40
+2|[Nếu hàng bị lỗi=물건에 문제가 있으면;Nếu không vừa=안 맞으면;Nếu giao trễ=배송이 늦으면;Nếu tôi không thích=마음에 안 들면] thì [đổi được không=바꿀 수 있어요;hoàn tiền thế nào=환불은 어떻게 해요;ai chịu phí gửi lại=반송비는 누가 내요;phải báo trong mấy ngày=며칠 안에 말해야 해요]?|[1] [2]?|14
+2|[Shop này=이 가게는;Người bán này=이 판매자는] [trả lời nhanh lắm=답장이 아주 빨라요;bán đúng giá=정가에 팔아요;đóng gói cẩn thận=꼼꼼하게 포장해 줘요;giao hàng chậm lắm=배송이 너무 느려요;đáng tin cậy=믿을 만해요;hay có khuyến mãi=할인을 자주 해요]|[1] [2].
+3|[Mua hàng trên mạng=인터넷 쇼핑은;Mua đồ qua livestream=라이브 방송으로 사는 건] [tiện thật nhưng dễ mua quá tay=편하긴 한데 과소비하기 쉬워요;thì phải xem kỹ mục đánh giá=후기를 꼼꼼히 봐야 해요;thì đừng ham rẻ quá=싸다고 무조건 사면 안 돼요;mà gặp chỗ uy tín thì khỏe lắm=믿을 만한 곳을 만나면 정말 편해요]|[1] [2].

@@ -1,0 +1,26 @@
+# 취미와 운동
+1|Lúc rảnh anh làm gì?|한가할 때 뭐 하세요?
+1|Sở thích của anh là gì?|취미가 뭐예요?
+1|Tôi thích nấu ăn.|저는 요리하는 걸 좋아해요.
+1|Anh có chơi thể thao không?|운동하세요?
+1|Tôi đang giảm cân.|저 다이어트 중이에요.
+1|Ai thắng rồi?|누가 이겼어요?
+1|Vào rồi!|골이다!
+1|Việt Nam vô địch!|베트남이 우승이다!
+1|Đội nào đang dẫn?|어느 팀이 이기고 있어요?
+1|Mệt muốn đứt hơi!|숨차 죽겠어요!
+1|Khởi động trước đã.|먼저 준비 운동부터 해요.
+2|Mới tập ngày đầu mà cả người đau nhức.|운동 첫날인데 온몸이 쑤셔요.
+2|Đăng ký phòng tập rồi mà đi được có hai buổi.|헬스장 등록해 놓고 두 번밖에 안 갔어요.
+2|Đêm nay có trận chung kết, ra quán xem cho vui.|오늘 밤에 결승전 있는데 가게 가서 신나게 봐요.
+2|Tôi mới tập chơi đàn ghi ta, tay phồng hết cả lên.|기타 배운 지 얼마 안 돼서 손에 물집이 다 잡혔어요.
+2|Cuối tuần đi câu cá, cả ngày chẳng được con nào.|주말에 낚시 갔는데 하루 종일 한 마리도 못 잡았어요.
+3|Việt Nam mà thắng là cả thành phố đổ ra đường ăn mừng.|베트남이 이기면 온 도시 사람들이 거리로 쏟아져 나와 축하해요.
+3|Trồng cây tưởng dễ mà tôi trồng cây nào chết cây đó.|식물 키우는 게 쉬운 줄 알았는데 저는 키우는 족족 죽여요.
+3|Có một sở thích riêng thì áp lực công việc cũng nhẹ đi.|나만의 취미가 하나 있으면 일 스트레스도 덜해져요.
+1|Tôi thích [đá bóng=축구하는;bơi lội=수영하는;chạy bộ=달리기하는;leo núi=등산하는;chơi cầu lông=배드민턴 치는;tập yoga=요가하는;chơi game=게임하는;chụp ảnh=사진 찍는;đọc truyện tranh=만화책 읽는;nghe nhạc=음악 듣는;trồng cây=식물 키우는;hát karaoke=노래방 가는;xem bóng đá=축구 보는;làm bánh=빵 만드는] [lắm=정말;nhất=제일]|저는 [1] 걸 [2] 좋아해요.
+1|Anh biết [bơi=수영할;chơi đàn ghi ta=기타 칠;chơi cờ tướng=장기 둘;đi xe đạp=자전거 탈;chơi piano=피아노 칠;nhảy=춤출;chơi bóng bàn=탁구 칠;đánh bài=카드놀이 할] không?|[1] 줄 알아요?
+1|[Sáng nào=매일 아침;Tối nào=매일 저녁;Cuối tuần nào=주말마다] tôi cũng [chạy bộ=달리기를 해요;đi bơi=수영하러 가요;tập gym=헬스를 해요;đi xe đạp=자전거를 타요;chơi tennis=테니스를 쳐요;tập yoga=요가를 해요;đánh cầu lông=배드민턴을 쳐요]|[1] [2].
+2|Tôi [tập gym=헬스한;học đàn=악기 배운;học vẽ=그림 배운;chạy bộ=달리기 시작한;chơi golf=골프 친;học bơi=수영 배운] được [một tháng=한 달;nửa năm=반년;hai năm=이 년;mấy hôm=며칠] rồi mà [vẫn chưa giỏi=아직 잘 못해요;thấy vui lắm=정말 재미있어요;càng ngày càng mê=갈수록 빠져들어요]|[1] 지 [2] 됐는데 [3].|60
+2|[Trận hôm qua=어제 경기는;Trận chung kết=결승전은;Hiệp hai=후반전은] [hồi hộp quá=정말 조마조마했어요;hơi chán=좀 지루했어요;hay không chê vào đâu được=흠잡을 데 없이 재미있었어요;thua đáng tiếc quá=너무 아깝게 졌어요;thắng sát nút=아슬아슬하게 이겼어요]|[1] [2].
+3|[Tập thể dục đều đặn=꾸준히 운동하는 건;Học một thứ mới khi đã lớn tuổi=나이 들어 새로운 걸 배우는 건;Leo núi=등산은] [khó nhất là lúc bắt đầu=시작할 때가 제일 힘들어요;giúp đầu óc minh mẫn hơn=머리를 맑게 해 줘요;không cần giỏi, chỉ cần đều=잘할 필요 없이 꾸준하면 돼요;mệt mà sảng khoái lắm=힘들어도 정말 상쾌해요]|[1] [2].

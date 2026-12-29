@@ -1,0 +1,37 @@
+# 생활 속 이런저런 이야기
+3|Hôm nay xếp hàng mua cà phê mà gặp lại thầy giáo cũ, mừng quá trời.|오늘 커피 사려고 줄 섰다가 옛 선생님을 만나서 얼마나 반가웠는지 몰라요.
+3|Tôi vừa rửa xe xong là trời đổ mưa, lần nào cũng thế.|세차만 하면 꼭 비가 와요, 매번 그래요.
+3|Bỏ điện thoại vào túi quần rồi đi tìm khắp nhà cả buổi.|휴대폰을 바지 주머니에 넣어 놓고 온 집 안을 한참 찾았어요.
+3|Đi thang máy mà ai cũng im lặng nhìn số tầng, buồn cười ghê.|엘리베이터에서 다들 말없이 층수만 쳐다보는 게 참 웃겨요.
+3|Hàng xóm mới dọn đến mang cho một đĩa bánh, dễ thương ghê.|새로 이사 온 이웃이 빵을 한 접시 갖다줬는데 참 정겹더라고요.
+3|Quán bún đầu hẻm nghỉ bán, cả xóm ai cũng tiếc.|골목 어귀 국숫집이 문을 닫아서 온 동네가 아쉬워해요.
+3|Tôi nhờ con dạy dùng điện thoại, nó thở dài mấy lần.|아이한테 휴대폰 쓰는 법을 물어봤더니 한숨을 몇 번이나 쉬더라고요.
+3|Đang ngủ ngon thì có người gọi nhầm số lúc ba giờ sáng.|잘 자고 있는데 새벽 세 시에 누가 전화를 잘못 걸었어요.
+3|Mua cái máy tập về được đúng một tuần, giờ thành chỗ phơi quần áo.|운동 기구를 사서 딱 일주일 썼는데 이제는 빨래 건조대가 됐어요.
+3|Sáng nào ông cụ dưới nhà cũng pha trà mời tôi một chén.|아래층 할아버지가 아침마다 차를 끓여서 한 잔 권하세요.
+3|Lúc cần thì chẳng thấy taxi đâu, lúc không cần thì đầy đường.|필요할 땐 택시가 안 보이다가 필요 없을 땐 길에 가득해요.
+3|Tôi đi nhầm vào phòng họp của công ty khác mà ngồi mười phút mới biết.|다른 회사 회의실에 잘못 들어가서 십 분이나 앉아 있다가 알았어요.
+3|Con hỏi sao mặt trăng đi theo mình, tôi chẳng biết trả lời thế nào.|애가 달이 왜 우리를 따라오냐고 묻는데 뭐라고 대답해야 할지 모르겠더라고요.
+3|Đặt món trên mạng nhìn to lắm, giao tới bé xíu.|인터넷 사진으론 엄청 커 보였는데 받아 보니 조그매요.
+3|Hôm qua cúp điện, cả nhà thắp nến ngồi kể chuyện, vậy mà vui.|어제 정전이 돼서 온 가족이 촛불 켜고 얘기했는데 그게 또 재미있었어요.
+3|Khách sắp đến mà cơm quên bấm nút nấu, tôi muốn khóc luôn.|손님이 곧 오는데 밥솥 버튼을 안 눌러서 울고 싶었어요.
+3|Tôi khen con bé hàng xóm hát hay, thế là nó hát cả buổi chiều.|옆집 꼬마한테 노래 잘한다고 했더니 오후 내내 노래를 부르더라고요.
+3|Trời nóng quá nên cả nhà kéo nhau vào siêu thị hóng máy lạnh.|너무 더워서 온 가족이 에어컨 바람 쐬러 마트에 갔어요.
+3|Đi cắt tóc về mà vợ không nhận ra, tôi buồn cả tối.|머리를 자르고 왔는데 아내가 못 알아봐서 저녁 내내 서운했어요.
+3|Bà bán rau nhớ mặt tôi, hôm nào cũng cho thêm mấy cọng hành.|채소 파는 할머니가 제 얼굴을 기억하고 늘 파를 몇 줄기 더 주세요.
+2|Mưa xong đường mát hẳn, đi dạo thích ghê.|비가 그치니 길이 시원해져서 산책하기 좋네요.
+2|Quên mang khẩu trang nên bụi đầy mặt.|마스크를 안 가져와서 얼굴이 먼지투성이예요.
+2|Ghế này ngồi êm quá, chẳng muốn đứng dậy.|이 의자는 너무 편해서 일어나기가 싫어요.
+2|Ai lại để vỏ chuối ở đây, suýt nữa tôi té.|누가 여기 바나나 껍질을 뒀어요, 넘어질 뻔했잖아요.
+2|Giày mới đi đau chân muốn chết.|새 신발이라 발이 아파 죽겠어요.
+2|Tôi ngủ gật trên xe buýt nên đi quá trạm.|버스에서 졸다가 정류장을 지나쳤어요.
+2|Nước hoa ai mà thơm thế?|누구 향수인데 이렇게 향이 좋아요?
+2|Cái này trông thì khó mà làm lại dễ.|이건 어려워 보여도 해 보면 쉬워요.
+2|Hai đứa nhỏ giành nhau cái điều khiển.|애 둘이 리모컨 때문에 싸워요.
+2|Hết chỗ ngồi rồi, đứng chút vậy.|자리가 없네요, 잠깐 서 있죠 뭐.
+2|Tôi mới dọn tủ, bỏ được ba bao đồ cũ.|옷장을 정리해서 헌 옷을 세 자루나 버렸어요.
+2|Tiếng nhạc ở đâu mà hay thế?|어디서 이렇게 좋은 음악이 나오지?
+2|Vừa nhắc đến là xuất hiện liền!|호랑이도 제 말 하면 온다더니!
+2|Cười nhiều quá đau cả bụng.|너무 웃어서 배가 다 아파요.
+2|Hắt xì hoài, chắc ai đang nhắc tôi.|자꾸 재채기가 나네, 누가 내 얘기 하나 봐요.
+2|Trời ơi, tôi mặc áo ngược mà không ai nói!|세상에, 옷을 뒤집어 입었는데 아무도 말을 안 해 줬어요!

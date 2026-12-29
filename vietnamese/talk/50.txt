@@ -1,0 +1,19 @@
+# 부탁하기
+1|Giúp tôi với!|좀 도와주세요!
+1|Anh giúp tôi một chút được không?|잠깐 도와주실 수 있어요?
+1|Nhờ anh nhé.|부탁할게요.
+1|Tôi làm được, cảm ơn.|제가 할 수 있어요, 고마워요.
+2|Tôi nhờ anh một việc hơi khó nói.|말하기 좀 어려운 부탁이 있어요.
+2|Nếu không phiền thì cho tôi đi nhờ xe với.|괜찮으시면 차 좀 얻어 탈 수 있을까요?
+2|Việc này một mình tôi làm không xuể.|이건 저 혼자서는 다 못 해요.
+3|Tôi biết anh bận, nhưng ngoài anh ra tôi không biết nhờ ai.|바쁘신 줄 알지만 당신 말고는 부탁할 사람이 없어요.
+3|Lần trước anh giúp tôi rồi, lần này lại phải làm phiền nữa, ngại quá.|지난번에도 도와주셨는데 또 신세를 지게 돼서 정말 죄송해요.
+1|[Anh=;Phiền chị=죄송하지만;Em ơi=저기요] [@please] giúp tôi nhé.|[1] [2] 주세요.|89
+1|Anh [@please] giúp tôi được không?|[1] 줄 수 있어요?
+1|Cho tôi mượn [@item] một chút.|[1] 좀 잠깐 빌려주세요.
+1|Tôi quên mang [@bring] rồi.|[1]{을} 안 가져왔어요.
+1|Để tôi [xách=들어;làm=해;mở=열어;dịch=통역해;gọi=전화해;kiểm tra=확인해;đi mua=사다;chụp=찍어;chở anh về=집까지 태워;chỉ đường=길을 알려;giải thích=설명해;trả lời=대답해] cho.|제가 [1] 드릴게요.
+2|Tiện thể [mua giúp tôi ly cà phê=커피 한 잔 사다;đổ rác giúp nhé=쓰레기 좀 버려;gửi thư này giúp tôi=이 편지 좀 부쳐;lấy hàng giúp tôi=택배 좀 찾아다;hỏi giá giúp tôi=값 좀 물어봐;ghé hiệu thuốc giúp tôi=약국 좀 들러]|가는 김에 [1] 주세요.
+2|[Khi nào xong=끝나면;Khi nào rảnh=시간 날 때;Lát nữa=이따가;Trước khi về=가기 전에] [kiểm tra lại=다시 한번 확인해;sửa cái này=이것 좀 고쳐;dịch câu này=이 문장 좀 번역해;gọi cho Lan=란한테 전화 좀 해;tắt máy lạnh=에어컨 좀 꺼;gửi ảnh cho mẹ=엄마한테 사진 좀 보내;in tờ này=이거 좀 인쇄해;dọn phòng=방 좀 치워] giúp tôi nhé.|[1] [2] 주세요.
+2|Làm ơn đừng [hút thuốc ở đây=여기서 담배 피우;nói to quá=너무 크게 말하;chụp ảnh tôi=저를 사진 찍;đậu xe ở đây=여기에 주차하;kể cho ai=아무한테도 말하;chen hàng=새치기하;ngồi chỗ này=이 자리에 앉;mở cửa=문을 열;xả rác=쓰레기를 버리;gọi tôi sau mười giờ đêm=밤 열 시 넘어서 전화하] ạ.|[1]지 말아 주세요.
+1|Ai [@please] giúp tôi với!|누가 [1] 주세요!

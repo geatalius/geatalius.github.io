@@ -1,0 +1,31 @@
+# 집밥과 요리
+1|Cơm chín rồi, ra ăn thôi!|밥 다 됐어요, 와서 먹어요!
+1|Thơm quá!|냄새 좋다!
+1|Hôm nay ăn gì?|오늘 뭐 먹어요?
+1|Ngon tuyệt!|정말 맛있어요!
+1|Ăn thêm đi.|더 드세요.
+1|Tôi no rồi.|배불러요.
+1|Ăn từ từ thôi, kẻo nghẹn.|천천히 먹어요, 체하겠어요.
+1|Mời cả nhà ăn cơm.|다들 맛있게 드세요.
+1|Coi chừng nóng!|뜨거우니까 조심해요!
+1|Món này nấu thế nào?|이거 어떻게 만들어요?
+1|Nêm thêm chút muối nhé.|소금 좀 더 넣어요.
+1|Cháy rồi kìa!|탄다, 타!
+2|Hơi mặn, cho thêm nước vào đi.|좀 짜네요, 물 더 넣어요.
+2|Tủ lạnh trống trơn, chẳng còn gì để nấu.|냉장고가 텅 비어서 해 먹을 게 없어요.
+2|Lười nấu quá, gọi đồ ăn về nhé?|요리하기 귀찮은데 시켜 먹을까요?
+2|Món này để qua đêm ăn càng ngon.|이건 하룻밤 두면 더 맛있어요.
+2|Canh nguội rồi, để tôi hâm lại.|국이 식었네요, 데워 올게요.
+2|Cho tỏi vào phi thơm trước đã.|먼저 마늘을 넣고 향이 나게 볶아요.
+2|Đậy nắp lại rồi đun lửa nhỏ mười phút.|뚜껑 덮고 약한 불에 십 분 끓여요.
+3|Làm theo đúng công thức mà sao vị chẳng giống mẹ nấu.|레시피대로 했는데 왜 엄마가 해 준 맛이 안 날까요.
+3|Nấu ăn cho người mình thương thì mệt mấy cũng vui.|사랑하는 사람을 위해 요리하면 아무리 힘들어도 즐거워요.
+3|Nước mắm ngon hay dở là quyết định cả món ăn đấy.|느억맘이 맛있냐 아니냐가 요리 전체를 좌우해요.
+1|[Cho tôi=;Lấy giúp tôi=;Đưa tôi=] [đôi đũa=젓가락;cái thìa=숟가락;cái dĩa=포크;cái bát=그릇;cái đĩa=접시;con dao=칼;cái ly=컵;lọ muối=소금;chai nước mắm=느억맘;khăn giấy=냅킨;lọ tiêu=후추;cái nồi=냄비] với.|[2] 좀 주세요.|48
+1|[Tối nay=오늘 저녁에;Trưa nay=오늘 점심에;Cuối tuần=주말에] mình [nấu canh chua=신 국 끓여 먹어요;làm món Hàn=한국 음식 해 먹어요;làm gỏi cuốn=월남쌈 만들어 먹어요;nướng thịt=고기 구워 먹어요;ăn mì gói=라면 먹어요;ăn lẩu ở nhà=집에서 전골 먹어요;nấu cháo=죽 끓여 먹어요] nhé!|[1] [2]!
+1|Món này hơi [mặn=짜;ngọt=달;cay=매워;nhạt=싱거워;chua=셔;dầu mỡ=느끼해;đắng=써]|이거 좀 [1]요.
+1|[Rửa=씻어;Thái nhỏ=잘게 썰어;Gọt=껍질 벗겨] giúp tôi [cà rốt=당근;khoai tây=감자;dưa chuột=오이;củ cải=무] nhé.|[2] 좀 [1] 주세요.
+2|Tôi biết nấu [phở=쌀국수;kim chi=김치;cà ri=카레;canh rong biển=미역국;cơm chiên=볶음밥;bún chả=분짜;thịt kho=고기조림;súp gà=닭고기 수프;chả giò=스프링롤;mì Ý=파스타] nhưng [không ngon lắm=별로 맛은 없어요;hơi mất thời gian=시간이 좀 걸려요]|[1]{을} 만들 줄은 아는데 [2].|36
+2|[Thịt này=이 고기는;Cá này=이 생선은;Rau này=이 채소는;Sữa này=이 우유는] [vẫn còn tươi=아직 싱싱해요;hết hạn rồi=유통기한이 지났어요;có mùi lạ=냄새가 이상해요;tôi mới mua sáng nay=오늘 아침에 샀어요;phải ăn trong hôm nay=오늘 안에 먹어야 해요;nên cất vào tủ lạnh=냉장고에 넣어야 해요]|[1] [2].|40
+2|Trước tiên [đun sôi nước=물을 끓이고;ướp thịt=고기를 재우고;luộc rau=채소를 데치고;chiên trứng=달걀을 부치고;ngâm gạo=쌀을 불리고;băm tỏi=마늘을 다지고], sau đó [cho gia vị vào=양념을 넣어요;để lửa nhỏ=불을 줄여요;nêm nếm lại cho vừa=간을 맞춰요;cho hành vào=파를 넣어요]|먼저 [1], 그다음에 [2].|40
+3|[Muốn nước dùng trong=국물을 맑게 하려면;Muốn món này đậm đà=이 요리를 깊은 맛 나게 하려면] thì [phải kiên nhẫn=느긋하게 해야 해요;ninh lửa nhỏ thật lâu=약한 불에 아주 오래 끓이세요;đừng vội cho muối=소금을 서둘러 넣지 마세요;nhớ hớt bọt thường xuyên=거품을 자주 걷어 내세요]|[1] [2].

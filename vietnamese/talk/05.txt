@@ -1,0 +1,45 @@
+# 대답과 맞장구
+1|Vâng, đúng rồi.|네, 맞아요.
+1|Không, không phải.|아니요, 그게 아니에요.
+1|Được chứ!|그럼요!
+1|Tất nhiên rồi!|당연하죠!
+1|Thật à?|정말요?
+1|Trời ơi!|세상에!
+1|Thế à? Tôi không biết đấy.|그래요? 몰랐어요.
+1|Tôi cũng nghĩ thế.|저도 그렇게 생각해요.
+1|Tôi cũng vậy.|저도요.
+1|Có lẽ vậy.|아마 그럴 거예요.
+1|Tôi không chắc.|잘 모르겠어요.
+1|Chờ một chút nhé.|잠깐만요.
+1|Sao cũng được.|아무래도 괜찮아요.
+1|Tùy anh.|편한 대로 하세요.
+1|Đừng đùa nữa!|농담하지 마세요!
+1|Tôi đùa thôi mà.|농담이에요.
+1|Tốt quá rồi!|정말 잘됐네요!
+1|Tiếc quá!|너무 아쉽네요!
+1|Cố lên!|힘내요!
+1|Bình tĩnh nào.|진정해요.
+1|Thôi được rồi.|알겠어요, 됐어요.
+1|Vậy cũng được.|그것도 괜찮네요.
+1|Rồi sao nữa?|그래서 어떻게 됐어요?
+1|Ai bảo thế?|누가 그래요?
+1|Đợi tôi với!|같이 가요!
+2|Nghe cũng có lý đấy.|듣고 보니 일리가 있네요.
+2|Không thể tin được!|믿을 수가 없어요!
+2|Tôi đã bảo mà!|제가 뭐랬어요!
+2|Để tôi nghĩ đã.|생각 좀 해 볼게요.
+2|Hèn gì!|어쩐지!
+2|Còn tùy tình hình.|상황 봐서요.
+2|Nói thì dễ, làm mới khó.|말은 쉽죠, 하는 게 어렵지.
+2|Tôi hiểu cảm giác của anh.|그 기분 알아요.
+2|Chuyện đó để sau đi.|그 얘긴 나중에 해요.
+2|Ý anh là sao?|무슨 뜻이에요?
+3|Nói thật thì tôi cũng không rành chuyện này lắm.|솔직히 저도 이쪽은 잘 몰라요.
+3|Anh nói cũng đúng, nhưng tôi thấy hơi khác một chút.|그 말도 맞는데, 저는 조금 다르게 생각해요.
+3|Nghe anh nói vậy tôi mới vỡ lẽ ra.|그 말을 듣고 나니까 이제야 이해가 되네요.
+3|Chuyện nhỏ thôi mà, có gì đâu mà phải căng thẳng.|별일도 아닌데 그렇게 심각할 거 없어요.
+1|[Tôi=저는;Chúng tôi=저희는] [đồng ý=찬성이에요;hiểu rồi=이해했어요;chưa biết=아직 몰라요;không cần=필요 없어요;không quan tâm lắm=별로 관심 없어요;nhớ rồi=기억났어요;không thích lắm=별로 안 좋아해요;sẵn sàng rồi=준비됐어요]|[1] [2].|28
+1|Cái này [đẹp=예쁘;ngon=맛있;hay=재미있;rẻ=싸;tiện=편하;lạ=신기하;dễ=쉽] thật!|이거 진짜 [1]네요!
+1|[Đừng lo=걱정 마세요;Yên tâm đi=안심하세요], [tôi làm được mà=제가 할 수 있어요;mọi chuyện sẽ ổn thôi=다 잘될 거예요;còn nhiều thời gian=시간 많아요;có tôi đây rồi=제가 있잖아요;tôi nhớ đường mà=제가 길을 알아요;để đó tôi lo=제가 알아서 할게요]|[1], [2].
+2|Nếu [anh=;chị=;ông=;bà=] [bận=바쁘시;mệt=피곤하시;ngại=불편하시] thì [để hôm khác cũng được=다음에 해도 돼요;không cần cố đâu=무리 안 하셔도 돼요;cứ nói với tôi=저한테 말씀하세요]|[2]면 [3].
+3|[Thật ra=사실은;Nói thẳng ra=솔직히 말해서;Theo tôi thấy=제가 보기엔;Nghĩ lại thì=다시 생각해 보니까] [chuyện đó không quan trọng lắm=그건 별로 중요하지 않아요;anh ấy cũng có lý do riêng=그 사람도 나름 이유가 있어요;mình làm hơi vội=우리가 좀 서둘렀어요;chờ thêm vài hôm thì tốt hơn=며칠 더 기다리는 게 나아요;lỗi là ở cả hai bên=양쪽 다 잘못이 있어요;cách này vẫn dễ nhất=이 방법이 그래도 제일 쉬워요]|[1] [2].|44

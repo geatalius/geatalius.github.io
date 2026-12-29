@@ -1,0 +1,27 @@
+# 장사와 손님맞이
+1|Mời anh chị vào xem ạ!|어서 오세요, 구경하세요!
+1|Anh cần gì ạ?|뭐 찾으세요?
+1|Anh cứ xem thoải mái nhé.|편하게 둘러보세요.
+1|Cái này bán chạy nhất đấy ạ.|이게 제일 잘 나가요.
+1|Hết hàng mất rồi ạ.|다 떨어졌어요.
+1|Của anh đây ạ.|여기 있습니다.
+1|Cảm ơn anh, lần sau ghé nhé!|감사합니다, 또 오세요!
+1|Anh chờ một chút, tôi lấy cho.|잠깐만요, 가져다드릴게요.
+1|Hôm nay quán đông quá!|오늘 손님이 정말 많네요!
+2|Hôm nay ế quá, chưa mở hàng được.|오늘은 장사가 안돼서 아직 개시도 못 했어요.
+2|Khách quen nên tôi tính rẻ cho.|단골이시니까 싸게 드릴게요.
+2|Mới nhập hàng về, chị xem thử nhé.|새로 들어온 물건이에요, 한번 보세요.
+2|Tiền thuê mặt bằng tăng, chắc phải tăng giá chút.|가게 월세가 올라서 값을 좀 올려야 할 것 같아요.
+3|Buôn bán nhỏ thì lời ít, nhưng giữ được khách quen là sống được.|작은 장사는 남는 게 적어도 단골만 잘 지키면 먹고살 수 있어요.
+3|Khách khó tính mới là người chỉ cho mình chỗ cần sửa.|까다로운 손님이야말로 고칠 점을 알려 주는 사람이에요.
+1|Quán mình [mở cửa từ bảy giờ=일곱 시부터 열어요;nghỉ chủ nhật=일요일은 쉬어요;có giao hàng=배달돼요;có wifi miễn phí=와이파이 무료예요;không nhận thẻ=카드는 안 돼요;bán đến mười giờ đêm=밤 열 시까지 해요;ở ngay góc đường=바로 길모퉁이에 있어요;đang tuyển người=사람을 구하고 있어요]|저희 가게는 [1].
+1|Cái này [giá hai trăm nghìn=이십만 동이에요;giảm còn một nửa=반값으로 할인해요;làm bằng tay=손으로 만든 거예요;hàng Việt Nam ạ=베트남 제품이에요;chỉ còn một cái=하나밖에 안 남았어요;có ba màu=세 가지 색이 있어요;mới về hôm nay=오늘 들어왔어요;bảo hành một năm=일 년 보증돼요]|이건 [1].
+2|Mua [hai cái=두 개;ba cái=세 개;từ năm cái trở lên=다섯 개 이상] thì [tặng thêm một cái=하나 더 드려요;được giảm mười phần trăm=십 퍼센트 할인해 드려요;miễn phí giao hàng=무료로 배송해 드려요]|[1] 사시면 [2].
+2|Anh muốn [gói quà không=선물 포장해 드릴까요;lấy cỡ nào=어떤 사이즈로 드릴까요;trả tiền mặt hay thẻ=현금으로 하세요, 카드로 하세요;lấy túi không=봉투 드릴까요;thử không=한번 해 보시겠어요;giao đến đâu=어디로 배송해 드릴까요]?|[1]?
+1|[@wear] còn [cỡ khác=다른 사이즈;màu khác=다른 색;cái mới=새 거] không ạ?|[1] [2] 있어요?|40
+2|[Cái này=이거는;Loại này=이 제품은] [nhiều khách khen lắm=손님들이 칭찬을 많이 하세요;dùng bền lắm=오래 써요;hợp làm quà=선물하기 좋아요;mua về không ưng thì đổi lại=마음에 안 드시면 바꿔 드려요;giá gốc năm trăm nghìn=원래 오십만 동이에요]|[1] [2].
+1|Anh mua mấy cái ạ?|몇 개 드릴까요?
+1|Tôi gói lại cho anh nhé.|포장해 드릴게요.
+1|Tiền thối của anh đây ạ.|거스름돈 여기 있습니다.
+2|Mời anh dùng thử, không mua cũng không sao ạ.|한번 써 보세요, 안 사셔도 괜찮아요.
+2|Sáng mở cửa, tối dọn hàng, cả ngày đứng mỏi nhừ chân.|아침에 문 열고 저녁에 정리하고, 온종일 서 있으니 다리가 뻐근해요.

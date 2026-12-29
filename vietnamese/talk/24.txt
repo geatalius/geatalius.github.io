@@ -1,0 +1,31 @@
+# 전화와 문자
+1|A lô, ai đấy ạ?|여보세요, 누구세요?
+1|A lô, tôi nghe đây.|여보세요, 말씀하세요.
+1|Cho tôi gặp anh Nam.|남 씨 좀 바꿔 주세요.
+1|Anh ấy không có ở đây.|지금 안 계세요.
+1|Anh gọi nhầm số rồi.|전화 잘못 거셨어요.
+1|Chờ máy một chút nhé.|잠깐 기다려 주세요.
+1|Tôi nghe không rõ.|잘 안 들려요.
+1|Nói to lên một chút.|조금 크게 말해 주세요.
+1|Tôi gọi lại sau nhé.|이따 다시 걸게요.
+1|Sao không nghe máy?|왜 전화를 안 받아요?
+1|Điện thoại hết pin rồi.|배터리가 다 됐어요.
+1|Nhắn tin cho tôi nhé.|문자 보내 줘요.
+1|Cho tôi xin số điện thoại.|전화번호 좀 알려 주세요.
+1|Kết bạn trên Zalo nhé.|잘로 친구 추가해요.
+1|Tôi gửi vị trí cho anh rồi.|위치 보내 줬어요.
+1|Thôi, cúp máy nhé.|그럼 끊을게요.
+2|Tôi đang ngoài đường, ồn quá, lát tôi gọi lại.|밖이라 너무 시끄러워요, 조금 있다 다시 걸게요.
+2|Đã xem mà không trả lời là sao?|읽고도 답이 없으면 어떡해요?
+2|Đang nói thì bị rớt mạng.|얘기하다가 연결이 끊겼어요.
+2|Tôi để điện thoại im lặng nên không biết.|무음으로 해 놔서 몰랐어요.
+2|Gọi hình đi cho tôi nhìn mặt với.|영상 통화해요, 얼굴 좀 보게.
+2|Gõ tiếng Việt có dấu mỏi tay quá.|성조 붙여서 베트남어 치려니까 손이 아파요.
+3|Có chuyện gì cứ nhắn tin, tôi đang họp nên không nghe máy được.|무슨 일 있으면 문자 남겨요, 회의 중이라 전화를 못 받아요.
+3|Nhắn tin dễ hiểu lầm lắm, chuyện quan trọng thì nên gọi trực tiếp.|문자는 오해하기 쉬우니까 중요한 얘기는 직접 전화하는 게 좋아요.
+1|[Lát nữa=이따가;Tối nay=오늘 저녁에;Ngày mai=내일;Khi nào về đến nhà=집에 도착하면;Khi nào rảnh=시간 될 때;Trước khi đi=출발하기 전에] [gọi cho tôi=전화해;nhắn tin cho tôi=문자해;gửi ảnh cho tôi=사진 보내] nhé.|[1] [2] 줘요.
+1|Tôi [đang họp=회의 중이에요;đang lái xe=운전 중이에요;đang ăn cơm=밥 먹고 있어요;đang ở ngoài đường=밖이에요;đang trên xe buýt=버스 안이에요;đang bận=지금 바빠요], [lát tôi gọi lại=이따 다시 걸게요;nhắn tin cho tôi nhé=문자로 해 줘요]|[1], [2].
+1|Gửi cho tôi [địa chỉ=주소;số điện thoại=전화번호;ảnh hôm qua=어제 사진;số tài khoản=계좌 번호;vị trí=위치;đường link=링크;hóa đơn=영수증;tên quán=가게 이름] [nhé=;ngay nhé=지금 바로;qua Zalo nhé=잘로로]|[2] [1] 좀 보내 줘요.
+2|[Tôi gọi mãi=계속 전화했는데;Tôi nhắn từ sáng=아침부터 문자했는데;Hôm qua tôi gọi ba cuộc=어제 세 번이나 전화했는데] mà [anh không nghe máy=안 받더라고요;không ai trả lời=아무도 답이 없어요;máy cứ bận=계속 통화 중이에요;thuê bao không liên lạc được=연결이 안 돼요]|[1] [2].|10
+2|Tôi gọi để [hỏi thăm anh=안부 물어보려고;báo cho anh một tin vui=좋은 소식 알려 주려고;hỏi giờ hẹn ngày mai=내일 약속 시간 물어보려고;xin lỗi chuyện hôm qua=어제 일 사과하려고;rủ anh đi ăn=밥 먹자고;nhờ anh một việc=부탁 하나 하려고;đặt bàn tối nay=오늘 저녁 자리 예약하려고]|[1] 전화했어요.
+3|[Mỗi lần gọi về nhà=집에 전화할 때마다;Hễ tôi gọi muộn=전화가 늦기만 하면;Cứ gọi điện cho mẹ=엄마한테 전화만 하면] là [mẹ lại hỏi ăn cơm chưa=엄마가 밥 먹었냐고 물어요;nói cả tiếng mới xong=한 시간은 통화해요;tôi lại thấy nhớ nhà=집이 그리워져요;mẹ lại dặn đủ thứ=엄마가 이것저것 당부하세요]|[1] [2].

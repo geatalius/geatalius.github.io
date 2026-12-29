@@ -1,0 +1,23 @@
+# 칭찬과 응원
+1|Giỏi quá!|정말 잘했어요!
+1|Tuyệt vời!|훌륭해요!
+1|Anh làm được mà!|할 수 있어요!
+1|Cố thêm chút nữa thôi!|조금만 더 힘내요!
+1|Tôi ủng hộ anh!|응원할게요!
+1|Hôm nay em xinh thế!|오늘 정말 예쁘네!
+1|Áo đẹp đấy!|옷 예쁘네요!
+1|Tôi tự hào về em.|네가 자랑스러워.
+1|Không sao, lần sau làm lại.|괜찮아요, 다음에 다시 하면 돼요.
+1|Chúc mừng nhé!|축하해요!
+2|Mới học mà nói được vậy là giỏi lắm rồi.|배운 지 얼마 안 됐는데 그 정도면 정말 잘하는 거예요.
+2|Anh khéo tay thật đấy.|손재주가 정말 좋으시네요.
+2|Đừng nản, ai mới bắt đầu cũng vậy.|실망하지 마요, 처음엔 누구나 그래요.
+2|Anh quá khen rồi.|과찬이세요.
+2|Đi được đến đây là giỏi lắm rồi.|여기까지 온 것만 해도 대단해요.
+3|Thất bại một lần không có nghĩa là mình kém, chỉ là chưa tới lúc thôi.|한 번 실패했다고 못난 게 아니에요, 아직 때가 안 됐을 뿐이죠.
+3|Nhìn lại một năm trước xem, em đã tiến bộ biết bao nhiêu rồi.|일 년 전을 돌아봐, 네가 얼마나 많이 늘었는지.
+1|Anh [nấu ăn=요리를;hát=노래를;nhảy=춤을;nói tiếng Việt=베트남어를;vẽ=그림을;chụp ảnh=사진을;bơi=수영을;lái xe=운전을;chơi đàn=악기를;đá bóng=축구를] [giỏi thật=정말 잘하네요;ngày càng giỏi=갈수록 잘하네요]!|[1] [2]!
+1|[Cái áo=옷이;Kiểu tóc=머리가;Nụ cười=웃는 얼굴이;Giọng nói=목소리가;Đôi giày=신발이;Cặp kính=안경이;Nhà anh=집이] [đẹp thật=정말 예쁘네요;tôi thích lắm=제 마음에 쏙 들어요]!|[1] [2]!
+2|[Bài thi=시험;Buổi phỏng vấn=면접;Công việc mới=새 일;Trận đấu=시합;Buổi biểu diễn=공연;Bài thuyết trình=발표] chắc chắn sẽ tốt đẹp thôi!|[1]{은} 분명히 잘될 거예요!
+2|[Dù kết quả thế nào=결과가 어떻든;Dù có khó=어렵더라도;Dù ai nói gì=누가 뭐라 하든] [anh cũng đã cố hết sức=최선을 다했잖아요;tôi vẫn ủng hộ anh=저는 응원할게요;đừng bỏ cuộc nhé=포기하지 마요;cũng cứ tự tin lên=자신감을 가져요;anh đã làm rất tốt rồi=이미 아주 잘했어요]|[1] [2].
+3|[Điều tôi quý ở anh=제가 당신한테서 좋아하는 점은;Điểm mạnh của em=네 장점은] là [luôn đúng giờ=항상 시간을 잘 지킨다는 거예요;nói được làm được=말한 건 꼭 해낸다는 거예요;lúc nào cũng vui vẻ=언제나 밝다는 거예요;biết nghĩ cho người khác=남을 배려할 줄 안다는 거예요;không ngại việc khó=힘든 일을 마다하지 않는다는 거예요]|[1] [2].

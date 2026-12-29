@@ -1,0 +1,27 @@
+# 학교와 공부
+1|Hôm nay học đến đây thôi.|오늘은 여기까지 할게요.
+1|Em có câu hỏi ạ.|질문 있어요.
+1|Em không hiểu ạ.|잘 이해가 안 돼요.
+1|Thầy giảng lại giúp em với ạ.|선생님, 다시 설명해 주세요.
+1|Mở sách trang hai mươi.|책 이십 쪽을 펴세요.
+1|Bài tập là gì vậy?|숙제가 뭐예요?
+1|Cho mình mượn vở chép bài nhé.|필기 좀 베끼게 공책 빌려줘.
+1|Mai có kiểm tra đấy.|내일 시험 있어.
+1|Mình thi đậu rồi!|나 시험 붙었어!
+1|Mình rớt mất rồi.|나 떨어졌어.
+1|Bạn học ngành gì?|전공이 뭐예요?
+1|Mình học năm hai.|저는 이 학년이에요.
+1|Cô ơi, em đến muộn ạ.|선생님, 늦어서 죄송해요.
+2|Mai thi rồi mà chưa học chữ nào.|내일이 시험인데 한 글자도 안 봤어.
+2|Học nhóm mà toàn ngồi tám chuyện.|스터디한다면서 다들 수다만 떨어.
+2|Đề hôm nay khó kinh khủng.|오늘 시험 문제 진짜 어려웠어.
+2|Thầy điểm danh, mày có mặt chưa?|교수님 출석 부르셔, 너 왔어?
+2|Vừa học vừa làm thêm nên lúc nào cũng thiếu ngủ.|공부하면서 알바까지 하니까 늘 잠이 모자라요.
+3|Thức cả đêm học mà vào phòng thi là quên sạch.|밤새 공부했는데 시험장에 들어가니까 싹 까먹었어요.
+3|Điểm số không nói lên tất cả, quan trọng là mình học được gì.|점수가 전부는 아니에요, 뭘 배웠느냐가 중요하죠.
+1|Em đang học [toán=수학;tiếng Anh=영어;tiếng Hàn=한국어;lịch sử=역사;tin học=컴퓨터;kinh tế=경제학;y=의학;thiết kế=디자인;âm nhạc=음악;du lịch=관광] [ở đại học=대학교에서;để thi=시험 보려고;vì thích=좋아서]|[2] [1]{을} 공부하고 있어요.|40
+1|Môn [toán=수학;tiếng Anh=영어;lịch sử=역사;hóa=화학;văn=국어;vật lý=물리] [khó quá=너무 어려워요;dễ mà=쉬운데요;chán lắm=지루해요;là môn tôi thích nhất=제가 제일 좋아하는 과목이에요;mai kiểm tra=내일 시험이에요]|[1]{은} [2].|37
+1|Thầy cho em [ra ngoài một chút=잠깐 나갔다 와;nộp bài muộn=과제를 늦게 내;về sớm=일찍 가;hỏi một câu=하나 여쭤봐;xem lại bài thi=시험지를 다시 봐;nghỉ buổi mai=내일 수업을 빠져] được không ạ?|선생님, [1]도 될까요?
+2|Mai [lớp mình được nghỉ=우리 반 수업 없어;có bài thuyết trình=발표가 있어;học online=온라인 수업이야;thi giữa kỳ=중간고사야;phải nộp bài=과제 내야 해;đổi phòng học=강의실이 바뀌어], đừng quên nhé!|내일 [1], 잊지 마!
+2|[Học thuộc từ mới=새 단어 외우는 게;Viết luận=리포트 쓰는 게;Thuyết trình trước lớp=반 앞에서 발표하는 게;Làm bài tập nhóm=조별 과제 하는 게] [khó nhất đối với tôi=저한테는 제일 어려워요;mất nhiều thời gian lắm=시간이 정말 많이 걸려요;làm tôi căng thẳng=스트레스예요;cũng vui mà=그래도 재미있어요]|[1] [2].
+3|[Muốn học giỏi=공부를 잘하려면;Muốn nhớ lâu=오래 기억하려면;Muốn thi đậu=시험에 붙으려면] thì [phải ôn lại mỗi ngày=매일 복습해야 해요;đừng học dồn vào phút chót=벼락치기하지 마세요;phải ngủ đủ giấc nữa=잠도 충분히 자야 해요;nên học với bạn=친구랑 같이 공부하는 게 좋아요]|[1] [2].
